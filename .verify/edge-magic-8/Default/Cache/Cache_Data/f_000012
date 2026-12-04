@@ -1,0 +1,188 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/scenes/Opening/components/FireflySprite.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=f90fdcff"; const Fragment = __vite__cjsImport0_react_jsxDevRuntime["Fragment"]; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=f90fdcff"; const useId = __vite__cjsImport3_react["useId"];
+const SPARKLE_CLIP = "polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%)";
+const SPARKLE_SPOTS = [
+  { x: -0.85, y: -0.55, size: 5, delay: 0 },
+  { x: 0.9, y: 0.1, size: 4, delay: -1.1 },
+  { x: -0.35, y: 0.95, size: 3, delay: -2 }
+];
+export function FireflySprite({ size, variant, sparkles = false, reduceMotion }) {
+  _s();
+  const id = `ff${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
+  const heading = variant * 37 % 50 - 25;
+  const wingScale = 0.9 + variant * 13 % 5 / 20;
+  const glow = 0.82 + variant * 7 % 4 / 17;
+  return /* @__PURE__ */ jsxDEV(Fragment, { children: [
+    /* @__PURE__ */ jsxDEV(
+      "svg",
+      {
+        "aria-hidden": "true",
+        "data-firefly-body": "",
+        viewBox: "0 0 40 40",
+        width: size,
+        height: size,
+        className: "absolute left-0 top-0 -translate-x-1/2 -translate-y-1/2 overflow-visible",
+        style: { rotate: `${String(heading)}deg` },
+        children: [
+          /* @__PURE__ */ jsxDEV("defs", { children: /* @__PURE__ */ jsxDEV("radialGradient", { id: `${id}-abdomen`, cx: "50%", cy: "58%", r: "60%", children: [
+            /* @__PURE__ */ jsxDEV("stop", { offset: "0", stopColor: "#FBF7EE" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 67,
+              columnNumber: 13
+            }, this),
+            /* @__PURE__ */ jsxDEV("stop", { offset: "0.35", stopColor: "#C4A8FF" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 68,
+              columnNumber: 13
+            }, this),
+            /* @__PURE__ */ jsxDEV("stop", { offset: "1", stopColor: "#9B6DFF" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 69,
+              columnNumber: 13
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 66,
+            columnNumber: 11
+          }, this) }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 65,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("g", { transform: `translate(20 17) scale(${String(wingScale)}) translate(-20 -17)`, children: [
+            /* @__PURE__ */ jsxDEV("ellipse", { cx: "12.5", cy: "14.5", rx: "8", ry: "4.2", transform: "rotate(-28 12.5 14.5)", fill: "#EEF0F8", fillOpacity: "0.22", stroke: "#C4A8FF", strokeOpacity: "0.9", strokeWidth: "0.8" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 75,
+              columnNumber: 11
+            }, this),
+            /* @__PURE__ */ jsxDEV("ellipse", { cx: "27.5", cy: "14.5", rx: "8", ry: "4.2", transform: "rotate(28 27.5 14.5)", fill: "#EEF0F8", fillOpacity: "0.22", stroke: "#C4A8FF", strokeOpacity: "0.9", strokeWidth: "0.8" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 76,
+              columnNumber: 11
+            }, this),
+            /* @__PURE__ */ jsxDEV("ellipse", { cx: "14", cy: "20.5", rx: "5.6", ry: "2.8", transform: "rotate(18 14 20.5)", fill: "#EEF0F8", fillOpacity: "0.16", stroke: "#C4A8FF", strokeOpacity: "0.7", strokeWidth: "0.7" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 77,
+              columnNumber: 11
+            }, this),
+            /* @__PURE__ */ jsxDEV("ellipse", { cx: "26", cy: "20.5", rx: "5.6", ry: "2.8", transform: "rotate(-18 26 20.5)", fill: "#EEF0F8", fillOpacity: "0.16", stroke: "#C4A8FF", strokeOpacity: "0.7", strokeWidth: "0.7" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 78,
+              columnNumber: 11
+            }, this),
+            /* @__PURE__ */ jsxDEV("path", { d: "M18 16 Q 13 14 6.5 11.5 M22 16 Q 27 14 33.5 11.5", fill: "none", stroke: "#C4A8FF", strokeOpacity: "0.4", strokeWidth: "0.45" }, void 0, false, {
+              fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+              lineNumber: 80,
+              columnNumber: 11
+            }, this)
+          ] }, void 0, true, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 74,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("path", { d: "M19.3 9.6 Q 17.5 6 15.2 4.6 M20.7 9.6 Q 22.5 6 24.8 4.6", fill: "none", stroke: "#C4A8FF", strokeOpacity: "0.7", strokeWidth: "0.6", strokeLinecap: "round" }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 84,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("circle", { cx: "20", cy: "11.2", r: "2.1", fill: "#2E2654", stroke: "#C4A8FF", strokeOpacity: "0.65", strokeWidth: "0.6" }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 86,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("ellipse", { cx: "20", cy: "15.6", rx: "2.6", ry: "3", fill: "#4A3580", stroke: "#C4A8FF", strokeOpacity: "0.65", strokeWidth: "0.6" }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 87,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("ellipse", { cx: "20", cy: "24", rx: "3.4", ry: "6", fill: `url(#${id}-abdomen)`, opacity: glow }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 89,
+            columnNumber: 9
+          }, this),
+          /* @__PURE__ */ jsxDEV("path", { d: "M17 21.2 Q 20 22.4 23 21.2 M16.7 24.2 Q 20 25.5 23.3 24.2 M17.2 27.2 Q 20 28.3 22.8 27.2", fill: "none", stroke: "#7B3FA0", strokeOpacity: "0.5", strokeWidth: "0.5" }, void 0, false, {
+            fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+            lineNumber: 90,
+            columnNumber: 9
+          }, this)
+        ]
+      },
+      void 0,
+      true,
+      {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+        lineNumber: 56,
+        columnNumber: 7
+      },
+      this
+    ),
+    sparkles && SPARKLE_SPOTS.map(
+      (spark, i) => /* @__PURE__ */ jsxDEV(
+        "span",
+        {
+          "aria-hidden": "true",
+          "data-firefly-sparkle": "",
+          className: `absolute bg-ghost-white ${reduceMotion ? "opacity-60" : "animate-firefly-sparkle"}`,
+          style: {
+            left: spark.x * size,
+            top: spark.y * size,
+            width: spark.size,
+            height: spark.size,
+            marginLeft: -spark.size / 2,
+            marginTop: -spark.size / 2,
+            clipPath: SPARKLE_CLIP,
+            ...reduceMotion ? {} : { animationDelay: `${String(spark.delay - variant * 0.37)}s`, animationDuration: `${String(2.6 + variant % 3 * 0.5)}s` }
+          }
+        },
+        i,
+        false,
+        {
+          fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+          lineNumber: 95,
+          columnNumber: 7
+        },
+        this
+      )
+    )
+  ] }, void 0, true, {
+    fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx",
+    lineNumber: 55,
+    columnNumber: 5
+  }, this);
+}
+_s(FireflySprite, "xfMyHNFebGjSN1/YPqrD8z5EdLc=");
+_c = FireflySprite;
+var _c;
+$RefreshReg$(_c, "FireflySprite");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/romis/nevermore/src/scenes/Opening/components/FireflySprite.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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QUFNRixNQUFNakIsSUFBSUU7QUFBQUEsWUFDaEJrQixLQUFLSCxNQUFNaEIsSUFBSUM7QUFBQUEsWUFDZm1CLE9BQU9KLE1BQU1mO0FBQUFBLFlBQ2JvQixRQUFRTCxNQUFNZjtBQUFBQSxZQUNkcUIsWUFBWSxDQUFDTixNQUFNZixPQUFPO0FBQUEsWUFDMUJzQixXQUFXLENBQUNQLE1BQU1mLE9BQU87QUFBQSxZQUN6QnVCLFVBQVUzQjtBQUFBQSxZQUNWLEdBQUlTLGVBQ0EsQ0FBQyxJQUNELEVBQUVtQixnQkFBZ0IsR0FBR1gsT0FBT0UsTUFBTWQsUUFBUUUsVUFBVSxJQUFJLENBQUMsS0FBS3NCLG1CQUFtQixHQUFHWixPQUFPLE1BQU9WLFVBQVUsSUFBSyxHQUFHLENBQUMsSUFBSTtBQUFBLFVBQy9IO0FBQUE7QUFBQSxRQWZLYTtBQUFBQSxRQURQO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEsTUFnQkk7QUFBQSxJQUVMO0FBQUEsT0ExREw7QUFBQTtBQUFBO0FBQUE7QUFBQSxTQTJEQTtBQUVKO0FBQUNWLEdBdEVlSixlQUFhO0FBQUEsS0FBYkE7QUFBYSxJQUFBd0I7QUFBQSxhQUFBQSxJQUFBIiwibmFtZXMiOlsidXNlSWQiLCJTUEFSS0xFX0NMSVAiLCJTUEFSS0xFX1NQT1RTIiwieCIsInkiLCJzaXplIiwiZGVsYXkiLCJGaXJlZmx5U3ByaXRlIiwidmFyaWFudCIsInNwYXJrbGVzIiwicmVkdWNlTW90aW9uIiwiX3MiLCJpZCIsInJlcGxhY2UiLCJoZWFkaW5nIiwid2luZ1NjYWxlIiwiZ2xvdyIsInJvdGF0ZSIsIlN0cmluZyIsIm1hcCIsInNwYXJrIiwiaSIsImxlZnQiLCJ0b3AiLCJ3aWR0aCIsImhlaWdodCIsIm1hcmdpbkxlZnQiLCJtYXJnaW5Ub3AiLCJjbGlwUGF0aCIsImFuaW1hdGlvbkRlbGF5IiwiYW5pbWF0aW9uRHVyYXRpb24iLCJfYyJdLCJpZ25vcmVMaXN0IjpbXSwic291cmNlcyI6WyJGaXJlZmx5U3ByaXRlLnRzeCJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyB1c2VJZCB9IGZyb20gJ3JlYWN0J1xuXG5leHBvcnQgaW50ZXJmYWNlIEZpcmVmbHlTcHJpdGVQcm9wcyB7XG4gIC8qKiBJbnNlY3Qgc2l6ZSBpbiBweCAoYm9keSBhbmQgd2luZ3MpICovXG4gIHNpemU6IG51bWJlclxuICAvKiogSW5kZXggb2YgdGhlIGZpcmVmbHk6IGRyaXZlcyBzbWFsbCwgZml4ZWQgdmFyaWF0aW9ucyBpbiBoZWFkaW5nLCB3aW5ncyBhbmQgZ2xvdyAqL1xuICB2YXJpYW50OiBudW1iZXJcbiAgLyoqIFNob3cgYSBmZXcgdGlueSBzcGFya2xlcyBhcm91bmQgdGhpcyBmaXJlZmx5ICovXG4gIHNwYXJrbGVzPzogYm9vbGVhblxuICAvKiogUmVkdWNlZCBtb3Rpb246IHNwYXJrbGVzIHN0YXkgc3RpbGwgKi9cbiAgcmVkdWNlTW90aW9uOiBib29sZWFuXG59XG5cbi8qKiBUaW55IDQtcG9pbnQgc3BhcmtsZSBzaGFwZSAqL1xuY29uc3QgU1BBUktMRV9DTElQID0gJ3BvbHlnb24oNTAlIDAsIDYwJSA0MCUsIDEwMCUgNTAlLCA2MCUgNjAlLCA1MCUgMTAwJSwgNDAlIDYwJSwgMCA1MCUsIDQwJSA0MCUpJ1xuY29uc3QgU1BBUktMRV9TUE9UUyA9IFtcbiAgeyB4OiAtMC44NSwgeTogLTAuNTUsIHNpemU6IDUsIGRlbGF5OiAwIH0sXG4gIHsgeDogMC45LCB5OiAwLjEsIHNpemU6IDQsIGRlbGF5OiAtMS4xIH0sXG4gIHsgeDogLTAuMzUsIHk6IDAuOTUsIHNpemU6IDMsIGRlbGF5OiAtMiB9LFxuXVxuXG4vKipcbiAqIEEgdGlueSBtYWdpY2FsIGZpcmVmbHk6IGEgZGFyayBzZWdtZW50ZWQgYm9keSB3aXRoIGEgc29mdGx5IGxpdCBsYXZlbmRlclxuICogYWJkb21lbiBhbmQgdHJhbnNsdWNlbnQgdmlvbGV0LWVkZ2VkIHdpbmdzLiBEcmF3biBvbmNlIHBlciBmaXJlZmx5IGF0IGFcbiAqIGZpeGVkIGhlYWRpbmc7IGFsbCBtb3ZlbWVudCBhbmQgcHVsc2luZyBzdGF5IG9uIHRoZSB3cmFwcGVycyBhcm91bmQgaXQuXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBGaXJlZmx5U3ByaXRlKHsgc2l6ZSwgdmFyaWFudCwgc3BhcmtsZXMgPSBmYWxzZSwgcmVkdWNlTW90aW9uIH06IEZpcmVmbHlTcHJpdGVQcm9wcykge1xuICAvLyBHcmFkaWVudCBpZHMgbXVzdCBiZSB1bmlxdWUgYW5kIHBsYWluIChSZWFjdCBpZHMgY29udGFpbiBjaGFyYWN0ZXJzIHRoYXQgdXJsKCPigKYpIG1heSBub3QgYWNjZXB0KS5cbiAgY29uc3QgaWQgPSBgZmYke3VzZUlkKCkucmVwbGFjZSgvW15hLXpBLVowLTlfLV0vZywgJycpfWBcbiAgLy8gU21hbGwgZml4ZWQgdmFyaWF0aW9ucywgc28gbm8gdHdvIGZpcmVmbGllcyBsb29rIGlkZW50aWNhbC5cbiAgY29uc3QgaGVhZGluZyA9ICgodmFyaWFudCAqIDM3KSAlIDUwKSAtIDI1XG4gIGNvbnN0IHdpbmdTY2FsZSA9IDAuOSArICgodmFyaWFudCAqIDEzKSAlIDUpIC8gMjBcbiAgY29uc3QgZ2xvdyA9IDAuODIgKyAoKHZhcmlhbnQgKiA3KSAlIDQpIC8gMTdcblxuICByZXR1cm4gKFxuICAgIDw+XG4gICAgICA8c3ZnXG4gICAgICAgIGFyaWEtaGlkZGVuPVwidHJ1ZVwiXG4gICAgICAgIGRhdGEtZmlyZWZseS1ib2R5PVwiXCJcbiAgICAgICAgdmlld0JveD1cIjAgMCA0MCA0MFwiXG4gICAgICAgIHdpZHRoPXtzaXplfVxuICAgICAgICBoZWlnaHQ9e3NpemV9XG4gICAgICAgIGNsYXNzTmFtZT1cImFic29sdXRlIGxlZnQtMCB0b3AtMCAtdHJhbnNsYXRlLXgtMS8yIC10cmFuc2xhdGUteS0xLzIgb3ZlcmZsb3ctdmlzaWJsZVwiXG4gICAgICAgIHN0eWxlPXt7IHJvdGF0ZTogYCR7U3RyaW5nKGhlYWRpbmcpfWRlZ2AgfX1cbiAgICAgID5cbiAgICAgICAgPGRlZnM+XG4gICAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPXtgJHtpZH0tYWJkb21lbmB9IGN4PVwiNTAlXCIgY3k9XCI1OCVcIiByPVwiNjAlXCI+XG4gICAgICAgICAgICA8c3RvcCBvZmZzZXQ9XCIwXCIgc3RvcENvbG9yPVwiI0ZCRjdFRVwiIC8+XG4gICAgICAgICAgICA8c3RvcCBvZmZzZXQ9XCIwLjM1XCIgc3RvcENvbG9yPVwiI0M0QThGRlwiIC8+XG4gICAgICAgICAgICA8c3RvcCBvZmZzZXQ9XCIxXCIgc3RvcENvbG9yPVwiIzlCNkRGRlwiIC8+XG4gICAgICAgICAgPC9yYWRpYWxHcmFkaWVudD5cbiAgICAgICAgPC9kZWZzPlxuXG4gICAgICAgIHsvKiBUcmFuc2x1Y2VudCB3aW5ncyB3aXRoIGEgZmFpbnQgdmlvbGV0IG91dGxpbmU6IGEgbGFyZ2VyIHVwcGVyIHBhaXIsIGEgc21hbGxlciBsb3dlciBwYWlyICovfVxuICAgICAgICA8ZyB0cmFuc2Zvcm09e2B0cmFuc2xhdGUoMjAgMTcpIHNjYWxlKCR7U3RyaW5nKHdpbmdTY2FsZSl9KSB0cmFuc2xhdGUoLTIwIC0xNylgfT5cbiAgICAgICAgICA8ZWxsaXBzZSBjeD1cIjEyLjVcIiBjeT1cIjE0LjVcIiByeD1cIjhcIiByeT1cIjQuMlwiIHRyYW5zZm9ybT1cInJvdGF0ZSgtMjggMTIuNSAxNC41KVwiIGZpbGw9XCIjRUVGMEY4XCIgZmlsbE9wYWNpdHk9XCIwLjIyXCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjlcIiBzdHJva2VXaWR0aD1cIjAuOFwiIC8+XG4gICAgICAgICAgPGVsbGlwc2UgY3g9XCIyNy41XCIgY3k9XCIxNC41XCIgcng9XCI4XCIgcnk9XCI0LjJcIiB0cmFuc2Zvcm09XCJyb3RhdGUoMjggMjcuNSAxNC41KVwiIGZpbGw9XCIjRUVGMEY4XCIgZmlsbE9wYWNpdHk9XCIwLjIyXCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjlcIiBzdHJva2VXaWR0aD1cIjAuOFwiIC8+XG4gICAgICAgICAgPGVsbGlwc2UgY3g9XCIxNFwiIGN5PVwiMjAuNVwiIHJ4PVwiNS42XCIgcnk9XCIyLjhcIiB0cmFuc2Zvcm09XCJyb3RhdGUoMTggMTQgMjAuNSlcIiBmaWxsPVwiI0VFRjBGOFwiIGZpbGxPcGFjaXR5PVwiMC4xNlwiIHN0cm9rZT1cIiNDNEE4RkZcIiBzdHJva2VPcGFjaXR5PVwiMC43XCIgc3Ryb2tlV2lkdGg9XCIwLjdcIiAvPlxuICAgICAgICAgIDxlbGxpcHNlIGN4PVwiMjZcIiBjeT1cIjIwLjVcIiByeD1cIjUuNlwiIHJ5PVwiMi44XCIgdHJhbnNmb3JtPVwicm90YXRlKC0xOCAyNiAyMC41KVwiIGZpbGw9XCIjRUVGMEY4XCIgZmlsbE9wYWNpdHk9XCIwLjE2XCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjdcIiBzdHJva2VXaWR0aD1cIjAuN1wiIC8+XG4gICAgICAgICAgey8qIEEgc2luZ2xlIGZpbmUgdmVpbiBpbiBlYWNoIHVwcGVyIHdpbmcgKi99XG4gICAgICAgICAgPHBhdGggZD1cIk0xOCAxNiBRIDEzIDE0IDYuNSAxMS41IE0yMiAxNiBRIDI3IDE0IDMzLjUgMTEuNVwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjRcIiBzdHJva2VXaWR0aD1cIjAuNDVcIiAvPlxuICAgICAgICA8L2c+XG5cbiAgICAgICAgey8qIEFudGVubmFlICovfVxuICAgICAgICA8cGF0aCBkPVwiTTE5LjMgOS42IFEgMTcuNSA2IDE1LjIgNC42IE0yMC43IDkuNiBRIDIyLjUgNiAyNC44IDQuNlwiIGZpbGw9XCJub25lXCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjdcIiBzdHJva2VXaWR0aD1cIjAuNlwiIHN0cm9rZUxpbmVjYXA9XCJyb3VuZFwiIC8+XG4gICAgICAgIHsvKiBIZWFkIGFuZCB0aG9yYXg6IGRhcmssIHdpdGggYSBmYWludCBsYXZlbmRlciByaW0gbGlnaHQgc28gdGhleSByZWFkIGFnYWluc3QgdGhlIG5pZ2h0IHNreSAqL31cbiAgICAgICAgPGNpcmNsZSBjeD1cIjIwXCIgY3k9XCIxMS4yXCIgcj1cIjIuMVwiIGZpbGw9XCIjMkUyNjU0XCIgc3Ryb2tlPVwiI0M0QThGRlwiIHN0cm9rZU9wYWNpdHk9XCIwLjY1XCIgc3Ryb2tlV2lkdGg9XCIwLjZcIiAvPlxuICAgICAgICA8ZWxsaXBzZSBjeD1cIjIwXCIgY3k9XCIxNS42XCIgcng9XCIyLjZcIiByeT1cIjNcIiBmaWxsPVwiIzRBMzU4MFwiIHN0cm9rZT1cIiNDNEE4RkZcIiBzdHJva2VPcGFjaXR5PVwiMC42NVwiIHN0cm9rZVdpZHRoPVwiMC42XCIgLz5cbiAgICAgICAgey8qIEdsb3dpbmcgYWJkb21lbiB3aXRoIGZpbmUgc2VnbWVudCBsaW5lcyAqL31cbiAgICAgICAgPGVsbGlwc2UgY3g9XCIyMFwiIGN5PVwiMjRcIiByeD1cIjMuNFwiIHJ5PVwiNlwiIGZpbGw9e2B1cmwoIyR7aWR9LWFiZG9tZW4pYH0gb3BhY2l0eT17Z2xvd30gLz5cbiAgICAgICAgPHBhdGggZD1cIk0xNyAyMS4yIFEgMjAgMjIuNCAyMyAyMS4yIE0xNi43IDI0LjIgUSAyMCAyNS41IDIzLjMgMjQuMiBNMTcuMiAyNy4yIFEgMjAgMjguMyAyMi44IDI3LjJcIiBmaWxsPVwibm9uZVwiIHN0cm9rZT1cIiM3QjNGQTBcIiBzdHJva2VPcGFjaXR5PVwiMC41XCIgc3Ryb2tlV2lkdGg9XCIwLjVcIiAvPlxuICAgICAgPC9zdmc+XG5cbiAgICAgIHtzcGFya2xlcyAmJlxuICAgICAgICBTUEFSS0xFX1NQT1RTLm1hcCgoc3BhcmssIGkpID0+IChcbiAgICAgICAgICA8c3BhblxuICAgICAgICAgICAga2V5PXtpfVxuICAgICAgICAgICAgYXJpYS1oaWRkZW49XCJ0cnVlXCJcbiAgICAgICAgICAgIGRhdGEtZmlyZWZseS1zcGFya2xlPVwiXCJcbiAgICAgICAgICAgIGNsYXNzTmFtZT17YGFic29sdXRlIGJnLWdob3N0LXdoaXRlICR7cmVkdWNlTW90aW9uID8gJ29wYWNpdHktNjAnIDogJ2FuaW1hdGUtZmlyZWZseS1zcGFya2xlJ31gfVxuICAgICAgICAgICAgc3R5bGU9e3tcbiAgICAgICAgICAgICAgbGVmdDogc3BhcmsueCAqIHNpemUsXG4gICAgICAgICAgICAgIHRvcDogc3BhcmsueSAqIHNpemUsXG4gICAgICAgICAgICAgIHdpZHRoOiBzcGFyay5zaXplLFxuICAgICAgICAgICAgICBoZWlnaHQ6IHNwYXJrLnNpemUsXG4gICAgICAgICAgICAgIG1hcmdpbkxlZnQ6IC1zcGFyay5zaXplIC8gMixcbiAgICAgICAgICAgICAgbWFyZ2luVG9wOiAtc3Bhcmsuc2l6ZSAvIDIsXG4gICAgICAgICAgICAgIGNsaXBQYXRoOiBTUEFSS0xFX0NMSVAsXG4gICAgICAgICAgICAgIC4uLihyZWR1Y2VNb3Rpb25cbiAgICAgICAgICAgICAgICA/IHt9XG4gICAgICAgICAgICAgICAgOiB7IGFuaW1hdGlvbkRlbGF5OiBgJHtTdHJpbmcoc3BhcmsuZGVsYXkgLSB2YXJpYW50ICogMC4zNyl9c2AsIGFuaW1hdGlvbkR1cmF0aW9uOiBgJHtTdHJpbmcoMi42ICsgKHZhcmlhbnQgJSAzKSAqIDAuNSl9c2AgfSksXG4gICAgICAgICAgICB9fVxuICAgICAgICAgIC8+XG4gICAgICAgICkpfVxuICAgIDwvPlxuICApXG59XG4iXSwiZmlsZSI6IkM6L1VzZXJzL3JvbWlzL25ldmVybW9yZS9zcmMvc2NlbmVzL09wZW5pbmcvY29tcG9uZW50cy9GaXJlZmx5U3ByaXRlLnRzeCJ9

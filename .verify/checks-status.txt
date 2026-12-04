@@ -1,0 +1,5 @@
+start
+lint done
+tsc done
+build done
+STEP_DONE

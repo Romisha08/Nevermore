@@ -1,0 +1,17 @@
+node:fs:1725
+  const stats = binding.stat(
+                        ^
+
+Error: ENOENT: no such file or directory, stat 'C:\Users\romis\nevermore\4}.[0-9]'
+    at statSync (node:fs:1725:25)
+    at file:///C:/Users/romis/nevermore/.verify/grep.mjs:24:7
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: 'C:\\Users\\romis\\nevermore\\4}.[0-9]'
+}
+
+Node.js v24.12.0

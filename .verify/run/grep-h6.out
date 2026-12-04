@@ -1,0 +1,11 @@
+.verify\run\h6-browser.out:3: PASS  1920x1080: owl perched on the moon (moon 211 px)
+.verify\run\h6-browser.out:33: PASS  1920x1080: Enter on the focused kingdom opens it
+.verify\run\h6-browser.out:34: PASS  1920x1080: Tab moves the details to the next kingdom
+.verify\run\h6-browser.out:35: PASS  1920x1080: Space on the focused kingdom opens it
+.verify\run\h6-browser.out:38: PASS  1280x720: owl perched on the moon (moon 140 px)
+.verify\run\h6-browser.out:68: PASS  1280x720: Enter on the focused kingdom opens it
+.verify\run\h6-browser.out:69: PASS  1280x720: Tab moves the details to the next kingdom
+.verify\run\h6-browser.out:70: PASS  1280x720: Space on the focused kingdom opens it
+.verify\run\h6-browser.out:83: PASS  phone: Close dismisses the details
+.verify\run\h6-browser.out:84: PASS  phone: after Close, a tap peeks again instead of entering
+.verify\run\h6-browser.out:85: ALL PASSED

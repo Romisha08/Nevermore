@@ -1,0 +1,80 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.4 [39m[90mC:/Users/romis/nevermore[39m
+
+ [32m✓[39m src/scenes/Opening/components/TitleReveal.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 610[2mms[22m[39m
+   [33m[2m✓[22m[39m TitleReveal[2m > [22mshows NEVERMORE as the level-1 heading [33m 435[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/Fireflies.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[33m 964[2mms[22m[39m
+   [33m[2m✓[22m[39m Fireflies[2m > [22mis decorative and never takes pointer input [33m 388[2mms[22m[39m
+ [32m✓[39m src/ui/DialogBox/DialogBox.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 467[2mms[22m[39m
+   [33m[2m✓[22m[39m DialogBox[2m > [22mrenders a close button and calls onClose when it is clicked [33m 316[2mms[22m[39m
+ [32m✓[39m src/scenes/SocietyIntro/components/FloatingLanterns.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 1050[2mms[22m[39m
+   [33m[2m✓[22m[39m FloatingLanterns[2m > [22mfloats lanterns on both sides of the conversation group [33m 588[2mms[22m[39m
+ [32m✓[39m src/scenes/SocietyIntro/components/SocietyHall.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[33m 1096[2mms[22m[39m
+   [33m[2m✓[22m[39m SocietyHall[2m > [22mhas one accessible description for the scene [33m 575[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/LanternGathering.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[33m 1044[2mms[22m[39m
+   [33m[2m✓[22m[39m LanternGathering[2m > [22mcentres on the lantern, behind it, and never takes pointer input [33m 527[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/Rain.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1015[2mms[22m[39m
+   [33m[2m✓[22m[39m Rain[2m > [22mrenders 48 streaks by default [33m 340[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/EntryLantern.test.tsx [2m([22m[2m12 tests[22m[2m)[22m[33m 920[2mms[22m[39m
+ [32m✓[39m src/ui/Button/Button.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 647[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/StormBackdrop.test.tsx [2m([22m[2m15 tests[22m[2m)[22m[33m 1201[2mms[22m[39m
+   [33m[2m✓[22m[39m StormBackdrop[2m > [22mhas one accessible description for the artwork [33m 593[2mms[22m[39m
+ [32m✓[39m src/core/routing/routes.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[33m 895[2mms[22m[39m
+   [33m[2m✓[22m[39m routes (Spec 03)[2m > [22mrenders the Enchanted Atlas at /atlas, not the legacy stub [33m 795[2mms[22m[39m
+ [32m✓[39m src/core/routing/openingFlow.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 3664[2mms[22m[39m
+   [33m[2m✓[22m[39m opening flow (integration)[2m > [22mcrossfades the storm into the hall from / to /intro, with music playing at every moment [33m 2034[2mms[22m[39m
+   [33m[2m✓[22m[39m opening flow (integration)[2m > [22mreleases the hall soundscape to silence when moving from /intro to /atlas [33m 446[2mms[22m[39m
+   [33m[2m✓[22m[39m opening flow (integration)[2m > [22mplays all five of Morrow's lines when a returning visitor replays from the entry screen [33m 1180[2mms[22m[39m
+ [32m✓[39m src/scenes/SocietyIntro/SocietyIntroScene.test.tsx [2m([22m[2m19 tests[22m[2m)[22m[33m 4451[2mms[22m[39m
+   [33m[2m✓[22m[39m SocietyIntroScene[2m > [22mclaims the hall soundscape on mount [33m 570[2mms[22m[39m
+   [33m[2m✓[22m[39m SocietyIntroScene[2m > [22m"Next" shows each following line with one Morrow chime and a speaking bob [33m 638[2mms[22m[39m
+   [33m[2m✓[22m[39m SocietyIntroScene[2m > [22mturns "Next" into a focused "Begin Adventure" on the fifth line [33m 302[2mms[22m[39m
+   [33m[2m✓[22m[39m SocietyIntroScene[2m > [22mwith reduced motion[2m > [22mtells the same story in the same order [33m 322[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/placeholderAudio.atlas.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 8064[2mms[22m[39m
+ [32m✓[39m src/core/audio/audioManager.test.ts [2m([22m[2m18 tests[22m[2m)[22m[33m 311[2mms[22m[39m
+ [32m✓[39m src/ui/Morrow/Morrow.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[33m 394[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/MagicWisps.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 198[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/OpeningScene.test.tsx [2m([22m[2m21 tests[22m[2m)[22m[33m 7334[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mmakes the lantern the first focusable element [33m 836[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22munlocks audio, then claims the storm soundscape [33m 389[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mstarts the thunder from the storm beat [33m 325[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mshows wisps and fireflies around the castle and in the foreground, before and after the tap [33m 343[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mgathers fireflies and swirls wisps around the lantern on the tap, without changing the timings [33m 443[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mplays no extra sounds for the wisps, fireflies or gathering [33m 319[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22madds wind at the approach beat [33m 412[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mshows Skip at 2 s and not before [33m 355[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mSkip jumps to the title and "Enter the Society", with focus, and keeps the storm playing [33m 454[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mplays the door sound at 6.5 s, the reveal chime at 8.5 s and focuses "Enter the Society" at 10.5 s [33m 512[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22m"Enter the Society" goes to /intro [33m 384[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mannounces the door beat and the title [33m 435[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mcompletes the whole sequence with audio muted and still locked [33m 420[2mms[22m[39m
+   [33m[2m✓[22m[39m OpeningScene[2m > [22mreturning visitors[2m > [22mcan replay the full story through the lantern [33m 367[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/camera/layoutMath.test.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 454[2mms[22m[39m
+   [33m[2m✓[22m[39m computeStageLayout (design §9.3)[2m > [22mkeeps every hit circle at least 44 px and the map uncropped across the supported range [33m 426[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/FireflySprite.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 261[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/useThunder.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 146[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/Lightning.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 348[2mms[22m[39m
+ [32m✓[39m src/ui/AudioControls/AudioControls.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 357[2mms[22m[39m
+ [32m✓[39m src/core/progress/progressStore.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 130[2mms[22m[39m
+ [32m✓[39m src/ui/Modal/Modal.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 328[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/components/Fog.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[32m 184[2mms[22m[39m
+ [32m✓[39m src/ui/Transition/Transition.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[32m 88[2mms[22m[39m
+ [32m✓[39m src/hooks/useSceneSequence.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 141[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/detailLevel.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 37[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasContent.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/morrowAtlasDialogue.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/hooks/useAudio.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 43[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasLayout.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/core/audio/soundscape.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 72[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/keyframes.atlas.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/scenes/SocietyIntro/morrowDialogue.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/camera/cameraMath.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasUiStore.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/scenes/Opening/openingSequence.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasAssets.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m40 passed[39m[22m[90m (40)[39m
+[2m      Tests [22m [1m[32m338 passed[39m[22m[90m (338)[39m
+[2m   Start at [22m 21:53:37
+[2m   Duration [22m 22.49s[2m (transform 5.40s, setup 38.97s, collect 33.20s, tests 37.08s, environment 142.19s, prepare 22.36s)[22m
+

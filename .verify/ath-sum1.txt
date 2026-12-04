@@ -1,0 +1,15 @@
+suites 17 tests 123 passed 120 failed 3
+FILE C:/Users/romis/nevermore/src/realms/MidnightAthenaeum/challenges/athenaeum.views.test.tsx
+
+  Broken Storybook view (design §6.6) tier 1: pages in story order are read through and the story flows
+    AssertionError: expected "spy" to be called 1 times, but got 0 times
+        at C:\Users\romis\nevermore\src\realms\MidnightAthenaeum\challenges\athenaeum.views.test.tsx:137:21
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20
+  Broken Storybook view (design §6.6) tier 2: pages in story order are read through and the story flows
+    AssertionError: expected "spy" to be called 1 times, but got 0 times
+        at C:\Users\romis\nevermore\src\realms\MidnightAthenaeum\challenges\athenaeum.views.test.tsx:137:21
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20
+  Broken Storybook view (design §6.6) tier 3: pages in story order are read through and the story flows
+    AssertionError: expected "spy" to be called 1 times, but got 0 times
+        at C:\Users\romis\nevermore\src\realms\MidnightAthenaeum\challenges\athenaeum.views.test.tsx:137:21
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20

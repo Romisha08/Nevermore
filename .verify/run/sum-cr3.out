@@ -1,0 +1,6 @@
+== test: exit 0
+  Test Files  46 passed (46)
+  Tests  379 passed (379)
+== lint: exit 0
+== tsc: exit ?
+== protected: exit ?

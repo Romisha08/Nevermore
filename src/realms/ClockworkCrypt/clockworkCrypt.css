@@ -1,0 +1,216 @@
+/* ─── The Clockwork Crypt: realm-only styles (Spec 04 phase 4) ──────────────
+   No colours here: art colours come from content/palette through the SVG and
+   inline styles. Every keyframe uses only transform and opacity. Loops follow
+   design-system.md: ambient 2–8 s, large slow objects 35–120 s, and linear
+   timing only for constant-rate mechanical rotation (A1). Still scene and
+   reduced motion stop all of them.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* A moving platform travels its track and back (8 s, alternate). */
+@keyframes crypt-platform {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--travel, 300px));
+  }
+}
+
+/* One-off curiosity reactions. */
+@keyframes crypt-hop {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  30% {
+    transform: translate(10px, -14px);
+  }
+  60% {
+    transform: translate(22px, 0);
+  }
+}
+@keyframes crypt-key-turn {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(1080deg);
+  }
+}
+@keyframes crypt-nudge {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(24deg);
+  }
+}
+@keyframes crypt-wave {
+  from {
+    transform: rotate(-18deg);
+  }
+  to {
+    transform: rotate(22deg);
+  }
+}
+@keyframes crypt-puff {
+  0% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(-70px) scale(1.5);
+    opacity: 0;
+  }
+}
+@keyframes crypt-flip {
+  0% {
+    transform: scaleY(0.2);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* Tick-Tock (task 4.4): a soft lid-plate blink every 5 s and one small happy hop. */
+@keyframes crypt-blink {
+  0%,
+  90%,
+  100% {
+    transform: scaleY(0.15);
+  }
+  95% {
+    transform: scaleY(1);
+  }
+}
+.crypt-blink {
+  animation: crypt-blink 5s ease-in-out infinite;
+}
+@keyframes crypt-owl-hop {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* World reveal after the first-entry cinematic (task 4.5f, design 5.3.6): one soft rise. */
+@keyframes crypt-reveal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes crypt-reveal-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+[data-crypt-reveal="on"] [data-layer-art="l0-sky"] {
+  animation: crypt-reveal-fade 1.2s ease-out 0.4s both;
+}
+[data-crypt-reveal="on"] [data-layer-art="l1-clockhouse"] {
+  animation: crypt-reveal-rise 1.4s ease-out 0.5s both;
+}
+[data-crypt-reveal="on"] [data-layer-art="l2-far-valley"] {
+  animation: crypt-reveal-rise 1.4s ease-out 0.65s both;
+}
+[data-crypt-reveal="on"] [data-layer-art="l3-mid-valley"] {
+  animation: crypt-reveal-rise 1.4s ease-out 0.8s both;
+}
+[data-crypt-reveal="on"] [data-window-glow] {
+  animation: crypt-reveal-fade 1.6s ease-out both;
+}
+
+/* A songbird crossing once (5 to 8 s, the one-time reveal exception D35), and its wing plates. */
+@keyframes crypt-bird-cross {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--cross, 1800px));
+  }
+}
+@keyframes crypt-bird-wing {
+  from {
+    transform: rotate(-14deg);
+  }
+  to {
+    transform: rotate(16deg);
+  }
+}
+/* The finale: birds lift off in an arc, and the clock face lights from the centre outward. */
+@keyframes crypt-bird-lift {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--lift-x, 300px), var(--lift-y, -300px));
+    opacity: 0;
+  }
+}
+@keyframes crypt-face-light {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* "Through the clockwork" (task 4.5): runs in the transition shell, outside the environment. */
+@media (prefers-reduced-motion: reduce) {
+  [data-crypt-entry] *,
+  [data-crypt-finale] * {
+    animation: none !important;
+  }
+}
+
+/* The three activity objects brighten when their button is pointed at or focused. */
+[data-crypt-halo] {
+  transition: opacity 0.2s ease-out;
+}
+[data-realm="clockwork-crypt"]:has(
+    [data-hotspot="repair-the-gears"]:is(:hover, :focus-visible)
+  )
+  [data-crypt-halo="repair-the-gears"],
+[data-realm="clockwork-crypt"]:has(
+    [data-hotspot="number-bridge"]:is(:hover, :focus-visible)
+  )
+  [data-crypt-halo="number-bridge"],
+[data-realm="clockwork-crypt"]:has(
+    [data-hotspot="balancing-machine"]:is(:hover, :focus-visible)
+  )
+  [data-crypt-halo="balancing-machine"] {
+  opacity: 0.95 !important;
+}
+
+[data-still="true"] [data-crypt-env] *,
+[data-crypt-env][data-still="true"] * {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-crypt-env] * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

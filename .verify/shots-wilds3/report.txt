@@ -1,0 +1,2 @@
+hub 1366x768  {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":null,"bar":null}}
+hub-portrait 390x844  {"viewport":[390,844],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[251,12,374,56],"lanterns":[151,18,239,50],"tray":[16,680,306,828],"board":null,"bar":null}}

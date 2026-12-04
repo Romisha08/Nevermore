@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <!-- Society Hall layer 4: candles and wall lanterns (design §7.1) -->
+  <defs>
+    <radialGradient id="hall-flame-glow">
+      <stop offset="0" stop-color="#FFCF7A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F4A832" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="680" cy="496" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="674" y="506" width="12" height="34" rx="2" fill="#F5EDD6"/>
+  <path d="M674 510 Q677 516 674 520" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M680 486 C686 496 685 503 680 505 C675 503 674 496 680 486 Z" fill="#F4A832"/>
+  <path d="M680 493 C683 499 682 503 680 504 C678 503 677 499 680 493 Z" fill="#FBF7EE"/>
+  <circle cx="702" cy="506" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="696" y="516" width="12" height="24" rx="2" fill="#F5EDD6"/>
+  <path d="M696 520 Q699 526 696 530" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M702 496 C708 506 707 513 702 515 C697 513 696 506 702 496 Z" fill="#F4A832"/>
+  <path d="M702 503 C705 509 704 513 702 514 C700 513 699 509 702 503 Z" fill="#FBF7EE"/>
+  <circle cx="898" cy="500" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="892" y="510" width="12" height="30" rx="2" fill="#F5EDD6"/>
+  <path d="M892 514 Q895 520 892 524" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M898 490 C904 500 903 507 898 509 C893 507 892 500 898 490 Z" fill="#F4A832"/>
+  <path d="M898 497 C901 503 900 507 898 508 C896 507 895 503 898 497 Z" fill="#FBF7EE"/>
+  <circle cx="920" cy="508" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="914" y="518" width="12" height="22" rx="2" fill="#F5EDD6"/>
+  <path d="M914 522 Q917 528 914 532" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M920 498 C926 508 925 515 920 517 C915 515 914 508 920 498 Z" fill="#F4A832"/>
+  <path d="M920 505 C923 511 922 515 920 516 C918 515 917 511 920 505 Z" fill="#FBF7EE"/>
+  <path d="M255 236 Q285 252 315 236 M285 250 V236 M270 250 H300" fill="none" stroke="#C8A96E" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="255" cy="204" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="249" y="214" width="12" height="22" rx="2" fill="#F5EDD6"/>
+  <path d="M249 218 Q252 224 249 228" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M255 194 C261 204 260 211 255 213 C250 211 249 204 255 194 Z" fill="#F4A832"/>
+  <path d="M255 201 C258 207 257 211 255 212 C253 211 252 207 255 201 Z" fill="#FBF7EE"/>
+  <circle cx="285" cy="196" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="279" y="206" width="12" height="30" rx="2" fill="#F5EDD6"/>
+  <path d="M279 210 Q282 216 279 220" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M285 186 C291 196 290 203 285 205 C280 203 279 196 285 186 Z" fill="#F4A832"/>
+  <path d="M285 193 C288 199 287 203 285 204 C283 203 282 199 285 193 Z" fill="#FBF7EE"/>
+  <circle cx="315" cy="204" r="26" fill="url(#hall-flame-glow)"/>
+  <rect x="309" y="214" width="12" height="22" rx="2" fill="#F5EDD6"/>
+  <path d="M309 218 Q312 224 309 228" fill="none" stroke="#FBF7EE" stroke-width="2"/>
+  <path d="M315 194 C321 204 320 211 315 213 C310 211 309 204 315 194 Z" fill="#F4A832"/>
+  <path d="M315 201 C318 207 317 211 315 212 C313 211 312 207 315 201 Z" fill="#FBF7EE"/>
+  <circle cx="560" cy="470" r="46" fill="url(#hall-flame-glow)"/>
+  <path d="M560 420 V432" stroke="#C8A96E" stroke-width="4"/>
+  <path d="M542 448 L548 432 L572 432 L578 448 Z" fill="#2E2654" stroke="#C8A96E" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="545" y="448" width="30" height="40" rx="4" fill="#FFCF7A"/>
+  <path d="M560 456 C566 465 565 474 560 478 C555 474 554 465 560 456 Z" fill="#FBF7EE"/>
+  <rect x="545" y="448" width="30" height="40" rx="4" fill="none" stroke="#C8A96E" stroke-width="3"/>
+  <path d="M542 488 L578 488 L572 498 L548 498 Z" fill="#2E2654" stroke="#C8A96E" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="1040" cy="470" r="46" fill="url(#hall-flame-glow)"/>
+  <path d="M1040 420 V432" stroke="#C8A96E" stroke-width="4"/>
+  <path d="M1022 448 L1028 432 L1052 432 L1058 448 Z" fill="#2E2654" stroke="#C8A96E" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="1025" y="448" width="30" height="40" rx="4" fill="#FFCF7A"/>
+  <path d="M1040 456 C1046 465 1045 474 1040 478 C1035 474 1034 465 1040 456 Z" fill="#FBF7EE"/>
+  <rect x="1025" y="448" width="30" height="40" rx="4" fill="none" stroke="#C8A96E" stroke-width="3"/>
+  <path d="M1022 488 L1058 488 L1052 498 L1028 498 Z" fill="#2E2654" stroke="#C8A96E" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

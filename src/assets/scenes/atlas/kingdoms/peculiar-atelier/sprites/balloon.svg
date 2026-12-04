@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+<!-- peculiar-atelier: balloon sprite -->
+<path d="M50 10C78 10 88 34 74 56L58 70H42L26 56C12 34 22 10 50 10Z" fill="#7B3FA0"/><path d="M50 10C64 10 70 34 62 56L56 70H44L38 56C30 34 36 10 50 10Z" fill="#8B2252" opacity="0.8"/><path d="M58 18C72 24 76 38 70 50" stroke="#C4A8FF" stroke-width="2" fill="none" opacity="0.6"/><path d="M44 70L42 82M56 70L58 82" stroke="#C8A96E" stroke-width="1.5"/><rect x="40" y="82" width="20" height="12" fill="#8B4513"/>
+</svg>

@@ -1,0 +1,5 @@
+.verify\spec03-baseline.json:57: "src/main.tsx": "6cfe579e8079017420b29a7e50aea373bc042139995b8f8b8dcfb0494f49145b",
+DEPENDENCIES.md:74: `framer-motion@12.23.6` declares `motion-dom` and `motion-utils` as `^12.23.6`. That range let npm install `motion-dom@12.43.0`, which no longer exports `activeAnimations`, and the production build fa
+DEPENDENCIES.md:90: npm run build
+DEPENDENCIES.md:106: | `npm run build` | 0 | 445 modules; JS 446.20 kB (143.35 kB gzip), CSS 14.46 kB |
+DEPENDENCIES.md:123: Remaining dev-only findings, accepted because the only fix is a major upgrade:

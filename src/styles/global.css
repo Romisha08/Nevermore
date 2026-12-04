@@ -1,0 +1,226 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Nevermore — Global Stylesheet
+   Tailwind directives, CSS custom properties, font loading, focus ring,
+   reduced-motion rules.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Font Loading ───────────────────────────────────────────────────────────
+   Custom fonts will be placed in public/fonts/ and loaded here.
+   System fallback stacks are active for Spec 1.
+   Replace src values with actual font files when available.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* Display font: Cinzel Decorative — Victorian gothic headings */
+/* @font-face {
+  font-family: 'Cinzel Decorative';
+  src: url('/fonts/CinzelDecorative-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+} */
+
+/* Body font: Lora — warm literary text */
+/* @font-face {
+  font-family: 'Lora';
+  src: url('/fonts/Lora-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lora';
+  src: url('/fonts/Lora-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+} */
+
+/* UI font: Nunito — rounded, child-friendly labels */
+/* @font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+} */
+
+/* ─── CSS Custom Properties ──────────────────────────────────────────────────
+   Design tokens available as CSS variables for use outside Tailwind utilities.
+   ─────────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Background */
+  --color-night-deep: #0d0a1a;
+  --color-night-mid: #1a1430;
+  --color-night-surface: #241d42;
+  --color-night-elevated: #2e2654;
+
+  /* Surface */
+  --color-parchment-dark: #c8a96e;
+  --color-parchment-mid: #e8d5a3;
+  --color-parchment-light: #f5edd6;
+  --color-parchment-pale: #fbf7ee;
+
+  /* Accent */
+  --color-moon-purple: #9b6dff;
+  --color-moon-purple-light: #c4a8ff;
+  --color-lantern-amber: #f4a832;
+  --color-lantern-amber-light: #ffcf7a;
+  --color-mist-blue: #6ba3d6;
+  --color-mist-blue-light: #a8c8e8;
+  --color-moss-green: #4a7c59;
+  --color-moss-green-light: #7db896;
+  --color-copper-rust: #c4622d;
+  --color-ink-black: #1c1424;
+  --color-ghost-white: #eef0f8;
+
+  /* Realm identity */
+  --color-realm-wilds: #3d7a5e;
+  --color-realm-athenaeum: #4a3580;
+  --color-realm-crypt: #8b4513;
+  --color-realm-conservatory: #2d5a3d;
+  --color-realm-atelier: #7b3fa0;
+  --color-realm-hearth: #8b2252;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --touch-min: 44px;
+  --touch-comfortable: 56px;
+
+  /* Z-index */
+  --z-base: 0;
+  --z-raised: 10;
+  --z-overlay: 20;
+  --z-modal: 30;
+  --z-toast: 40;
+  --z-top: 50;
+
+  /* Typography */
+  --font-display: 'Cinzel Decorative', 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  --font-body: 'Lora', Georgia, 'Times New Roman', Times, serif;
+  --font-ui: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ─── Base Styles ────────────────────────────────────────────────────────────*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-parchment-light);
+  background-color: var(--color-night-deep);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Focus Ring (WCAG 2.1 SC 2.4.7) ───────────────────────────────────────
+   Visible for keyboard navigation, not shown for mouse clicks.
+   ─────────────────────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 3px solid var(--color-moon-purple);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Reduced Motion (WCAG 2.1 SC 1.4.3) ───────────────────────────────────
+   Disables CSS keyframe animations and transitions.
+   Framer Motion components additionally use useReducedMotion() hook.
+   Covers both ambient environmental CSS animations and UI transitions.
+   ─────────────────────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Typography Defaults ───────────────────────────────────────────────────*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  margin: 0;
+}
+
+h1 {
+  font-size: 48px;
+}
+h2 {
+  font-size: 32px;
+}
+h3 {
+  font-size: 24px;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 16px;
+  margin: 0;
+}
+
+/* ─── Interactive Defaults ──────────────────────────────────────────────────*/
+button {
+  cursor: pointer;
+  font-family: var(--font-ui);
+  min-height: var(--touch-min);
+  min-width: var(--touch-min);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}

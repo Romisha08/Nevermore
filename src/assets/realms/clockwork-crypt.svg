@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Clockwork Crypt — numbers and mathematics realm">
+  <rect width="120" height="120" rx="12" fill="#120800"/>
+  <!-- Outer gear ring -->
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#8B4513" stroke-width="3"/>
+  <!-- Gear teeth (outer) -->
+  <g fill="#8B4513">
+    <rect x="56" y="10" width="8" height="10" rx="2"/>
+    <rect x="56" y="100" width="8" height="10" rx="2"/>
+    <rect x="10" y="56" width="10" height="8" rx="2"/>
+    <rect x="100" y="56" width="10" height="8" rx="2"/>
+    <rect x="22" y="22" width="8" height="10" rx="2" transform="rotate(45, 26, 27)"/>
+    <rect x="88" y="22" width="8" height="10" rx="2" transform="rotate(-45, 92, 27)"/>
+    <rect x="22" y="88" width="8" height="10" rx="2" transform="rotate(-45, 26, 93)"/>
+    <rect x="88" y="88" width="8" height="10" rx="2" transform="rotate(45, 92, 93)"/>
+  </g>
+  <!-- Inner clock face -->
+  <circle cx="60" cy="60" r="36" fill="#1C1004" stroke="#C4622D" stroke-width="2"/>
+  <!-- Clock hour marks -->
+  <g stroke="#C4622D" stroke-width="2" stroke-linecap="round">
+    <line x1="60" y1="28" x2="60" y2="34"/>
+    <line x1="60" y1="86" x2="60" y2="92"/>
+    <line x1="28" y1="60" x2="34" y2="60"/>
+    <line x1="86" y1="60" x2="92" y2="60"/>
+  </g>
+  <!-- Clock hands -->
+  <line x1="60" y1="60" x2="60" y2="38" stroke="#F5EDD6" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="60" y1="60" x2="76" y2="66" stroke="#C4622D" stroke-width="2" stroke-linecap="round"/>
+  <!-- Centre pin -->
+  <circle cx="60" cy="60" r="4" fill="#C4622D"/>
+  <circle cx="60" cy="60" r="2" fill="#8B4513"/>
+  <!-- Small gear accent -->
+  <circle cx="92" cy="92" r="12" fill="none" stroke="#8B4513" stroke-width="2"/>
+  <g fill="#8B4513">
+    <rect x="89" y="78" width="6" height="5" rx="1"/>
+    <rect x="89" y="101" width="6" height="5" rx="1"/>
+    <rect x="78" y="89" width="5" height="6" rx="1"/>
+    <rect x="101" y="89" width="5" height="6" rx="1"/>
+  </g>
+  <circle cx="92" cy="92" r="4" fill="#C4622D"/>
+</svg>

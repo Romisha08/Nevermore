@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+<!-- whispering-wilds: spore sprite -->
+<defs>
+<radialGradient id="halo-amber"><stop offset="0" stop-color="#FFCF7A" stop-opacity="0.75"/><stop offset="0.4" stop-color="#F4A832" stop-opacity="0.25"/><stop offset="1" stop-color="#F4A832" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-purple"><stop offset="0" stop-color="#C4A8FF" stop-opacity="0.7"/><stop offset="0.45" stop-color="#9B6DFF" stop-opacity="0.22"/><stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-pale"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.7"/><stop offset="0.45" stop-color="#A8C8E8" stop-opacity="0.22"/><stop offset="1" stop-color="#A8C8E8" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="50" cy="50" r="40" fill="url(#halo-purple)"/><circle cx="50" cy="50" r="9" fill="#C4A8FF"/><circle cx="47" cy="47" r="3" fill="#EEF0F8"/>
+</svg>

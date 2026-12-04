@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 320" width="110" height="320" aria-hidden="true">
+<defs>
+<linearGradient id="wf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.55"/><stop offset="0.5" stop-color="#6BA3D6" stop-opacity="0.4"/><stop offset="1" stop-color="#6BA3D6" stop-opacity="0.2"/></linearGradient>
+<radialGradient id="pool" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.5"/><stop offset="1" stop-color="#6BA3D6" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M26 8H84V250H26Z" fill="url(#wf)"/><path d="M34 10V248" stroke="#EEF0F8" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="28 12"/><path d="M46 10V248" stroke="#EEF0F8" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="28 12"/><path d="M56 10V248" stroke="#EEF0F8" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="28 12"/><path d="M66 10V248" stroke="#EEF0F8" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="28 12"/><path d="M76 10V248" stroke="#EEF0F8" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="28 12"/><rect x="20" y="2" width="70" height="10" rx="3" fill="#A9742F"/><ellipse cx="55" cy="272" rx="52" ry="34" fill="url(#pool)"/>
+</svg>

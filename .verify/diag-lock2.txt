@@ -1,0 +1,124 @@
+
+
+ProcessId       : 12792
+ParentProcessId : 6256
+ExecutablePath  : C:\Program 
+                  Files\nodej
+                  s\node.exe
+CommandLine     : "C:\Program
+                   Files\node
+                  js\\node.ex
+                  e"  "C:\Pro
+                  gram Files\
+                  nodejs\\nod
+                  e_modules\n
+                  pm\bin\npm-
+                  cli.js" 
+                  run dev
+
+ProcessId       : 6636
+ParentProcessId : 21160
+ExecutablePath  : C:\Program 
+                  Files\nodej
+                  s\node.exe
+CommandLine     : "node"   "C
+                  :\Users\rom
+                  is\nevermor
+                  e\node_modu
+                  les\.bin\\.
+                  .\vite\bin\
+                  vite.js" 
+
+ProcessId       : 3392
+ParentProcessId : 6636
+ExecutablePath  : C:\Users\ro
+                  mis\nevermo
+                  re\node_mod
+                  ules\@esbui
+                  ld\win32-x6
+                  4\esbuild.e
+                  xe
+CommandLine     : C:\Users\ro
+                  mis\nevermo
+                  re\node_mod
+                  ules\@esbui
+                  ld\win32-x6
+                  4\esbuild.e
+                  xe --servic
+                  e=0.25.12 
+                  --ping
+
+ProcessId       : 936
+ParentProcessId : 17680
+ExecutablePath  : C:\Program 
+                  Files\nodej
+                  s\node.exe
+CommandLine     : "C:\Program
+                   Files\node
+                  js\\node.ex
+                  e"  "C:\Pro
+                  gram Files\
+                  nodejs\\nod
+                  e_modules\n
+                  pm\bin\npm-
+                  cli.js" 
+                  run dev
+
+ProcessId       : 18028
+ParentProcessId : 15184
+ExecutablePath  : C:\Program 
+                  Files\nodej
+                  s\node.exe
+CommandLine     : "node"   "C
+                  :\Users\rom
+                  is\nevermor
+                  e\node_modu
+                  les\.bin\\.
+                  .\vite\bin\
+                  vite.js" 
+
+ProcessId       : 23920
+ParentProcessId : 18028
+ExecutablePath  : C:\Users\ro
+                  mis\nevermo
+                  re\node_mod
+                  ules\@esbui
+                  ld\win32-x6
+                  4\esbuild.e
+                  xe
+CommandLine     : C:\Users\ro
+                  mis\nevermo
+                  re\node_mod
+                  ules\@esbui
+                  ld\win32-x6
+                  4\esbuild.e
+                  xe --servic
+                  e=0.25.12 
+                  --ping
+
+ProcessId       : 8540
+ParentProcessId : 2432
+ExecutablePath  : C:\Program 
+                  Files\nodej
+                  s\node.exe
+CommandLine     : "C:\Program
+                   Files\node
+                  js\\node.ex
+                  e"  "C:\Pro
+                  gram Files\
+                  nodejs\\nod
+                  e_modules\n
+                  pm\bin\npx-
+                  cli.js" 
+                  vitest run 
+                  --reporter=
+                  verbose --r
+                  eporter=jso
+                  n --outputF
+                  ile=.verify
+                  \f3-test-re
+                  sults.json
+
+
+
+STEP_DONE

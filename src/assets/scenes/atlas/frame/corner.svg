@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" aria-hidden="true">
+<!-- Corner ornament -->
+<g fill="none" stroke="#C8A96E" stroke-linecap="round" opacity="0.85"><path d="M8 8H140M8 8V140" stroke-width="3"/><path d="M18 18H110M18 18V110" stroke-width="1.4"/><path d="M18 18Q60 26 62 62Q26 60 18 18Z" stroke-width="1.6"/><path d="M62 62Q90 70 108 50M62 62Q70 90 50 108" stroke-width="1.6"/><circle cx="62" cy="62" r="6" stroke-width="1.6"/><path d="M110 18Q126 22 130 34M18 110Q22 126 34 130" stroke-width="1.4"/></g><circle cx="62" cy="62" r="2.6" fill="#F4A832"/>
+</svg>

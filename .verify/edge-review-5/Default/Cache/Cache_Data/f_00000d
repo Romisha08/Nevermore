@@ -1,0 +1,318 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/scenes/Opening/components/StormBackdrop.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=f90fdcff"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import { motion, useReducedMotion } from "/node_modules/.vite/deps/framer-motion.js?v=f90fdcff";
+import castleDoorGlow from "/src/assets/scenes/opening/castle-door-glow.svg?import";
+import castleWindows from "/src/assets/scenes/opening/castle-windows.svg?import";
+import castle from "/src/assets/scenes/opening/castle.svg?import";
+import cloudsBack from "/src/assets/scenes/opening/clouds-back.svg?import";
+import cloudsFront from "/src/assets/scenes/opening/clouds-front.svg?import";
+import hill from "/src/assets/scenes/opening/hill.svg?import";
+import moon from "/src/assets/scenes/opening/moon.svg?import";
+import sky from "/src/assets/scenes/opening/sky.svg?import";
+import {
+  APPROACH_DURATION_S,
+  APPROACH_ORIGIN,
+  approachScale,
+  CLOUDS_BACK_DRIFT_S,
+  CLOUDS_FRONT_DRIFT_S,
+  DOOR_GLOW_DURATION_S,
+  DRIFT_OVERSIZE,
+  MOON_GLOW_DURATION_S,
+  PORTRAIT_SKY_POSITION_CLASS,
+  REDUCED_MOTION_DIM_OPACITY,
+  STORM_SCENE_LABEL,
+  WINDOW_FLICKER_DURATION_S
+} from "/src/scenes/Opening/stormConfig.ts";
+import { useIsPortrait } from "/src/scenes/Opening/useIsPortrait.ts";
+const fullBleed = "absolute inset-0 h-full w-full object-cover select-none";
+function Layer({ name, approaching, instant, reduceMotion, portrait, children }) {
+  const scale = approaching && !reduceMotion ? approachScale(name, portrait) : 1;
+  return /* @__PURE__ */ jsxDEV(
+    motion.div,
+    {
+      "data-layer": name,
+      className: "absolute inset-0",
+      style: { transformOrigin: APPROACH_ORIGIN },
+      initial: false,
+      animate: { scale },
+      transition: instant ? { duration: 0 } : { duration: APPROACH_DURATION_S, ease: "easeInOut" },
+      children
+    },
+    void 0,
+    false,
+    {
+      fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+      lineNumber: 84,
+      columnNumber: 5
+    },
+    this
+  );
+}
+_c = Layer;
+function LayerImage({ src, className = "", style }) {
+  return /* @__PURE__ */ jsxDEV("img", { src, alt: "", "aria-hidden": "true", draggable: false, className: `${fullBleed} ${className}`, style }, void 0, false, {
+    fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+    lineNumber: 99,
+    columnNumber: 10
+  }, this);
+}
+_c2 = LayerImage;
+function DriftingImage({ src, duration, reduceMotion }) {
+  return /* @__PURE__ */ jsxDEV("div", { className: "absolute", style: { inset: DRIFT_OVERSIZE }, children: /* @__PURE__ */ jsxDEV(
+    LayerImage,
+    {
+      src,
+      className: `${PORTRAIT_SKY_POSITION_CLASS} ${reduceMotion ? "" : "animate-fog-drift"}`,
+      style: reduceMotion ? void 0 : { animationDuration: `${String(duration)}s` }
+    },
+    void 0,
+    false,
+    {
+      fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+      lineNumber: 106,
+      columnNumber: 7
+    },
+    this
+  ) }, void 0, false, {
+    fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+    lineNumber: 105,
+    columnNumber: 5
+  }, this);
+}
+_c3 = DriftingImage;
+export function StormBackdrop({
+  approaching,
+  doorsOpen,
+  instant = false,
+  lightning,
+  fog,
+  rain,
+  magicBack,
+  magicFront,
+  className = ""
+}) {
+  _s();
+  const reduceMotion = useReducedMotion() ?? false;
+  const portrait = useIsPortrait();
+  const layer = { approaching, instant, reduceMotion, portrait };
+  return /* @__PURE__ */ jsxDEV("div", { className: `absolute inset-0 overflow-hidden bg-night-deep ${className}`, children: [
+    /* @__PURE__ */ jsxDEV("div", { role: "img", "aria-label": STORM_SCENE_LABEL, className: "absolute inset-0", children: [
+      /* @__PURE__ */ jsxDEV(Layer, { name: "sky", ...layer, children: /* @__PURE__ */ jsxDEV(LayerImage, { src: sky }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 139,
+        columnNumber: 11
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 138,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "moon", ...layer, children: /* @__PURE__ */ jsxDEV(
+        LayerImage,
+        {
+          src: moon,
+          className: `${PORTRAIT_SKY_POSITION_CLASS} ${reduceMotion ? "" : "animate-glow-pulse"}`,
+          style: reduceMotion ? void 0 : { animationDuration: `${String(MOON_GLOW_DURATION_S)}s` }
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+          lineNumber: 142,
+          columnNumber: 11
+        },
+        this
+      ) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 141,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "lightning", ...layer, children: lightning }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 148,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "cloudsBack", ...layer, children: /* @__PURE__ */ jsxDEV(DriftingImage, { src: cloudsBack, duration: CLOUDS_BACK_DRIFT_S, reduceMotion }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 152,
+        columnNumber: 11
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 151,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "hill", ...layer, children: /* @__PURE__ */ jsxDEV(LayerImage, { src: hill }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 155,
+        columnNumber: 11
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 154,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "castle", ...layer, children: /* @__PURE__ */ jsxDEV(LayerImage, { src: castle }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 158,
+        columnNumber: 11
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 157,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "windows", ...layer, children: /* @__PURE__ */ jsxDEV(
+        LayerImage,
+        {
+          src: castleWindows,
+          className: reduceMotion ? "" : "animate-flicker",
+          style: reduceMotion ? void 0 : { animationDuration: `${String(WINDOW_FLICKER_DURATION_S)}s` }
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+          lineNumber: 161,
+          columnNumber: 11
+        },
+        this
+      ) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 160,
+        columnNumber: 9
+      }, this),
+      doorsOpen && /* @__PURE__ */ jsxDEV(Layer, { name: "doorGlow", ...layer, children: /* @__PURE__ */ jsxDEV(
+        motion.img,
+        {
+          src: castleDoorGlow,
+          alt: "",
+          "aria-hidden": "true",
+          draggable: false,
+          className: fullBleed,
+          initial: instant ? false : { opacity: 0 },
+          animate: { opacity: 1 },
+          transition: instant ? { duration: 0 } : { duration: DOOR_GLOW_DURATION_S, ease: "easeOut" }
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+          lineNumber: 169,
+          columnNumber: 13
+        },
+        this
+      ) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 168,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "magicBack", ...layer, children: magicBack }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 181,
+        columnNumber: 9
+      }, this),
+      reduceMotion && // Reduced motion: no scaling; the scene brightens from 85% to 100% instead.
+      /* @__PURE__ */ jsxDEV(
+        motion.div,
+        {
+          "data-layer": "reducedMotionDim",
+          "aria-hidden": "true",
+          className: "pointer-events-none absolute inset-0 bg-night-deep",
+          initial: false,
+          animate: { opacity: approaching ? 0 : REDUCED_MOTION_DIM_OPACITY },
+          transition: instant ? { duration: 0 } : { duration: APPROACH_DURATION_S, ease: "easeInOut" }
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+          lineNumber: 186,
+          columnNumber: 9
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "cloudsFront", ...layer, children: /* @__PURE__ */ jsxDEV(DriftingImage, { src: cloudsFront, duration: CLOUDS_FRONT_DRIFT_S, reduceMotion }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 196,
+        columnNumber: 11
+      }, this) }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 195,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "fog", ...layer, children: fog }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 198,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(Layer, { name: "magicFront", ...layer, children: magicFront }, void 0, false, {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 201,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+      lineNumber: 137,
+      columnNumber: 7
+    }, this),
+    rain,
+    /* @__PURE__ */ jsxDEV(
+      "div",
+      {
+        "aria-hidden": "true",
+        "data-layer": "vignette",
+        className: "pointer-events-none absolute inset-0",
+        style: { background: "radial-gradient(ellipse at 50% 55%, rgba(13, 10, 26, 0) 55%, rgba(13, 10, 26, 0.7) 100%)" }
+      },
+      void 0,
+      false,
+      {
+        fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+        lineNumber: 209,
+        columnNumber: 7
+      },
+      this
+    )
+  ] }, void 0, true, {
+    fileName: "C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx",
+    lineNumber: 136,
+    columnNumber: 5
+  }, this);
+}
+_s(StormBackdrop, "ebAMwNS9E2Q37kRZUycx+H9p3Wo=", false, function() {
+  return [useReducedMotion, useIsPortrait];
+});
+_c4 = StormBackdrop;
+var _c, _c2, _c3, _c4;
+$RefreshReg$(_c, "Layer");
+$RefreshReg$(_c2, "LayerImage");
+$RefreshReg$(_c3, "DriftingImage");
+$RefreshReg$(_c4, "StormBackdrop");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/romis/nevermore/src/scenes/Opening/components/StormBackdrop.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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cUJBQXFCd0IsTUFBTSxZQUFZO0FBQUE7QUFBQSxRQU43RjtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEsTUFNK0Y7QUFBQSxNQUdqRyx1QkFBQyxTQUFNLE1BQUssZUFBYyxHQUFJcUIsT0FDNUIsaUNBQUMsaUJBQWMsS0FBS2pELGFBQWEsVUFBVVEsc0JBQXNCLGdCQUFqRTtBQUFBO0FBQUE7QUFBQTtBQUFBLGFBQTRGLEtBRDlGO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFFQTtBQUFBLE1BQ0EsdUJBQUMsU0FBTSxNQUFLLE9BQU0sR0FBSXlDLE9BQ25CTCxpQkFESDtBQUFBO0FBQUE7QUFBQTtBQUFBLGFBRUE7QUFBQSxNQUNBLHVCQUFDLFNBQU0sTUFBSyxjQUFhLEdBQUlLLE9BQzFCRix3QkFESDtBQUFBO0FBQUE7QUFBQTtBQUFBLGFBRUE7QUFBQSxTQWxFRjtBQUFBO0FBQUE7QUFBQTtBQUFBLFdBbUVBO0FBQUEsSUFFQ0Y7QUFBQUEsSUFHRDtBQUFBLE1BQUM7QUFBQTtBQUFBLFFBQ0MsZUFBWTtBQUFBLFFBQ1osY0FBVztBQUFBLFFBQ1gsV0FBVTtBQUFBLFFBQ1YsT0FBTyxFQUFFTSxZQUFZLDJGQUEyRjtBQUFBO0FBQUEsTUFKbEg7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLElBSW9IO0FBQUEsT0E3RXRIO0FBQUE7QUFBQTtBQUFBO0FBQUEsU0ErRUE7QUFFSjtBQUFDSCxHQWpHZVAsZUFBYTtBQUFBLFVBV045QyxrQkFDSnFCLGFBQWE7QUFBQTtBQUFBLE1BWmhCeUI7QUFBYSxJQUFBWixJQUFBSyxLQUFBTSxLQUFBWTtBQUFBLGFBQUF2QixJQUFBO0FBQUEsYUFBQUssS0FBQTtBQUFBLGFBQUFNLEtBQUE7QUFBQSxhQUFBWSxLQUFBIiwibmFtZXMiOlsibW90aW9uIiwidXNlUmVkdWNlZE1vdGlvbiIsImNhc3RsZURvb3JHbG93IiwiY2FzdGxlV2luZG93cyIsImNhc3RsZSIsImNsb3Vkc0JhY2siLCJjbG91ZHNGcm9udCIsImhpbGwiLCJtb29uIiwic2t5IiwiQVBQUk9BQ0hfRFVSQVRJT05fUyIsIkFQUFJPQUNIX09SSUdJTiIsImFwcHJvYWNoU2NhbGUiLCJDTE9VRFNfQkFDS19EUklGVF9TIiwiQ0xPVURTX0ZST05UX0RSSUZUX1MiLCJET09SX0dMT1dfRFVSQVRJT05fUyIsIkRSSUZUX09WRVJTSVpFIiwiTU9PTl9HTE9XX0RVUkFUSU9OX1MiLCJQT1JUUkFJVF9TS1lfUE9TSVRJT05fQ0xBU1MiLCJSRURVQ0VEX01PVElPTl9ESU1fT1BBQ0lUWSIsIlNUT1JNX1NDRU5FX0xBQkVMIiwiV0lORE9XX0ZMSUNLRVJfRFVSQVRJT05fUyIsInVzZUlzUG9ydHJhaXQiLCJmdWxsQmxlZWQiLCJMYXllciIsIm5hbWUiLCJhcHByb2FjaGluZyIsImluc3RhbnQiLCJyZWR1Y2VNb3Rpb24iLCJwb3J0cmFpdCIsImNoaWxkcmVuIiwic2NhbGUiLCJ0cmFuc2Zvcm1PcmlnaW4iLCJkdXJhdGlvbiIsImVhc2UiLCJfYyIsIkxheWVySW1hZ2UiLCJzcmMiLCJjbGFzc05hbWUiLCJzdHlsZSIsIl9jMiIsIkRyaWZ0aW5nSW1hZ2UiLCJpbnNldCIsInVuZGVmaW5lZCIsImFuaW1hdGlvbkR1cmF0aW9uIiwiU3RyaW5nIiwiX2MzIiwiU3Rvcm1CYWNrZHJvcCIsImRvb3JzT3BlbiIsImxpZ2h0bmluZyIsImZvZyIsInJhaW4iLCJtYWdpY0JhY2siLCJtYWdpY0Zyb250IiwiX3MiLCJsYXllciIsIm9wYWNpdHkiLCJiYWNrZ3JvdW5kIiwiX2M0Il0sImlnbm9yZUxpc3QiOltdLCJzb3VyY2VzIjpbIlN0b3JtQmFja2Ryb3AudHN4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgQ1NTUHJvcGVydGllcywgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnXG5pbXBvcnQgeyBtb3Rpb24sIHVzZVJlZHVjZWRNb3Rpb24gfSBmcm9tICdmcmFtZXItbW90aW9uJ1xuXG5pbXBvcnQgY2FzdGxlRG9vckdsb3cgZnJvbSAnQGFzc2V0cy9zY2VuZXMvb3BlbmluZy9jYXN0bGUtZG9vci1nbG93LnN2ZydcbmltcG9ydCBjYXN0bGVXaW5kb3dzIGZyb20gJ0Bhc3NldHMvc2NlbmVzL29wZW5pbmcvY2FzdGxlLXdpbmRvd3Muc3ZnJ1xuaW1wb3J0IGNhc3RsZSBmcm9tICdAYXNzZXRzL3NjZW5lcy9vcGVuaW5nL2Nhc3RsZS5zdmcnXG5pbXBvcnQgY2xvdWRzQmFjayBmcm9tICdAYXNzZXRzL3NjZW5lcy9vcGVuaW5nL2Nsb3Vkcy1iYWNrLnN2ZydcbmltcG9ydCBjbG91ZHNGcm9udCBmcm9tICdAYXNzZXRzL3NjZW5lcy9vcGVuaW5nL2Nsb3Vkcy1mcm9udC5zdmcnXG5pbXBvcnQgaGlsbCBmcm9tICdAYXNzZXRzL3NjZW5lcy9vcGVuaW5nL2hpbGwuc3ZnJ1xuaW1wb3J0IG1vb24gZnJvbSAnQGFzc2V0cy9zY2VuZXMvb3BlbmluZy9tb29uLnN2ZydcbmltcG9ydCBza3kgZnJvbSAnQGFzc2V0cy9zY2VuZXMvb3BlbmluZy9za3kuc3ZnJ1xuXG5pbXBvcnQge1xuICBBUFBST0FDSF9EVVJBVElPTl9TLFxuICBBUFBST0FDSF9PUklHSU4sXG4gIGFwcHJvYWNoU2NhbGUsXG4gIENMT1VEU19CQUNLX0RSSUZUX1MsXG4gIENMT1VEU19GUk9OVF9EUklGVF9TLFxuICBET09SX0dMT1dfRFVSQVRJT05fUyxcbiAgRFJJRlRfT1ZFUlNJWkUsXG4gIE1PT05fR0xPV19EVVJBVElPTl9TLFxuICBQT1JUUkFJVF9TS1lfUE9TSVRJT05fQ0xBU1MsXG4gIFJFRFVDRURfTU9USU9OX0RJTV9PUEFDSVRZLFxuICBTVE9STV9TQ0VORV9MQUJFTCxcbiAgV0lORE9XX0ZMSUNLRVJfRFVSQVRJT05fUyxcbn0gZnJvbSAnLi4vc3Rvcm1Db25maWcnXG5pbXBvcnQgdHlwZSB7IFN0b3JtTGF5ZXIgfSBmcm9tICcuLi9zdG9ybUNvbmZpZydcbmltcG9ydCB7IHVzZUlzUG9ydHJhaXQgfSBmcm9tICcuLi91c2VJc1BvcnRyYWl0J1xuXG5leHBvcnQgaW50ZXJmYWNlIFN0b3JtQmFja2Ryb3BQcm9wcyB7XG4gIC8qKiBUaGUgdmlldyBkcmlmdHMgdG93YXJkIHRoZSBjYXN0bGUgKHRydWUgZnJvbSB0aGUgYGFwcHJvYWNoYCBiZWF0IG9ud2FyZCkgKi9cbiAgYXBwcm9hY2hpbmc6IGJvb2xlYW5cbiAgLyoqIFRoZSBjYXN0bGUgZG9vcnMgYXJlIG9wZW4gKHRydWUgZnJvbSB0aGUgYGRvb3JzYCBiZWF0IG9ud2FyZCkgKi9cbiAgZG9vcnNPcGVuOiBib29sZWFuXG4gIC8qKiBSZW5kZXIgZW5kIHN0YXRlcyB3aXRoIG5vIHRyYW5zaXRpb24sIGZvciBleGFtcGxlIGFmdGVyIFNraXAgKi9cbiAgaW5zdGFudD86IGJvb2xlYW5cbiAgLyoqIExpZ2h0bmluZyBsYXllciAoZGVzaWduIMKnNi4xIGxheWVyIDMpLCByZW5kZXJlZCBiZWhpbmQgdGhlIGNsb3VkcyAqL1xuICBsaWdodG5pbmc/OiBSZWFjdE5vZGVcbiAgLyoqIEZvZyBsYXllciAobGF5ZXIgMTApLCByZW5kZXJlZCBpbiBmcm9udCBvZiB0aGUgY2FzdGxlICovXG4gIGZvZz86IFJlYWN0Tm9kZVxuICAvKiogUmFpbiBsYXllciAobGF5ZXIgMTEpLCByZW5kZXJlZCBvdXRzaWRlIHRoZSBzY2FsZWQgd29ybGQgKi9cbiAgcmFpbj86IFJlYWN0Tm9kZVxuICAvKiogV2lzcHMgYW5kIGZpcmVmbGllcyBhcm91bmQgdGhlIGNhc3RsZSwgYmVoaW5kIHRoZSBmcm9udCBjbG91ZHMgYW5kIGZvZyAqL1xuICBtYWdpY0JhY2s/OiBSZWFjdE5vZGVcbiAgLyoqIEZvcmVncm91bmQgd2lzcHMgYW5kIG5lYXIgZmlyZWZsaWVzLCBpbiBmcm9udCBvZiB0aGUgZm9nICovXG4gIG1hZ2ljRnJvbnQ/OiBSZWFjdE5vZGVcbiAgY2xhc3NOYW1lPzogc3RyaW5nXG59XG5cbmNvbnN0IGZ1bGxCbGVlZCA9ICdhYnNvbHV0ZSBpbnNldC0wIGgtZnVsbCB3LWZ1bGwgb2JqZWN0LWNvdmVyIHNlbGVjdC1ub25lJ1xuXG5pbnRlcmZhY2UgTGF5ZXJQcm9wcyB7XG4gIG5hbWU6IFN0b3JtTGF5ZXJcbiAgYXBwcm9hY2hpbmc6IGJvb2xlYW5cbiAgaW5zdGFudDogYm9vbGVhblxuICByZWR1Y2VNb3Rpb246IGJvb2xlYW5cbiAgcG9ydHJhaXQ6IGJvb2xlYW5cbiAgY2hpbGRyZW46IFJlYWN0Tm9kZVxufVxuXG4vKiogT25lIGZ1bGwtYmxlZWQgbGF5ZXIgdGhhdCBzY2FsZXMgdG93YXJkIHRoZSBkb29ycyBkdXJpbmcgdGhlIGFwcHJvYWNoLiAqL1xuZnVuY3Rpb24gTGF5ZXIoeyBuYW1lLCBhcHByb2FjaGluZywgaW5zdGFudCwgcmVkdWNlTW90aW9uLCBwb3J0cmFpdCwgY2hpbGRyZW4gfTogTGF5ZXJQcm9wcykge1xuICBjb25zdCBzY2FsZSA9IGFwcHJvYWNoaW5nICYmICFyZWR1Y2VNb3Rpb24gPyBhcHByb2FjaFNjYWxlKG5hbWUsIHBvcnRyYWl0KSA6IDFcbiAgcmV0dXJuIChcbiAgICA8bW90aW9uLmRpdlxuICAgICAgZGF0YS1sYXllcj17bmFtZX1cbiAgICAgIGNsYXNzTmFtZT1cImFic29sdXRlIGluc2V0LTBcIlxuICAgICAgc3R5bGU9e3sgdHJhbnNmb3JtT3JpZ2luOiBBUFBST0FDSF9PUklHSU4gfX1cbiAgICAgIGluaXRpYWw9e2ZhbHNlfVxuICAgICAgYW5pbWF0ZT17eyBzY2FsZSB9fVxuICAgICAgdHJhbnNpdGlvbj17aW5zdGFudCA/IHsgZHVyYXRpb246IDAgfSA6IHsgZHVyYXRpb246IEFQUFJPQUNIX0RVUkFUSU9OX1MsIGVhc2U6ICdlYXNlSW5PdXQnIH19XG4gICAgPlxuICAgICAge2NoaWxkcmVufVxuICAgIDwvbW90aW9uLmRpdj5cbiAgKVxufVxuXG4vKiogQSBkZWNvcmF0aXZlIGxheWVyIGltYWdlOiBoaWRkZW4gZnJvbSBzY3JlZW4gcmVhZGVycyAoZGVzaWduIMKnNi44KS4gKi9cbmZ1bmN0aW9uIExheWVySW1hZ2UoeyBzcmMsIGNsYXNzTmFtZSA9ICcnLCBzdHlsZSB9OiB7IHNyYzogc3RyaW5nOyBjbGFzc05hbWU/OiBzdHJpbmc7IHN0eWxlPzogQ1NTUHJvcGVydGllcyB9KSB7XG4gIHJldHVybiA8aW1nIHNyYz17c3JjfSBhbHQ9XCJcIiBhcmlhLWhpZGRlbj1cInRydWVcIiBkcmFnZ2FibGU9e2ZhbHNlfSBjbGFzc05hbWU9e2Ake2Z1bGxCbGVlZH0gJHtjbGFzc05hbWV9YH0gc3R5bGU9e3N0eWxlfSAvPlxufVxuXG4vKiogQSBjbG91ZCBsYXllciwgb3ZlcnNpemVkIHNvIGl0cyBzbG93IGRyaWZ0IG5ldmVyIHJldmVhbHMgYW4gZWRnZS4gKi9cbmZ1bmN0aW9uIERyaWZ0aW5nSW1hZ2UoeyBzcmMsIGR1cmF0aW9uLCByZWR1Y2VNb3Rpb24gfTogeyBzcmM6IHN0cmluZzsgZHVyYXRpb246IG51bWJlcjsgcmVkdWNlTW90aW9uOiBib29sZWFuIH0pIHtcbiAgcmV0dXJuIChcbiAgICA8ZGl2IGNsYXNzTmFtZT1cImFic29sdXRlXCIgc3R5bGU9e3sgaW5zZXQ6IERSSUZUX09WRVJTSVpFIH19PlxuICAgICAgPExheWVySW1hZ2VcbiAgICAgICAgc3JjPXtzcmN9XG4gICAgICAgIGNsYXNzTmFtZT17YCR7UE9SVFJBSVRfU0tZX1BPU0lUSU9OX0NMQVNTfSAke3JlZHVjZU1vdGlvbiA/ICcnIDogJ2FuaW1hdGUtZm9nLWRyaWZ0J31gfVxuICAgICAgICBzdHlsZT17cmVkdWNlTW90aW9uID8gdW5kZWZpbmVkIDogeyBhbmltYXRpb25EdXJhdGlvbjogYCR7U3RyaW5nKGR1cmF0aW9uKX1zYCB9fVxuICAgICAgLz5cbiAgICA8L2Rpdj5cbiAgKVxufVxuXG4vKipcbiAqIFRoZSBzdG9ybSBzY2VuZSBhcnR3b3JrIChkZXNpZ24gwqc2LjEpOiBhIHN0YWNrIG9mIGZ1bGwtYmxlZWQgU1ZHIGxheWVycyBvbiBhXG4gKiBzaGFyZWQgMTYwMMOXOTAwIGFydGJvYXJkLiBTdG9yeSBiZWF0cyBhcmUgcGFzc2VkIGluIGFzIGJvb2xlYW5zLCBzbyB0aGlzXG4gKiBjb21wb25lbnQgaG9sZHMgbm8gdGltaW5nIGxvZ2ljIG9mIGl0cyBvd24uXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBTdG9ybUJhY2tkcm9wKHtcbiAgYXBwcm9hY2hpbmcsXG4gIGRvb3JzT3BlbixcbiAgaW5zdGFudCA9IGZhbHNlLFxuICBsaWdodG5pbmcsXG4gIGZvZyxcbiAgcmFpbixcbiAgbWFnaWNCYWNrLFxuICBtYWdpY0Zyb250LFxuICBjbGFzc05hbWUgPSAnJyxcbn06IFN0b3JtQmFja2Ryb3BQcm9wcykge1xuICBjb25zdCByZWR1Y2VNb3Rpb24gPSB1c2VSZWR1Y2VkTW90aW9uKCkgPz8gZmFsc2VcbiAgY29uc3QgcG9ydHJhaXQgPSB1c2VJc1BvcnRyYWl0KClcbiAgY29uc3QgbGF5ZXIgPSB7IGFwcHJvYWNoaW5nLCBpbnN0YW50LCByZWR1Y2VNb3Rpb24sIHBvcnRyYWl0IH1cblxuICByZXR1cm4gKFxuICAgIDxkaXYgY2xhc3NOYW1lPXtgYWJzb2x1dGUgaW5zZXQtMCBvdmVyZmxvdy1oaWRkZW4gYmctbmlnaHQtZGVlcCAke2NsYXNzTmFtZX1gfT5cbiAgICAgIDxkaXYgcm9sZT1cImltZ1wiIGFyaWEtbGFiZWw9e1NUT1JNX1NDRU5FX0xBQkVMfSBjbGFzc05hbWU9XCJhYnNvbHV0ZSBpbnNldC0wXCI+XG4gICAgICAgIDxMYXllciBuYW1lPVwic2t5XCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8TGF5ZXJJbWFnZSBzcmM9e3NreX0gLz5cbiAgICAgICAgPC9MYXllcj5cbiAgICAgICAgPExheWVyIG5hbWU9XCJtb29uXCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8TGF5ZXJJbWFnZVxuICAgICAgICAgICAgc3JjPXttb29ufVxuICAgICAgICAgICAgY2xhc3NOYW1lPXtgJHtQT1JUUkFJVF9TS1lfUE9TSVRJT05fQ0xBU1N9ICR7cmVkdWNlTW90aW9uID8gJycgOiAnYW5pbWF0ZS1nbG93LXB1bHNlJ31gfVxuICAgICAgICAgICAgc3R5bGU9e3JlZHVjZU1vdGlvbiA/IHVuZGVmaW5lZCA6IHsgYW5pbWF0aW9uRHVyYXRpb246IGAke1N0cmluZyhNT09OX0dMT1dfRFVSQVRJT05fUyl9c2AgfX1cbiAgICAgICAgICAvPlxuICAgICAgICA8L0xheWVyPlxuICAgICAgICA8TGF5ZXIgbmFtZT1cImxpZ2h0bmluZ1wiIHsuLi5sYXllcn0+XG4gICAgICAgICAge2xpZ2h0bmluZ31cbiAgICAgICAgPC9MYXllcj5cbiAgICAgICAgPExheWVyIG5hbWU9XCJjbG91ZHNCYWNrXCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8RHJpZnRpbmdJbWFnZSBzcmM9e2Nsb3Vkc0JhY2t9IGR1cmF0aW9uPXtDTE9VRFNfQkFDS19EUklGVF9TfSByZWR1Y2VNb3Rpb249e3JlZHVjZU1vdGlvbn0gLz5cbiAgICAgICAgPC9MYXllcj5cbiAgICAgICAgPExheWVyIG5hbWU9XCJoaWxsXCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8TGF5ZXJJbWFnZSBzcmM9e2hpbGx9IC8+XG4gICAgICAgIDwvTGF5ZXI+XG4gICAgICAgIDxMYXllciBuYW1lPVwiY2FzdGxlXCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8TGF5ZXJJbWFnZSBzcmM9e2Nhc3RsZX0gLz5cbiAgICAgICAgPC9MYXllcj5cbiAgICAgICAgPExheWVyIG5hbWU9XCJ3aW5kb3dzXCIgey4uLmxheWVyfT5cbiAgICAgICAgICA8TGF5ZXJJbWFnZVxuICAgICAgICAgICAgc3JjPXtjYXN0bGVXaW5kb3dzfVxuICAgICAgICAgICAgY2xhc3NOYW1lPXtyZWR1Y2VNb3Rpb24gPyAnJyA6ICdhbmltYXRlLWZsaWNrZXInfVxuICAgICAgICAgICAgc3R5bGU9e3JlZHVjZU1vdGlvbiA/IHVuZGVmaW5lZCA6IHsgYW5pbWF0aW9uRHVyYXRpb246IGAke1N0cmluZyhXSU5ET1dfRkxJQ0tFUl9EVVJBVElPTl9TKX1zYCB9fVxuICAgICAgICAgIC8+XG4gICAgICAgIDwvTGF5ZXI+XG4gICAgICAgIHtkb29yc09wZW4gJiYgKFxuICAgICAgICAgIDxMYXllciBuYW1lPVwiZG9vckdsb3dcIiB7Li4ubGF5ZXJ9PlxuICAgICAgICAgICAgPG1vdGlvbi5pbWdcbiAgICAgICAgICAgICAgc3JjPXtjYXN0bGVEb29yR2xvd31cbiAgICAgICAgICAgICAgYWx0PVwiXCJcbiAgICAgICAgICAgICAgYXJpYS1oaWRkZW49XCJ0cnVlXCJcbiAgICAgICAgICAgICAgZHJhZ2dhYmxlPXtmYWxzZX1cbiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtmdWxsQmxlZWR9XG4gICAgICAgICAgICAgIGluaXRpYWw9e2luc3RhbnQgPyBmYWxzZSA6IHsgb3BhY2l0eTogMCB9fVxuICAgICAgICAgICAgICBhbmltYXRlPXt7IG9wYWNpdHk6IDEgfX1cbiAgICAgICAgICAgICAgdHJhbnNpdGlvbj17aW5zdGFudCA/IHsgZHVyYXRpb246IDAgfSA6IHsgZHVyYXRpb246IERPT1JfR0xPV19EVVJBVElPTl9TLCBlYXNlOiAnZWFzZU91dCcgfX1cbiAgICAgICAgICAgIC8+XG4gICAgICAgICAgPC9MYXllcj5cbiAgICAgICAgKX1cbiAgICAgICAgPExheWVyIG5hbWU9XCJtYWdpY0JhY2tcIiB7Li4ubGF5ZXJ9PlxuICAgICAgICAgIHttYWdpY0JhY2t9XG4gICAgICAgIDwvTGF5ZXI+XG4gICAgICAgIHtyZWR1Y2VNb3Rpb24gJiYgKFxuICAgICAgICAgIC8vIFJlZHVjZWQgbW90aW9uOiBubyBzY2FsaW5nOyB0aGUgc2NlbmUgYnJpZ2h0ZW5zIGZyb20gODUlIHRvIDEwMCUgaW5zdGVhZC5cbiAgICAgICAgICA8bW90aW9uLmRpdlxuICAgICAgICAgICAgZGF0YS1sYXllcj1cInJlZHVjZWRNb3Rpb25EaW1cIlxuICAgICAgICAgICAgYXJpYS1oaWRkZW49XCJ0cnVlXCJcbiAgICAgICAgICAgIGNsYXNzTmFtZT1cInBvaW50ZXItZXZlbnRzLW5vbmUgYWJzb2x1dGUgaW5zZXQtMCBiZy1uaWdodC1kZWVwXCJcbiAgICAgICAgICAgIGluaXRpYWw9e2ZhbHNlfVxuICAgICAgICAgICAgYW5pbWF0ZT17eyBvcGFjaXR5OiBhcHByb2FjaGluZyA/IDAgOiBSRURVQ0VEX01PVElPTl9ESU1fT1BBQ0lUWSB9fVxuICAgICAgICAgICAgdHJhbnNpdGlvbj17aW5zdGFudCA/IHsgZHVyYXRpb246IDAgfSA6IHsgZHVyYXRpb246IEFQUFJPQUNIX0RVUkFUSU9OX1MsIGVhc2U6ICdlYXNlSW5PdXQnIH19XG4gICAgICAgICAgLz5cbiAgICAgICAgKX1cbiAgICAgICAgPExheWVyIG5hbWU9XCJjbG91ZHNGcm9udFwiIHsuLi5sYXllcn0+XG4gICAgICAgICAgPERyaWZ0aW5nSW1hZ2Ugc3JjPXtjbG91ZHNGcm9udH0gZHVyYXRpb249e0NMT1VEU19GUk9OVF9EUklGVF9TfSByZWR1Y2VNb3Rpb249e3JlZHVjZU1vdGlvbn0gLz5cbiAgICAgICAgPC9MYXllcj5cbiAgICAgICAgPExheWVyIG5hbWU9XCJmb2dcIiB7Li4ubGF5ZXJ9PlxuICAgICAgICAgIHtmb2d9XG4gICAgICAgIDwvTGF5ZXI+XG4gICAgICAgIDxMYXllciBuYW1lPVwibWFnaWNGcm9udFwiIHsuLi5sYXllcn0+XG4gICAgICAgICAge21hZ2ljRnJvbnR9XG4gICAgICAgIDwvTGF5ZXI+XG4gICAgICA8L2Rpdj5cblxuICAgICAge3JhaW59XG5cbiAgICAgIHsvKiBWaWduZXR0ZSAoZGVzaWduIMKnNi4xIGxheWVyIDEyKSAqL31cbiAgICAgIDxkaXZcbiAgICAgICAgYXJpYS1oaWRkZW49XCJ0cnVlXCJcbiAgICAgICAgZGF0YS1sYXllcj1cInZpZ25ldHRlXCJcbiAgICAgICAgY2xhc3NOYW1lPVwicG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSBpbnNldC0wXCJcbiAgICAgICAgc3R5bGU9e3sgYmFja2dyb3VuZDogJ3JhZGlhbC1ncmFkaWVudChlbGxpcHNlIGF0IDUwJSA1NSUsIHJnYmEoMTMsIDEwLCAyNiwgMCkgNTUlLCByZ2JhKDEzLCAxMCwgMjYsIDAuNykgMTAwJSknIH19XG4gICAgICAvPlxuICAgIDwvZGl2PlxuICApXG59XG4iXSwiZmlsZSI6IkM6L1VzZXJzL3JvbWlzL25ldmVybW9yZS9zcmMvc2NlbmVzL09wZW5pbmcvY29tcG9uZW50cy9TdG9ybUJhY2tkcm9wLnRzeCJ9

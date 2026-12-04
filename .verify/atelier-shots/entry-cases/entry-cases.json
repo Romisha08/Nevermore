@@ -1,0 +1,44 @@
+{
+ "base": "http://localhost:4176",
+ "flagAfterFirst": false,
+ "pathAfterBack": "/atlas",
+ "results": [
+  {
+   "name": "1-first-entry",
+   "modes": [
+    "full"
+   ],
+   "maxBrushes": 5,
+   "maxStrokes": 9,
+   "shutterEverShown": false,
+   "veilAtAbout1s": 1,
+   "endedAtMs": 6654,
+   "hubAfter": true
+  },
+  {
+   "name": "2-leave-and-reenter",
+   "modes": [
+    "full"
+   ],
+   "maxBrushes": 5,
+   "maxStrokes": 9,
+   "shutterEverShown": false,
+   "veilAtAbout1s": 1,
+   "endedAtMs": 6571,
+   "hubAfter": true
+  },
+  {
+   "name": "3-refresh",
+   "modes": [
+    "full"
+   ],
+   "maxBrushes": 5,
+   "maxStrokes": 9,
+   "shutterEverShown": false,
+   "veilAtAbout1s": 1,
+   "endedAtMs": 6510,
+   "hubAfter": true
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- thornveil-conservatory: soft coastal mist (the landmark stays clear) -->
+<defs><radialGradient id="mist"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="546.5" cy="280.1" rx="116.1" ry="39.5" fill="url(#mist)" transform="rotate(80 546.5 280.1)"/>
+<ellipse cx="357.9" cy="534.9" rx="107.4" ry="36.5" fill="url(#mist)" transform="rotate(170 357.9 534.9)"/>
+<ellipse cx="216.7" cy="498.9" rx="134.8" ry="45.8" fill="url(#mist)" transform="rotate(210 216.7 498.9)"/>
+<ellipse cx="117" cy="355.8" rx="107.5" ry="36.5" fill="url(#mist)" transform="rotate(260 117 355.8)"/>
+<ellipse cx="397.6" cy="106.7" rx="112.6" ry="38.3" fill="url(#mist)" transform="rotate(20 397.6 106.7)"/>
+</svg>

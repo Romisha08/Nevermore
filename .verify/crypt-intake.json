@@ -1,0 +1,42 @@
+{
+ "mode": "delivered",
+ "dir": "C:\\Users\\romis\\nevermore\\src\\assets\\scenes\\realms\\clockwork-crypt",
+ "layers": [
+  {
+   "id": "l0-sky",
+   "file": "l0-sky.webp",
+   "status": "not delivered"
+  },
+  {
+   "id": "l1-clockhouse",
+   "file": "l1-clockhouse.webp",
+   "status": "not delivered"
+  },
+  {
+   "id": "l2-far-valley",
+   "file": "l2-far-valley.webp",
+   "status": "not delivered"
+  },
+  {
+   "id": "l3-mid-valley",
+   "file": "l3-mid-valley.webp",
+   "status": "not delivered"
+  },
+  {
+   "id": "l4-ledge",
+   "file": "l4-ledge.webp",
+   "status": "not delivered"
+  },
+  {
+   "id": "l5-bridge",
+   "file": "l5-bridge.webp",
+   "status": "not delivered"
+  }
+ ],
+ "budget": {
+  "decodedRasterMB": 0,
+  "totalTransferKB": 25.1,
+  "firstFrameKB": 25.1,
+  "problems": []
+ }
+}

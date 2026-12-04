@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.test.tsbuildinfo",
+    /* Test files need both browser DOM and Node.js APIs (Vitest runs in Node) */
+    "types": ["vite/client", "node", "vitest/globals"],
+    /* Tests don't need to be emitted */
+    "noEmit": true
+  },
+  "include": ["src/**/*.test.ts", "src/**/*.test.tsx", "src/test-setup.ts"]
+}

@@ -1,0 +1,61 @@
+{
+ "bundle": {
+  "chunks": [
+   {
+    "file": "entrance-CM4yaapB.js",
+    "rawKB": 537.39,
+    "gzipKB": 134.07,
+    "hasThree": true,
+    "forbidden": []
+   },
+   {
+    "file": "index-BIjLyBLZ.js",
+    "rawKB": 5.08,
+    "gzipKB": 2.29,
+    "hasThree": false,
+    "forbidden": []
+   }
+  ]
+ },
+ "perf": [],
+ "release": null,
+ "fallback": [
+  {
+   "case": "no-webgl2",
+   "decision": {
+    "mode": "css",
+    "reason": "no-webgl2"
+   },
+   "result": {
+    "mode": "css",
+    "reason": "no-webgl2"
+   },
+   "cssShown": true,
+   "entranceCanvasShown": false,
+   "contexts": 0,
+   "listeners": 0,
+   "canvases": 0,
+   "threeLoaded": false
+  },
+  {
+   "case": "software-renderer",
+   "decision": {
+    "mode": "css",
+    "reason": "software:ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+   },
+   "result": {
+    "mode": "css",
+    "reason": "software:ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+   },
+   "cssShown": true,
+   "entranceCanvasShown": false,
+   "contexts": 0,
+   "listeners": 0,
+   "canvases": 0,
+   "threeLoaded": false
+  }
+ ],
+ "stills": [],
+ "renderer": null,
+ "browser": null
+}

@@ -1,0 +1,4 @@
+src\App.tsx:1: import { RouterProvider } from 'react-router-dom'
+src\App.tsx:4: import { AudioControls } from '@ui/AudioControls'
+src\App.tsx:9: <RouterProvider router={router} />
+src\App.tsx:10: <AudioControls />

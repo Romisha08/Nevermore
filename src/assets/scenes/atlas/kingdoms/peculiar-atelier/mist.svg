@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- peculiar-atelier: soft coastal mist (the landmark stays clear) -->
+<defs><radialGradient id="mist"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="523.5" cy="294.1" rx="137.8" ry="46.9" fill="url(#mist)" transform="rotate(80 523.5 294.1)"/>
+<ellipse cx="452.8" cy="488.2" rx="143.6" ry="48.8" fill="url(#mist)" transform="rotate(140 452.8 488.2)"/>
+<ellipse cx="140.7" cy="226.5" rx="126.3" ry="42.9" fill="url(#mist)" transform="rotate(300 140.7 226.5)"/>
+<ellipse cx="249.3" cy="135.6" rx="135.9" ry="46.2" fill="url(#mist)" transform="rotate(340 249.3 135.6)"/>
+</svg>

@@ -1,0 +1,37 @@
+skip   opening/gothic-ambience.wav (exists; use --force to regenerate)
+skip   opening/storm-rain.wav (exists; use --force to regenerate)
+skip   opening/wind-soft.wav (exists; use --force to regenerate)
+skip   opening/thunder-distant.wav (exists; use --force to regenerate)
+skip   opening/door-open.wav (exists; use --force to regenerate)
+skip   opening/title-reveal.wav (exists; use --force to regenerate)
+skip   intro/society-hall.wav (exists; use --force to regenerate)
+skip   intro/hearth-crackle.wav (exists; use --force to regenerate)
+skip   sfx/characters/morrow-chime.wav (exists; use --force to regenerate)
+skip   sfx/ui/button-click.wav (exists; use --force to regenerate)
+skip   sfx/ui/begin-adventure.wav (exists; use --force to regenerate)
+skip   atlas/atlas-theme.wav (exists; use --force to regenerate)
+skip   atlas/sea-night.wav (exists; use --force to regenerate)
+skip   atlas/wind-chimes.wav (exists; use --force to regenerate)
+skip   sfx/ui/realm-select.wav (exists; use --force to regenerate)
+skip   sfx/ui/realm-enter.wav (exists; use --force to regenerate)
+write  sfx/realm/pick.wav  0.25s  peak 0.12
+write  sfx/realm/place.wav  0.35s  peak 0.14
+write  sfx/realm/hint.wav  0.6s  peak 0.12
+write  sfx/realm/reveal.wav  1.8s  peak 0.18
+write  sfx/realm/finale.wav  2.6s  peak 0.2
+write  sfx/realm/note-1.wav  0.9s  peak 0.14
+write  sfx/realm/note-2.wav  0.9s  peak 0.14
+write  sfx/realm/note-3.wav  0.9s  peak 0.14
+write  sfx/realm/note-4.wav  0.9s  peak 0.14
+write  sfx/realm/note-5.wav  0.9s  peak 0.14
+write  sfx/realm/wilds-grow.wav  0.9s  peak 0.14
+write  sfx/realm/athenaeum-page.wav  0.5s  peak 0.1
+write  sfx/realm/crypt-gear-lock.wav  0.25s  peak 0.12
+write  sfx/realm/conservatory-water.wav  0.4s  peak 0.12
+write  sfx/realm/atelier-snap.wav  0.3s  peak 0.12
+write  sfx/realm/hearth-glow.wav  1.2s  peak 0.14
+write  sfx/feedback/correct-answer.wav  0.7s  peak 0.16
+write  sfx/feedback/incorrect-answer.wav  0.6s  peak 0.1
+write  sfx/feedback/encouragement.wav  0.9s  peak 0.14
+write  sfx/feedback/challenge-complete.wav  1.4s  peak 0.18
+Done: 20 written, 16 skipped. Output: c:\Users\romis\nevermore\public\audio

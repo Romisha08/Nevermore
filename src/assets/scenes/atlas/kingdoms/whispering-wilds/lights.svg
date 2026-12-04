@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- whispering-wilds: windows, lanterns and glows -->
+<defs>
+<radialGradient id="halo-amber"><stop offset="0" stop-color="#FFCF7A" stop-opacity="0.75"/><stop offset="0.4" stop-color="#F4A832" stop-opacity="0.25"/><stop offset="1" stop-color="#F4A832" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-purple"><stop offset="0" stop-color="#C4A8FF" stop-opacity="0.7"/><stop offset="0.45" stop-color="#9B6DFF" stop-opacity="0.22"/><stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-pale"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.7"/><stop offset="0.45" stop-color="#A8C8E8" stop-opacity="0.22"/><stop offset="1" stop-color="#A8C8E8" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="230" cy="321.9" r="12.6" fill="url(#halo-purple)"/><circle cx="230" cy="321.9" r="3.2" fill="#C4A8FF"/>
+<circle cx="245" cy="334.2" r="16.8" fill="url(#halo-purple)"/><circle cx="245" cy="334.2" r="4.2" fill="#C4A8FF"/>
+<circle cx="400" cy="316.5" r="21" fill="url(#halo-purple)"/><circle cx="400" cy="316.5" r="5.3" fill="#C4A8FF"/>
+<circle cx="415" cy="336.9" r="12.6" fill="url(#halo-purple)"/><circle cx="415" cy="336.9" r="3.2" fill="#C4A8FF"/>
+<circle cx="390" cy="399.2" r="16.8" fill="url(#halo-purple)"/><circle cx="390" cy="399.2" r="4.2" fill="#C4A8FF"/>
+<circle cx="250" cy="406.5" r="21" fill="url(#halo-purple)"/><circle cx="250" cy="406.5" r="5.3" fill="#C4A8FF"/>
+<circle cx="200" cy="291.9" r="12.6" fill="url(#halo-purple)"/><circle cx="200" cy="291.9" r="3.2" fill="#C4A8FF"/>
+<circle cx="450" cy="289.2" r="16.8" fill="url(#halo-purple)"/><circle cx="450" cy="289.2" r="4.2" fill="#C4A8FF"/>
+<circle cx="330" cy="441.5" r="21" fill="url(#halo-purple)"/><circle cx="330" cy="441.5" r="5.3" fill="#C4A8FF"/>
+<circle cx="300" cy="461.9" r="12.6" fill="url(#halo-purple)"/><circle cx="300" cy="461.9" r="3.2" fill="#C4A8FF"/>
+<circle cx="160" cy="409.2" r="16.8" fill="url(#halo-purple)"/><circle cx="160" cy="409.2" r="4.2" fill="#C4A8FF"/>
+<circle cx="500" cy="316.5" r="21" fill="url(#halo-purple)"/><circle cx="500" cy="316.5" r="5.3" fill="#C4A8FF"/>
+<circle cx="360" cy="392" r="9.6" fill="url(#halo-amber)"/><circle cx="360" cy="392" r="2.4" fill="#FFCF7A"/>
+<circle cx="420" cy="428" r="9.6" fill="url(#halo-amber)"/><circle cx="420" cy="428" r="2.4" fill="#FFCF7A"/>
+<circle cx="300" cy="377" r="9.6" fill="url(#halo-amber)"/><circle cx="300" cy="377" r="2.4" fill="#FFCF7A"/>
+<ellipse cx="322" cy="322" rx="34" ry="40" fill="url(#halo-amber)"/><ellipse cx="322" cy="324" rx="7" ry="11" fill="#F4A832" opacity="0.9"/>
+<circle cx="391.9" cy="112.6" r="6.4" fill="url(#halo-purple)"/><circle cx="391.9" cy="112.6" r="1.6" fill="#C4A8FF"/>
+<circle cx="237.7" cy="238.5" r="6.4" fill="url(#halo-purple)"/><circle cx="237.7" cy="238.5" r="1.6" fill="#C4A8FF"/>
+<circle cx="407.4" cy="184.6" r="6.4" fill="url(#halo-purple)"/><circle cx="407.4" cy="184.6" r="1.6" fill="#C4A8FF"/>
+<circle cx="237.2" cy="216.8" r="6.4" fill="url(#halo-purple)"/><circle cx="237.2" cy="216.8" r="1.6" fill="#C4A8FF"/>
+<circle cx="237" cy="137.2" r="6.4" fill="url(#halo-purple)"/><circle cx="237" cy="137.2" r="1.6" fill="#C4A8FF"/>
+<circle cx="283.5" cy="143.5" r="6.4" fill="url(#halo-purple)"/><circle cx="283.5" cy="143.5" r="1.6" fill="#C4A8FF"/>
+</svg>

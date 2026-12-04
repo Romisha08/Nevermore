@@ -1,0 +1,26 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.4 [39m[90mC:/Users/romis/nevermore[39m
+
+ [32m✓[39m src/realms/PeculiarAtelier/entrance/entrance.test.ts [2m([22m[2m46 tests[22m[2m)[22m[32m 164[2mms[22m[39m
+ [32m✓[39m src/realms/PeculiarAtelier/atelier.content.test.ts [2m([22m[2m124 tests[22m[2m)[22m[33m 384[2mms[22m[39m
+[90mstderr[2m | src/realms/PeculiarAtelier/PeculiarAtelier.scene.test.tsx[2m > [22m[2mthe three activities (design §6.13–6.15)[2m > [22m[2mThe Impossible Invention: any parts work; the lever asks gently for another part first
+[22m[39mCannot update a component (`RealmShell`) while rendering a different component (`ImpossibleInvention`). To locate the bad setState() call inside `ImpossibleInvention`, follow the stack trace as described in https://react.dev/link/setstate-in-render
+
+ [32m✓[39m src/realms/PeculiarAtelier/components/AtelierEntrance.test.tsx [2m([22m[2m36 tests[22m[2m)[22m[33m 5918[2mms[22m[39m
+   [33m[2m✓[22m[39m first entry: The Living Brushes[2m > [22mplays the full cinematic over the kingdom, with five brushes, the veil and the doorway [33m 483[2mms[22m[39m
+   [33m[2m✓[22m[39m every entry plays The Living Brushes from the beginning (owner decision)[2m > [22mleaving for the Atlas and coming back plays it again, after Skip or part-way [33m 355[2mms[22m[39m
+   [33m[2m✓[22m[39m entrance audio stops at once (PA1)[2m > [22msurvives 10 mount/unmount runs with no sound, timer or listener left behind [33m 952[2mms[22m[39m
+ [32m✓[39m src/realms/PeculiarAtelier/PeculiarAtelier.scene.test.tsx [2m([22m[2m21 tests[22m[2m)[22m[33m 10582[2mms[22m[39m
+   [33m[2m✓[22m[39m The Peculiar Atelier in its shell[2m > [22mopens from the realm route: the real workshop, one h1, Back, three activities and the lanterns [33m 628[2mms[22m[39m
+   [33m[2m✓[22m[39m the three activities (design §6.13–6.15)[2m > [22mThe Impossible Invention: any parts work; the lever asks gently for another part first [33m 658[2mms[22m[39m
+   [33m[2m✓[22m[39m the three activities (design §6.13–6.15)[2m > [22mplaying The Impossible Invention completes it, lights a lantern and floats the invention over the workshop [33m 1883[2mms[22m[39m
+   [33m[2m✓[22m[39m the three activities (design §6.13–6.15)[2m > [22mDesign a Peculiar Creature: a blank carousel asks gently; waking saves the creature to the shelf [33m 1137[2mms[22m[39m
+   [33m[2m✓[22m[39m the three activities (design §6.13–6.15)[2m > [22mThe Colour Alchemy: a different colour is lovely and gently asks again; the request completes it and colours the mural [33m 1050[2mms[22m[39m
+   [33m[2m✓[22m[39m the Grand Inventorium finale (design §5.5)[2m > [22mthe second activity wakes the workshop once: the finale plays, Barnaby tosses his hat, and it ends awake [33m 1894[2mms[22m[39m
+   [33m[2m✓[22m[39m motion and layout[2m > [22mmounting and unmounting 10 times leaves no listeners or timers behind [33m 977[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[32m227 passed[39m[22m[90m (227)[39m
+[2m   Start at [22m 20:20:21
+[2m   Duration [22m 18.81s[2m (transform 2.47s, setup 2.77s, collect 8.01s, tests 17.05s, environment 8.85s, prepare 1.45s)[22m
+

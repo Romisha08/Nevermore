@@ -1,0 +1,16 @@
+start
+warmup EXIT=0
+desktop-ambient EXIT=0
+desktop-tap-1300 EXIT=0
+desktop3x-ambient-a EXIT=0
+desktop3x-ambient-b EXIT=-1073741819
+desktop3x-tap-0300 EXIT=0
+desktop3x-tap-0800 EXIT=0
+desktop3x-tap-1300 EXIT=0
+desktop3x-tap-2200 EXIT=0
+mobile-ambient EXIT=0
+mobile-tap-1300 EXIT=0
+mobile3x-ambient EXIT=0
+mobile3x-tap-0800 EXIT=0
+mobile3x-tap-1300 EXIT=0
+STEP_DONE

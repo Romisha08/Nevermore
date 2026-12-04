@@ -1,0 +1,16 @@
+ "browser": "Edg/157.0.4341.60",
+ "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001636) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+ Volume in drive C is OS
+ Volume Serial Number is 08E4-4357
+
+ Directory of c:\Users\romis\nevermore\.verify\a8-baseline
+
+23-11-2026  18:58    <DIR>          .
+23-11-2026  18:58    <DIR>          ..
+16-11-2026  17:25             6,775 DEPENDENCIES.md
+23-11-2026  18:58               559 listing.txt
+16-11-2026  15:50                87 npmrc.txt
+16-11-2026  17:17           285,687 package-lock.json
+16-11-2026  21:28             1,549 package.json
+               5 File(s)        294,657 bytes
+               2 Dir(s)  128,894,078,976 bytes free

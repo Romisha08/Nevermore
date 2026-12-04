@@ -1,0 +1,5 @@
+after-all EXIT=1 
+after-prod EXIT=0 
+before-all EXIT=1 
+before-prod EXIT=0 
+done 

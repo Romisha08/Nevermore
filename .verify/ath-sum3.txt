@@ -1,0 +1,16 @@
+suites 52 tests 325 passed 323 failed 2
+FILE C:/Users/romis/nevermore/src/realms/MidnightAthenaeum/MidnightAthenaeum.scene.test.tsx
+
+  The Midnight Athenaeum (REQ-R12, R17-02) Still scene and lite keep every control; Still runs no loops; level 3 shows the page-birds
+    AssertionError: expected '<div data-stage-artboard="" class="ab…' not to match /animate-/
+        at C:\Users\romis\nevermore\src\realms\MidnightAthenaeum\MidnightAthenaeum.scene.test.tsx:153:34
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20
+FILE C:/Users/romis/nevermore/src/realms/MidnightAthenaeum/components/AthenaeumEnvironment.test.tsx
+
+  Midnight Athenaeum environment (design §5.2) keeps animated elements within 60 (full) and 20 (lite), and none under Still scene
+    AssertionError: expected 1 to be +0 // Object.is equality
+        at C:\Users\romis\nevermore\src\realms\MidnightAthenaeum\components\AthenaeumEnvironment.test.tsx:69:70
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:155:11
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:752:26
+        at file:///C:/Users/romis/nevermore/node_modules/@vitest/runner/dist/chunk-hooks.js:1897:20
+        at new Promise (<anonymous>)

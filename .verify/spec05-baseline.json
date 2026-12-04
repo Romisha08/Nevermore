@@ -1,0 +1,22 @@
+{
+  "createdAt": "2026-12-04",
+  "node": "v24.12.0",
+  "npm": "11.6.2",
+  "test": {
+    "files": 133,
+    "filesFailed": 2,
+    "tests": 2719,
+    "passed": 2717,
+    "failed": 2,
+    "failures": [
+      "src/core/routing/realmRoute.test.tsx > opens whispering-wilds: loading view first, then the realm scene (timed out in 5000ms)",
+      "src/realms/ThornveilConservatory/components/ThornveilEntrance.test.tsx > clean-up > leaving part-way stops every timer and listener (timed out in 5000ms)"
+    ],
+    "note": "Full parallel run, started from C:\\ (upper-case drive). atlasAssets.test.ts passed in this run; it failed in the earlier run started from c:\\.",
+    "log": ".verify/spec05-baseline-test.log"
+  },
+  "lint": { "exit": 0, "errors": 0, "warnings": 10 },
+  "tsc": { "exit": 0 },
+  "build": { "exit": 0, "modules": 1010, "mainChunk": "516.44 kB (163.90 kB gzip)", "playerChunk": "599.76 kB (153.87 kB gzip)" },
+  "protectedHashes": ".verify/spec05-baseline-hashes.json"
+}

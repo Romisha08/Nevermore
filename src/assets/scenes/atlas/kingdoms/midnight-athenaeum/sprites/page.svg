@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+<!-- midnight-athenaeum: page sprite -->
+<g transform="rotate(-12 50 50)"><path d="M14 30Q32 22 50 30Q68 22 86 30V74Q68 66 50 74Q32 66 14 74Z" fill="#FBF7EE"/><path d="M50 30V74" stroke="#C8A96E" stroke-width="2"/><path d="M22 42H44M22 52H44M56 42H78M56 52H78" stroke="#C8A96E" stroke-width="1.5" opacity="0.6"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" aria-hidden="true">
+<!-- Crescent moon with a soft halo -->
+<defs><radialGradient id="moon-halo"><stop offset="0.3" stop-color="#C4A8FF" stop-opacity="0.35"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient><radialGradient id="moon-face" cx="0.62" cy="0.38" r="0.7"><stop offset="0" stop-color="#FBF7EE"/><stop offset="1" stop-color="#E8D5A3"/></radialGradient></defs>
+<circle cx="150" cy="150" r="148" fill="url(#moon-halo)"/>
+<path d="M150 70A80 80 0 1 0 210 205A64 64 0 1 1 150 70Z" fill="url(#moon-face)"/>
+<circle cx="120" cy="170" r="7" fill="#C8A96E" opacity="0.25"/><circle cx="132" cy="120" r="4" fill="#C8A96E" opacity="0.25"/>
+</svg>

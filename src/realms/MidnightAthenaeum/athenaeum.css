@@ -1,0 +1,151 @@
+/* ─── The Midnight Athenaeum: realm-only styles (Spec 04 phase 3) ────────────
+   Colours come from CSS variables that each board sets from content/palette,
+   so this file holds no colour of its own. Hover and focus responses use only
+   transform and opacity changes plus static glows; Still scene and reduced
+   motion turn the movement off. The global focus ring is never removed.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* ─── The three activity books on the dais ───────────────────────────────── */
+
+/* Hovering or focusing a book's button lifts that book and brightens its light. */
+[data-ath-book] .ath-book-lift {
+  transition: transform 0.2s ease-out;
+}
+[data-ath-book] .ath-book-halo {
+  transition: opacity 0.2s ease-out;
+}
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="letter-hunt"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="letter-hunt"]
+  .ath-book-lift,
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="words-come-alive"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="words-come-alive"]
+  .ath-book-lift,
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="broken-storybook"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="broken-storybook"]
+  .ath-book-lift {
+  transform: translateY(-14px) scale(1.06);
+}
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="letter-hunt"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="letter-hunt"]
+  .ath-book-halo,
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="words-come-alive"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="words-come-alive"]
+  .ath-book-halo,
+[data-realm="midnight-athenaeum"]:has(
+    [data-hotspot="broken-storybook"]:is(:hover, :focus-visible)
+  )
+  [data-ath-book="broken-storybook"]
+  .ath-book-halo {
+  opacity: 0.9 !important;
+}
+/* Still scene and reduced motion: the light brightens, nothing moves. */
+[data-still="true"] [data-ath-book] .ath-book-lift {
+  transition: none;
+  transform: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-ath-book] .ath-book-lift {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* ─── The activity boards ─────────────────────────────────────────────────── */
+
+[data-ath-board] {
+  border: 2px solid var(--ath-edge);
+  border-radius: 24px;
+  background: linear-gradient(180deg, var(--ath-panel-top), var(--ath-panel));
+  box-shadow:
+    0 0 0 4px var(--ath-edge-soft),
+    0 18px 48px var(--ath-shadow),
+    inset 0 0 36px var(--ath-inner);
+}
+
+/* Slots and cases: solid themed sockets; a filled or hinted one glows. */
+[data-ath-board] [data-drop-slot] {
+  border-style: solid;
+  border-color: var(--ath-slot-edge);
+  background: radial-gradient(
+    circle at 50% 40%,
+    var(--ath-slot-top),
+    var(--ath-slot)
+  );
+}
+[data-ath-board] [data-drop-slot][data-locked="true"] {
+  border-color: var(--ath-accent);
+  box-shadow: 0 0 16px var(--ath-glow);
+}
+[data-ath-board] [data-drop-slot][data-highlight="true"],
+[data-ath-board] [data-hint="true"] {
+  border-color: var(--ath-accent);
+  box-shadow: 0 0 0 4px var(--ath-glow);
+}
+
+/* Pieces: lift on hover, glow when held. */
+[data-ath-board] [data-piece] {
+  border-color: var(--ath-piece-edge);
+  background: radial-gradient(
+    circle at 50% 35%,
+    var(--ath-piece-top),
+    var(--ath-piece)
+  );
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.15s ease-out;
+}
+[data-ath-board] [data-piece]:hover,
+[data-ath-board] [data-piece]:focus-visible,
+[data-ath-board] [data-drop-slot]:hover,
+[data-ath-board] [data-drop-slot]:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px var(--ath-glow);
+}
+[data-ath-board] [data-piece][data-held="true"] {
+  border-color: var(--ath-accent);
+  box-shadow:
+    0 0 0 3px var(--ath-glow),
+    0 0 26px var(--ath-glow);
+}
+
+/* The letter blocks are bigger than the shared pieces, so the letter face is at least 48 px. */
+[data-ath-board="alcove"] [data-piece],
+[data-ath-board="alcove"] [data-drop-slot] {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+/* A word creature that has come alive keeps a soft halo. */
+[data-alive="true"] {
+  filter: drop-shadow(0 0 10px var(--ath-glow));
+}
+
+/* Under Still scene and reduced motion: no movement, glows only. */
+[data-ath-board][data-still="true"] * {
+  transition: none !important;
+}
+[data-ath-board][data-still="true"] [data-piece]:hover,
+[data-ath-board][data-still="true"] [data-piece]:focus-visible,
+[data-ath-board][data-still="true"] [data-drop-slot]:hover,
+[data-ath-board][data-still="true"] [data-drop-slot]:focus-visible {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-ath-board] * {
+    transition: none !important;
+  }
+  [data-ath-board] [data-piece]:hover,
+  [data-ath-board] [data-drop-slot]:hover {
+    transform: none;
+  }
+}

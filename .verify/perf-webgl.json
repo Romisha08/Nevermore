@@ -1,0 +1,270 @@
+{
+ "browser": "Edg/157.0.4341.60",
+ "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001636) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+ "modes": [
+  {
+   "mode": "full",
+   "viewport": "1920x1080",
+   "cpuThrottle": 1,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 188,
+   "allArtDrawnMs": 798,
+   "idle": {
+    "frames": 1261,
+    "medianMs": 7,
+    "p95Ms": 13.9,
+    "maxMs": 159.7,
+    "over50ms": 4,
+    "fps": 142.9
+   },
+   "hover": {
+    "frames": 1247,
+    "medianMs": 6.9,
+    "p95Ms": 13.9,
+    "maxMs": 298.5,
+    "over50ms": 5,
+    "fps": 144.9
+   },
+   "hoverToDetailsMs": {
+    "median": 21.7,
+    "max": 145
+   },
+   "end": {
+    "sea": "webgl",
+    "canvas": true,
+    "nodes": 259,
+    "imgs": 58,
+    "infiniteAnimations": 56,
+    "allAnimations": 56,
+    "camS": "0.5625"
+   }
+  },
+  {
+   "mode": "full-1280x720",
+   "viewport": "1280x720",
+   "cpuThrottle": 1,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 212,
+   "allArtDrawnMs": 565,
+   "idle": {
+    "frames": 1422,
+    "medianMs": 6.9,
+    "p95Ms": 7.3,
+    "maxMs": 55.7,
+    "over50ms": 1,
+    "fps": 144.9
+   },
+   "hover": {
+    "frames": 1407,
+    "medianMs": 6.9,
+    "p95Ms": 7.1,
+    "maxMs": 34.7,
+    "over50ms": 0,
+    "fps": 144.9
+   },
+   "hoverToDetailsMs": {
+    "median": 17.6,
+    "max": 24.5
+   },
+   "end": {
+    "sea": "webgl",
+    "canvas": true,
+    "nodes": 259,
+    "imgs": 58,
+    "infiniteAnimations": 56,
+    "allAnimations": 56,
+    "camS": "0.375"
+   }
+  },
+  {
+   "mode": "full-cpu4x",
+   "viewport": "1920x1080",
+   "cpuThrottle": 4,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 424,
+   "allArtDrawnMs": 2380,
+   "idle": {
+    "frames": 940,
+    "medianMs": 7.1,
+    "p95Ms": 14,
+    "maxMs": 34.9,
+    "over50ms": 0,
+    "fps": 140.8
+   },
+   "hover": {
+    "frames": 608,
+    "medianMs": 13.9,
+    "p95Ms": 27.8,
+    "maxMs": 97.2,
+    "over50ms": 6,
+    "fps": 71.9
+   },
+   "hoverToDetailsMs": {
+    "median": 62.4,
+    "max": 132.7
+   },
+   "end": {
+    "sea": "webgl",
+    "canvas": true,
+    "nodes": 259,
+    "imgs": 58,
+    "infiniteAnimations": 56,
+    "allAnimations": 56,
+    "camS": "0.5625"
+   }
+  },
+  {
+   "mode": "full-cpu6x",
+   "viewport": "1920x1080",
+   "cpuThrottle": 6,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 552,
+   "allArtDrawnMs": 3073,
+   "idle": {
+    "frames": 571,
+    "medianMs": 13.9,
+    "p95Ms": 27.8,
+    "maxMs": 69.4,
+    "over50ms": 3,
+    "fps": 71.9
+   },
+   "hover": {
+    "frames": 305,
+    "medianMs": 27.8,
+    "p95Ms": 76.4,
+    "maxMs": 138.9,
+    "over50ms": 26,
+    "fps": 36
+   },
+   "hoverToDetailsMs": {
+    "median": 112.4,
+    "max": 189.1
+   },
+   "end": {
+    "sea": "webgl",
+    "canvas": true,
+    "nodes": 250,
+    "imgs": 58,
+    "infiniteAnimations": 57,
+    "allAnimations": 57,
+    "camS": "0.5625"
+   }
+  },
+  {
+   "mode": "lite",
+   "viewport": "1920x1080",
+   "cpuThrottle": 1,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 84,
+   "allArtDrawnMs": 561,
+   "idle": {
+    "frames": 1440,
+    "medianMs": 6.9,
+    "p95Ms": 7.2,
+    "maxMs": 13.5,
+    "over50ms": 0,
+    "fps": 144.9
+   },
+   "hover": {
+    "frames": 1274,
+    "medianMs": 7,
+    "p95Ms": 13.9,
+    "maxMs": 104.1,
+    "over50ms": 4,
+    "fps": 142.9
+   },
+   "hoverToDetailsMs": {
+    "median": 15.7,
+    "max": 24.9
+   },
+   "end": {
+    "sea": "css",
+    "canvas": false,
+    "nodes": 235,
+    "imgs": 47,
+    "infiniteAnimations": 3,
+    "allAnimations": 3,
+    "camS": "0.5625"
+   }
+  },
+  {
+   "mode": "lite-cpu6x",
+   "viewport": "1920x1080",
+   "cpuThrottle": 6,
+   "reducedMotion": false,
+   "firstContentfulPaintMs": 824,
+   "allArtDrawnMs": 4289,
+   "idle": {
+    "frames": 1435,
+    "medianMs": 6.9,
+    "p95Ms": 7,
+    "maxMs": 14,
+    "over50ms": 0,
+    "fps": 144.9
+   },
+   "hover": {
+    "frames": 631,
+    "medianMs": 13.9,
+    "p95Ms": 41.7,
+    "maxMs": 152.7,
+    "over50ms": 20,
+    "fps": 71.9
+   },
+   "hoverToDetailsMs": {
+    "median": 88.8,
+    "max": 185.1
+   },
+   "end": {
+    "sea": "css",
+    "canvas": false,
+    "nodes": 235,
+    "imgs": 47,
+    "infiniteAnimations": 3,
+    "allAnimations": 3,
+    "camS": "0.5625"
+   }
+  },
+  {
+   "mode": "reduced-motion",
+   "viewport": "1920x1080",
+   "cpuThrottle": 1,
+   "reducedMotion": true,
+   "firstContentfulPaintMs": 80,
+   "allArtDrawnMs": 705,
+   "idle": {
+    "frames": 1442,
+    "medianMs": 6.9,
+    "p95Ms": 7.2,
+    "maxMs": 7.7,
+    "over50ms": 0,
+    "fps": 144.9
+   },
+   "hover": {
+    "frames": 1251,
+    "medianMs": 6.9,
+    "p95Ms": 7.3,
+    "maxMs": 125,
+    "over50ms": 6,
+    "fps": 144.9
+   },
+   "hoverToDetailsMs": {
+    "median": 13.1,
+    "max": 16.8
+   },
+   "end": {
+    "sea": "webgl",
+    "canvas": true,
+    "nodes": 258,
+    "imgs": 58,
+    "infiniteAnimations": 0,
+    "allAnimations": 0,
+    "camS": "0.5625"
+   }
+  }
+ ],
+ "heap": {
+  "usedBeforeMB": 4.21,
+  "usedAfter60sMB": 4.77,
+  "hovers": 83
+ }
+}

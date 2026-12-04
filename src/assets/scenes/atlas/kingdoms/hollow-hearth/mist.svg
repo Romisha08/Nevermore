@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- hollow-hearth: soft coastal mist (the landmark stays clear) -->
+<defs><radialGradient id="mist"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="392.2" cy="121.7" rx="108.3" ry="36.8" fill="url(#mist)" transform="rotate(20 392.2 121.7)"/>
+<ellipse cx="247.5" cy="519.3" rx="107.1" ry="36.4" fill="url(#mist)" transform="rotate(200 247.5 519.3)"/>
+<ellipse cx="118" cy="393.5" rx="138.7" ry="47.2" fill="url(#mist)" transform="rotate(250 118 393.5)"/>
+<ellipse cx="157.5" cy="183.7" rx="131.5" ry="44.7" fill="url(#mist)" transform="rotate(310 157.5 183.7)"/>
+<ellipse cx="244.2" cy="111.8" rx="113" ry="38.4" fill="url(#mist)" transform="rotate(340 244.2 111.8)"/>
+</svg>

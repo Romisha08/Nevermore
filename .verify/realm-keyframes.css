@@ -1,0 +1,240 @@
+/* ─── Spec 04: playable realms ──────────────────────────────────────────────
+   transform and opacity only. Small motions stay within 2–8 s, ease-in-out.
+   Constant-rate mechanical rotation (gears, propellers) is the only use of
+   linear timing (amendment A1, narrowed): hub turns take 60–90 s, a running
+   machine 8 s or slower. Amplitudes come from CSS variables per element.
+   Every loop pauses when the stage is hidden ([data-paused]) and stops under
+   Still scene ([data-still]); the global reduced-motion rule also applies.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* realm-leaf-drift — a leaf or petal wanders a little and turns. */
+@keyframes realm-leaf-drift {
+  from {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate(var(--drift-x, 18px), var(--drift-y, 26px)) rotate(var(--drift-turn, 24deg));
+  }
+}
+
+/* realm-mote-rise — a mote of pollen or dust rises and fades. */
+@keyframes realm-mote-rise {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  25% {
+    opacity: var(--mote-glow, 0.7);
+  }
+  75% {
+    opacity: var(--mote-glow, 0.7);
+  }
+  100% {
+    transform: translate(var(--mote-x, 8px), var(--mote-y, -30px));
+    opacity: 0;
+  }
+}
+
+/* realm-bob — a floating object bobs. */
+@keyframes realm-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(var(--bob, -6px));
+  }
+}
+
+/* realm-sway — a branch, lantern or sign rocks around its pivot. */
+@keyframes realm-sway {
+  from {
+    transform: rotate(calc(var(--sway, 2deg) * -1));
+  }
+  to {
+    transform: rotate(var(--sway, 2deg));
+  }
+}
+
+/* realm-glint — a small light brightens and dims. */
+@keyframes realm-glint {
+  from {
+    opacity: var(--glint-low, 0.35);
+  }
+  to {
+    opacity: var(--glint-high, 1);
+  }
+}
+
+/* realm-flame — a candle flame breathes. */
+@keyframes realm-flame {
+  from {
+    transform: scale(1, 1);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(0.94, 1.06);
+    opacity: 1;
+  }
+}
+
+/* realm-ripple — a ring spreads across water and fades. */
+@keyframes realm-ripple {
+  from {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+/* realm-page-flutter — a page lifts slightly at its edge. */
+@keyframes realm-page-flutter {
+  from {
+    transform: rotate(0deg) translateY(0);
+  }
+  to {
+    transform: rotate(var(--flutter, 4deg)) translateY(-3px);
+  }
+}
+
+/* realm-pendulum — a pendulum swings. */
+@keyframes realm-pendulum {
+  from {
+    transform: rotate(calc(var(--swing, 8deg) * -1));
+  }
+  to {
+    transform: rotate(var(--swing, 8deg));
+  }
+}
+
+/* realm-gear-spin — constant-rate mechanical rotation (linear, A1). */
+@keyframes realm-gear-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* realm-propeller — a propeller or wheel turns at a constant rate (linear, A1). */
+@keyframes realm-propeller {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* realm-beam-breathe — a soft light beam brightens and dims. */
+@keyframes realm-beam-breathe {
+  from {
+    opacity: var(--beam-low, 0.6);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* realm-plant-sway — a frond or vine sways from its base. */
+@keyframes realm-plant-sway {
+  from {
+    transform: rotate(calc(var(--sway, 3deg) * -1)) scaleY(1);
+  }
+  to {
+    transform: rotate(var(--sway, 3deg)) scaleY(1.02);
+  }
+}
+
+/* realm-cat-tail — a tail swishes slowly. */
+@keyframes realm-cat-tail {
+  from {
+    transform: rotate(-10deg);
+  }
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+/* realm-wing-flap — a small wing flutters. */
+@keyframes realm-wing-flap {
+  from {
+    transform: rotate(0deg) scaleY(1);
+  }
+  to {
+    transform: rotate(var(--flap, -14deg)) scaleY(0.92);
+  }
+}
+
+/* realm-bob-slow — a large floating thing drifts up and down. */
+@keyframes realm-bob-slow {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(var(--bob, -10px));
+  }
+}
+
+.animate-realm-leaf-drift {
+  animation: realm-leaf-drift 8s ease-in-out infinite alternate;
+}
+.animate-realm-mote-rise {
+  animation: realm-mote-rise 7s ease-in-out infinite;
+}
+.animate-realm-bob {
+  animation: realm-bob 4s ease-in-out infinite alternate;
+}
+.animate-realm-sway {
+  animation: realm-sway 6s ease-in-out infinite alternate;
+}
+.animate-realm-glint {
+  animation: realm-glint 3s ease-in-out infinite alternate;
+}
+.animate-realm-flame {
+  animation: realm-flame 2.6s ease-in-out infinite alternate;
+}
+.animate-realm-ripple {
+  animation: realm-ripple 5s ease-in-out infinite;
+}
+.animate-realm-page-flutter {
+  animation: realm-page-flutter 5s ease-in-out infinite alternate;
+}
+.animate-realm-pendulum {
+  animation: realm-pendulum 5s ease-in-out infinite alternate;
+}
+.animate-realm-gear-spin {
+  animation: realm-gear-spin 70s linear infinite;
+}
+.animate-realm-gear-run {
+  animation: realm-gear-spin 8s linear infinite;
+}
+.animate-realm-propeller {
+  animation: realm-propeller 8s linear infinite;
+}
+.animate-realm-beam-breathe {
+  animation: realm-beam-breathe 6s ease-in-out infinite alternate;
+}
+.animate-realm-plant-sway {
+  animation: realm-plant-sway 7s ease-in-out infinite alternate;
+}
+.animate-realm-cat-tail {
+  animation: realm-cat-tail 6s ease-in-out infinite alternate;
+}
+.animate-realm-wing-flap {
+  animation: realm-wing-flap 2s ease-in-out infinite alternate;
+}
+.animate-realm-bob-slow {
+  animation: realm-bob-slow 8s ease-in-out infinite alternate;
+}
+
+/* A hidden page pauses every loop on the stage; Still scene stops them. */
+[data-paused='true'] [class*='animate-'] {
+  animation-play-state: paused !important;
+}
+[data-still='true'] [class*='animate-'] {
+  animation: none !important;
+}

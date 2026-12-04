@@ -1,0 +1,2 @@
+{"ready":true,"realm":"clockwork-crypt","h1":["The Clockwork Crypt"],"level":"0","layers":8,"imgs":51,"hotspots":[["repair-the-gears",158],["number-bridge",158],["balancing-machine",158],["character",149],["brass-bird",149],["steam-valve",149],["number-plaque",149],["wind-up-key",149],["workshop-window",149]],"trays":3,"running":0,"renderedMB":37,"dpr":1}
+{"bubble":[[800,80,1120,192]],"markers":[["marker:repair-the-gears",787,799,82,82],["marker:number-bridge",981,653,82,83],["marker:balancing-machine",825,463,82,82]],"numerals":3,"plaqueDigitAtRest":0,"overlaps":[]}

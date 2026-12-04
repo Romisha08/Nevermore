@@ -1,0 +1,13 @@
+== test: exit 1
+  ✓ EntryLantern > is a native 96×96 px button (at least 56 px)  389ms
+  × ScreenFrame (task C3) > darkens only real screen edges, never the stage side that meets the dock 41ms
+  Test Files  1 failed | 49 passed (50)
+  Tests  1 failed | 415 passed (416)
+  FAIL  src/scenes/Atlas/components/ScreenFrame.test.tsx > ScreenFrame (task C3) > darkens only real screen edges, never the stage side that meets the dock
+  AssertionError: expected '' to be 'top, right, bottom' // Object.is equality
+  ❯ src/scenes/Atlas/components/ScreenFrame.test.tsx:45:41
+== lint: exit 0
+== tsc: exit 0
+== protected: exit 0
+  allowed existing files changed so far: src/core/routing/routes.tsx, src/core/routing/RouteStubs.tsx, src/core/audio/soundCatalog.ts, src/scenes/Atlas/index.ts, src/styles/keyframes.css, scripts/generate-placeholder-audio.mjs, src/scenes/Opening/openingSequence.test.ts
+  protected check passed

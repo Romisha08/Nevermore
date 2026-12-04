@@ -1,0 +1,6 @@
+
+C:\Users\romis\nevermore\src\scenes\Atlas\camera\useCamera.ts
+  72:13  error  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+✖ 1 problem (1 error, 0 warnings)
+

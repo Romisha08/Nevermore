@@ -1,0 +1,6 @@
+found 28220: "node"   "C:\Users\romis\nevermore\node_modules\.bin\\..\vite\bin\vite.js" 
+child 26188 esbuild.exe
+parent 12360 (cmd /c vite)
+project node/esbuild processes still running: 0
+28220 alive: False
+esbuild.exe: present, not locked

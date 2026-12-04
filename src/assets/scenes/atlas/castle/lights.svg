@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" aria-hidden="true">
+<!-- Castle windows and gate lamps -->
+<defs>
+<radialGradient id="halo-amber"><stop offset="0" stop-color="#FFCF7A" stop-opacity="0.75"/><stop offset="0.4" stop-color="#F4A832" stop-opacity="0.25"/><stop offset="1" stop-color="#F4A832" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-purple"><stop offset="0" stop-color="#C4A8FF" stop-opacity="0.7"/><stop offset="0.45" stop-color="#9B6DFF" stop-opacity="0.22"/><stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-pale"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.7"/><stop offset="0.45" stop-color="#A8C8E8" stop-opacity="0.22"/><stop offset="1" stop-color="#A8C8E8" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="220" cy="156.1" r="13.6" fill="url(#halo-amber)"/><circle cx="220" cy="156.1" r="3.4" fill="#FFCF7A"/>
+<circle cx="340" cy="156.1" r="13.6" fill="url(#halo-amber)"/><circle cx="340" cy="156.1" r="3.4" fill="#FFCF7A"/>
+<circle cx="400" cy="260" r="13.6" fill="url(#halo-amber)"/><circle cx="400" cy="260" r="3.4" fill="#FFCF7A"/>
+<circle cx="340" cy="363.9" r="13.6" fill="url(#halo-amber)"/><circle cx="340" cy="363.9" r="3.4" fill="#FFCF7A"/>
+<circle cx="220" cy="363.9" r="13.6" fill="url(#halo-amber)"/><circle cx="220" cy="363.9" r="3.4" fill="#FFCF7A"/>
+<circle cx="160" cy="260" r="13.6" fill="url(#halo-amber)"/><circle cx="160" cy="260" r="3.4" fill="#FFCF7A"/>
+<g transform="translate(-200 -31.2) scale(0.6)"><defs>
+    <linearGradient id="win-pane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCF7A"/>
+      <stop offset="1" stop-color="#F4A832"/>
+    </linearGradient>
+    <radialGradient id="win-halo">
+      <stop offset="0" stop-color="#FFCF7A" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#F4A832" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F4A832" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft halos around each window -->
+  <g fill="url(#win-halo)">
+    <circle cx="788" cy="324" r="36"/>
+    <circle cx="812" cy="324" r="36"/>
+    <circle cx="800" cy="418" r="46"/>
+    <circle cx="800" cy="488" r="34"/>
+    <circle cx="680" cy="433" r="34"/>
+    <circle cx="680" cy="511" r="34"/>
+    <circle cx="920" cy="453" r="34"/>
+    <circle cx="920" cy="529" r="34"/>
+    <circle cx="728" cy="528" r="42"/>
+    <circle cx="872" cy="528" r="42"/>
+  </g>
+
+  <!-- Glowing panes -->
+  <g fill="url(#win-pane)">
+    <path d="M781 336 L781 317 A7 7 0 0 1 795 317 L795 336 Z"/>
+    <path d="M805 336 L805 317 A7 7 0 0 1 819 317 L819 336 Z"/>
+    <path d="M791 432 L791 409 A9 9 0 0 1 809 409 L809 432 Z"/>
+    <circle cx="800" cy="488" r="10"/>
+    <path d="M673 444 L673 427 A7 7 0 0 1 687 427 L687 444 Z"/>
+    <path d="M673 522 L673 505 A7 7 0 0 1 687 505 L687 522 Z"/>
+    <path d="M913 464 L913 447 A7 7 0 0 1 927 447 L927 464 Z"/>
+    <path d="M913 540 L913 523 A7 7 0 0 1 927 523 L927 540 Z"/>
+    <path d="M719 542 L719 521 A9 9 0 0 1 737 521 L737 542 Z"/>
+    <path d="M863 542 L863 521 A9 9 0 0 1 881 521 L881 542 Z"/>
+  </g>
+
+  <!-- Window frames (mullions) -->
+  <g fill="none" stroke="#0D0A1A" stroke-width="1.5">
+    <path d="M788 312 V336 M781 327 H795"/>
+    <path d="M812 312 V336 M805 327 H819"/>
+    <path d="M800 402 V432 M791 419 H809"/>
+    <path d="M800 478 V498 M790 488 H810"/>
+    <path d="M680 422 V444 M673 434 H687"/>
+    <path d="M680 500 V522 M673 512 H687"/>
+    <path d="M920 442 V464 M913 454 H927"/>
+    <path d="M920 518 V540 M913 530 H927"/>
+    <path d="M728 514 V542 M719 530 H737"/>
+    <path d="M872 514 V542 M863 530 H881"/>
+  </g>
+
+  <!-- A thin line of light under the closed door -->
+  <rect x="780" y="603" width="40" height="3" rx="1.5" fill="#FFCF7A" opacity="0.75"/>
+  <ellipse cx="800" cy="606" rx="34" ry="6" fill="url(#win-halo)"/>
+</g>
+<circle cx="280" cy="334" r="24" fill="url(#halo-amber)"/><circle cx="280" cy="334" r="6" fill="#FFCF7A"/>
+</svg>

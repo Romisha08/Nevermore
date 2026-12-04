@@ -1,0 +1,130 @@
+{
+  "results": [
+    {
+      "name": "01-void-first-twitch",
+      "targetMs": 400,
+      "capturedAtMs": 506,
+      "entry": "full",
+      "veil": 1,
+      "caption": "Paintbrushes! They are scurrying about.",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "02-brushes-arrive",
+      "targetMs": 1500,
+      "capturedAtMs": 1507,
+      "entry": "full",
+      "veil": 1,
+      "caption": "Paintbrushes! They are scurrying about.",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "03-bump-and-scatter",
+      "targetMs": 2450,
+      "capturedAtMs": 2454,
+      "entry": "full",
+      "veil": 1,
+      "caption": "They are painting something…",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "04-first-splashes",
+      "targetMs": 3150,
+      "capturedAtMs": 3159,
+      "entry": "full",
+      "veil": 1,
+      "caption": "They are painting something…",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "05-doorway-forming",
+      "targetMs": 3800,
+      "capturedAtMs": 3813,
+      "entry": "full",
+      "veil": 1,
+      "caption": "They are painting something…",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "06-doorway-glow-shiver",
+      "targetMs": 4600,
+      "capturedAtMs": 4608,
+      "entry": "full",
+      "veil": 1,
+      "caption": "A magic painted door!",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "07-doorway-opens",
+      "targetMs": 5450,
+      "capturedAtMs": 5468,
+      "entry": "full",
+      "veil": 0,
+      "caption": "Welcome to the Peculiar Atelier.",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "08-camera-travels",
+      "targetMs": 5950,
+      "capturedAtMs": 5958,
+      "entry": "full",
+      "veil": 0,
+      "caption": "Welcome to the Peculiar Atelier.",
+      "brushes": 5,
+      "skip": [
+        63,
+        44
+      ]
+    },
+    {
+      "name": "09-kingdom-after",
+      "targetMs": 7200,
+      "capturedAtMs": 7217,
+      "entry": null,
+      "veil": null,
+      "caption": null,
+      "brushes": 0,
+      "skip": null
+    }
+  ],
+  "frames": {
+    "frames": 891,
+    "firstFrameAfterMountMs": 4,
+    "medianFps": 142.9,
+    "slowest5pctFps": 107.5,
+    "veilSamplesBefore5200": 717,
+    "veilMinBefore5200": 1
+  },
+  "repeat": "repeat",
+  "still": "still",
+  "stillGone": true,
+  "errors": []
+}

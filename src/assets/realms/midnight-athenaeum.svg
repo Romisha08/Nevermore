@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Midnight Athenaeum — language and literacy realm">
+  <rect width="120" height="120" rx="12" fill="#0A0820"/>
+  <!-- Open book -->
+  <rect x="16" y="62" width="88" height="4" rx="2" fill="#4A3580"/>
+  <!-- Left page -->
+  <path d="M 20 66 Q 20 44 60 44 L 60 66 Z" fill="#E8D5A3" opacity="0.9"/>
+  <!-- Right page -->
+  <path d="M 100 66 Q 100 44 60 44 L 60 66 Z" fill="#F5EDD6" opacity="0.9"/>
+  <!-- Book spine -->
+  <rect x="58" y="44" width="4" height="22" rx="1" fill="#C8A96E"/>
+  <!-- Text lines on left page -->
+  <line x1="27" y1="52" x2="55" y2="52" stroke="#4A3580" stroke-width="1.5" opacity="0.5"/>
+  <line x1="27" y1="57" x2="52" y2="57" stroke="#4A3580" stroke-width="1.5" opacity="0.5"/>
+  <line x1="27" y1="62" x2="55" y2="62" stroke="#4A3580" stroke-width="1.5" opacity="0.3"/>
+  <!-- Text lines on right page -->
+  <line x1="65" y1="52" x2="93" y2="52" stroke="#4A3580" stroke-width="1.5" opacity="0.5"/>
+  <line x1="65" y1="57" x2="90" y2="57" stroke="#4A3580" stroke-width="1.5" opacity="0.5"/>
+  <line x1="65" y1="62" x2="93" y2="62" stroke="#4A3580" stroke-width="1.5" opacity="0.3"/>
+  <!-- Moon above book -->
+  <circle cx="60" cy="26" r="14" fill="#4A3580" opacity="0.3"/>
+  <circle cx="66" cy="22" r="12" fill="#0A0820"/>
+  <circle cx="60" cy="26" r="14" fill="none" stroke="#F4A832" stroke-width="2"/>
+  <!-- Stars -->
+  <circle cx="30" cy="20" r="2" fill="#F4A832" opacity="0.8"/>
+  <circle cx="88" cy="18" r="1.5" fill="#F4A832" opacity="0.6"/>
+  <circle cx="20" cy="38" r="1.5" fill="#C4A8FF" opacity="0.6"/>
+  <circle cx="98" cy="34" r="2" fill="#C4A8FF" opacity="0.7"/>
+  <!-- Book corner decoration -->
+  <path d="M 16 70 L 16 80 L 26 70 Z" fill="#4A3580" opacity="0.4"/>
+  <path d="M 104 70 L 104 80 L 94 70 Z" fill="#4A3580" opacity="0.4"/>
+</svg>

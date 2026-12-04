@@ -1,0 +1,11 @@
+start 17:25:48.78
+warmup EXIT=0
+desktop-opening EXIT=0
+desktop-intro EXIT=0
+desktop-atlas EXIT=0
+desktop-opening-reduced EXIT=0
+desktop-intro-reduced EXIT=0
+mobile-opening-raw EXIT=0
+mobile-intro-raw EXIT=0
+mobile-atlas-raw EXIT=0
+STEP_DONE 17:26:20.15

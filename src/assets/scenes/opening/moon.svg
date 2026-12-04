@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A pale moon with a soft purple halo">
+  <defs>
+    <radialGradient id="moon-halo" cx="960" cy="175" r="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C4A8FF" stop-opacity="0.42"/>
+      <stop offset="0.22" stop-color="#C4A8FF" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#9B6DFF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon-disc" cx="942" cy="158" r="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBF7EE"/>
+      <stop offset="0.65" stop-color="#F5EDD6"/>
+      <stop offset="1" stop-color="#E8D5A3"/>
+    </radialGradient>
+    <radialGradient id="moon-shade" cx="990" cy="200" r="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C4A8FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="960" cy="175" r="270" fill="url(#moon-halo)"/>
+  <circle cx="960" cy="175" r="52" fill="url(#moon-disc)"/>
+  <circle cx="960" cy="175" r="52" fill="url(#moon-shade)"/>
+
+  <!-- Soft craters -->
+  <g fill="#C8A96E">
+    <ellipse cx="944" cy="160" rx="10" ry="8" opacity="0.22"/>
+    <ellipse cx="972" cy="190" rx="13" ry="10" opacity="0.18"/>
+    <ellipse cx="978" cy="152" rx="6" ry="5" opacity="0.2"/>
+    <ellipse cx="938" cy="196" rx="5" ry="4" opacity="0.18"/>
+    <ellipse cx="958" cy="174" rx="4" ry="3" opacity="0.16"/>
+  </g>
+  <circle cx="960" cy="175" r="51" fill="none" stroke="#FBF7EE" stroke-width="1.5" opacity="0.55"/>
+</svg>

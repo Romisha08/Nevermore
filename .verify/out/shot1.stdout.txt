@@ -1,0 +1,4 @@
+world=0
+kingdoms=0
+kingdoms.png
+world.png

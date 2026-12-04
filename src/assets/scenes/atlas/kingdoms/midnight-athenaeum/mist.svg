@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- midnight-athenaeum: soft coastal mist (the landmark stays clear) -->
+<defs><radialGradient id="mist"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="504.7" cy="223.3" rx="143.6" ry="48.8" fill="url(#mist)" transform="rotate(60 504.7 223.3)"/>
+<ellipse cx="503.9" cy="436.2" rx="108.5" ry="36.9" fill="url(#mist)" transform="rotate(120 503.9 436.2)"/>
+<ellipse cx="357.9" cy="544.8" rx="109.7" ry="37.3" fill="url(#mist)" transform="rotate(170 357.9 544.8)"/>
+<ellipse cx="136.6" cy="435.9" rx="123.4" ry="41.9" fill="url(#mist)" transform="rotate(240 136.6 435.9)"/>
+<ellipse cx="123.5" cy="216.5" rx="136.3" ry="46.4" fill="url(#mist)" transform="rotate(300 123.5 216.5)"/>
+</svg>

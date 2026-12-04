@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- Temporary review harness (not part of the app), a copy of harness.html that also takes ?path=.
+     Loads the real app route in an iframe at ?w=&h=. Served by the Vite dev server, so it is same-origin. -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+      iframe { border: 0; display: block; }
+    </style>
+  </head>
+  <body>
+    <iframe id="app"></iframe>
+    <script>
+      const params = new URLSearchParams(location.search)
+      const frame = document.getElementById('app')
+      frame.style.width = (params.get('w') || window.innerWidth) + 'px'
+      frame.style.height = (params.get('h') || window.innerHeight) + 'px'
+      frame.src = params.get('path') || '/'
+    </script>
+  </body>
+</html>

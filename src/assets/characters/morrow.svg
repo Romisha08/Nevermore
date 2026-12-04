@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" role="img" aria-label="Morrow, the friendly ghost guide of Nevermore">
+  <defs>
+    <!-- Body: soft lavender (#B79CFF) fading to moon-purple (#9B6DFF) at the hem (design §3.1) -->
+    <linearGradient id="morrow-body" x1="0" y1="14" x2="0" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B79CFF"/>
+      <stop offset="0.55" stop-color="#B79CFF"/>
+      <stop offset="1" stop-color="#9B6DFF"/>
+    </linearGradient>
+    <radialGradient id="morrow-glow" cx="40" cy="66" r="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9B6DFF" stop-opacity="0.32"/>
+      <stop offset="0.7" stop-color="#9B6DFF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Faint moon-purple glow around the whole body -->
+  <ellipse cx="40" cy="70" rx="40" ry="66" fill="url(#morrow-glow)"/>
+
+  <!-- Wispy, curled tail -->
+  <path d="M 38 110 C 32 122 32 134 41 139 C 49 143 56 137 53 130 C 51 125 45 126 46 131" fill="none" stroke="#9B6DFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 38 110 C 32 122 32 134 41 139" fill="none" stroke="#C4A8FF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Tiny stubby arms -->
+  <ellipse cx="13" cy="70" rx="5" ry="8.5" transform="rotate(35 13 70)" fill="#B79CFF"/>
+  <ellipse cx="67" cy="70" rx="5" ry="8.5" transform="rotate(-35 67 70)" fill="#B79CFF"/>
+
+  <!-- Teardrop body with a soft scalloped hem -->
+  <path d="M 40 14 C 21 14 13 30 13 50 C 13 72 17 92 25 105 C 28 110 32 112 35 110 C 37 114 41 116 44 113 C 47 115 51 113 52 108 C 60 96 67 75 67 50 C 67 30 59 14 40 14 Z" fill="url(#morrow-body)"/>
+
+  <!-- White highlight on the upper left of the head -->
+  <ellipse cx="27" cy="28" rx="8" ry="4.5" transform="rotate(-38 27 28)" fill="#EEF0F8" opacity="0.85"/>
+  <circle cx="21" cy="38" r="2" fill="#EEF0F8" opacity="0.7"/>
+
+  <!-- Large, gentle eyes, each with two sparkles -->
+  <ellipse cx="30" cy="51" rx="6" ry="7.5" fill="#1C1424"/>
+  <ellipse cx="50" cy="51" rx="6" ry="7.5" fill="#1C1424"/>
+  <circle cx="32.2" cy="48" r="2.3" fill="#EEF0F8"/>
+  <circle cx="28.4" cy="54.2" r="1.1" fill="#EEF0F8"/>
+  <circle cx="52.2" cy="48" r="2.3" fill="#EEF0F8"/>
+  <circle cx="48.4" cy="54.2" r="1.1" fill="#EEF0F8"/>
+
+  <!-- Rosy cheeks (pale pink-purple) -->
+  <ellipse cx="22.5" cy="61" rx="4.5" ry="2.8" fill="#8B2252" opacity="0.28"/>
+  <ellipse cx="57.5" cy="61" rx="4.5" ry="2.8" fill="#8B2252" opacity="0.28"/>
+
+  <!-- Small curved smile -->
+  <path d="M 35 62 Q 40 67.5 45 62" fill="none" stroke="#1C1424" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- A little purple sparkle accent beside Morrow -->
+  <path d="M 70 24 L 71.2 28.8 L 76 30 L 71.2 31.2 L 70 36 L 68.8 31.2 L 64 30 L 68.8 28.8 Z" fill="#C4A8FF" opacity="0.8"/>
+</svg>

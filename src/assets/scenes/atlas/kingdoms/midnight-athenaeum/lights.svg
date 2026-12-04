@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- midnight-athenaeum: windows, lanterns and glows -->
+<defs>
+<radialGradient id="halo-amber"><stop offset="0" stop-color="#FFCF7A" stop-opacity="0.75"/><stop offset="0.4" stop-color="#F4A832" stop-opacity="0.25"/><stop offset="1" stop-color="#F4A832" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-purple"><stop offset="0" stop-color="#C4A8FF" stop-opacity="0.7"/><stop offset="0.45" stop-color="#9B6DFF" stop-opacity="0.22"/><stop offset="1" stop-color="#9B6DFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-pale"><stop offset="0" stop-color="#EEF0F8" stop-opacity="0.7"/><stop offset="0.45" stop-color="#A8C8E8" stop-opacity="0.22"/><stop offset="1" stop-color="#A8C8E8" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="320" cy="248" r="56" fill="url(#halo-amber)"/><circle cx="320" cy="248" r="17" fill="#FFCF7A"/><path d="M320 248L320 231" stroke="#4A3580" stroke-width="2"/><path d="M320 248L332 236" stroke="#4A3580" stroke-width="2"/><path d="M320 248L337 248" stroke="#4A3580" stroke-width="2"/><path d="M320 248L332 260" stroke="#4A3580" stroke-width="2"/><path d="M320 248L320 265" stroke="#4A3580" stroke-width="2"/><path d="M320 248L308 260" stroke="#4A3580" stroke-width="2"/><path d="M320 248L303 248" stroke="#4A3580" stroke-width="2"/><path d="M320 248L308 236" stroke="#4A3580" stroke-width="2"/><circle cx="320" cy="248" r="5" fill="#9B6DFF"/>
+<circle cx="280.5" cy="280" r="36" fill="url(#halo-amber)"/><path d="M276 290V274.5A4.5 4.5 0 0 1 285 274.5V290Z" fill="#FFCF7A"/>
+<circle cx="296.5" cy="280" r="36" fill="url(#halo-amber)"/><path d="M292 290V274.5A4.5 4.5 0 0 1 301 274.5V290Z" fill="#FFCF7A"/>
+<circle cx="344.5" cy="280" r="36" fill="url(#halo-amber)"/><path d="M340 290V274.5A4.5 4.5 0 0 1 349 274.5V290Z" fill="#FFCF7A"/>
+<circle cx="360.5" cy="280" r="36" fill="url(#halo-amber)"/><path d="M356 290V274.5A4.5 4.5 0 0 1 365 274.5V290Z" fill="#FFCF7A"/>
+<circle cx="280.5" cy="310" r="36" fill="url(#halo-amber)"/><path d="M276 320V304.5A4.5 4.5 0 0 1 285 304.5V320Z" fill="#FFCF7A"/>
+<circle cx="360.5" cy="310" r="36" fill="url(#halo-amber)"/><path d="M356 320V304.5A4.5 4.5 0 0 1 365 304.5V320Z" fill="#FFCF7A"/>
+<circle cx="270" cy="193" r="25.2" fill="url(#halo-amber)"/><path d="M266 200V190A4 4 0 0 1 274 190V200Z" fill="#FFCF7A"/>
+<circle cx="294" cy="193" r="25.2" fill="url(#halo-amber)"/><path d="M290 200V190A4 4 0 0 1 298 190V200Z" fill="#FFCF7A"/>
+<circle cx="346" cy="193" r="25.2" fill="url(#halo-amber)"/><path d="M342 200V190A4 4 0 0 1 350 190V200Z" fill="#FFCF7A"/>
+<circle cx="370" cy="193" r="25.2" fill="url(#halo-amber)"/><path d="M366 200V190A4 4 0 0 1 374 190V200Z" fill="#FFCF7A"/>
+<path d="M310 332V307A10 10 0 0 1 330 307V332Z" fill="#F4A832" opacity="0.7"/><ellipse cx="320" cy="334" rx="26" ry="7" fill="url(#halo-amber)"/>
+<circle cx="424" cy="319" r="25.2" fill="url(#halo-amber)"/><path d="M420 326V316A4 4 0 0 1 428 316V326Z" fill="#FFCF7A"/>
+<circle cx="286" cy="360" r="9.6" fill="url(#halo-amber)"/><circle cx="286" cy="360" r="2.4" fill="#FFCF7A"/>
+<circle cx="310" cy="402" r="9.6" fill="url(#halo-amber)"/><circle cx="310" cy="402" r="2.4" fill="#FFCF7A"/>
+<circle cx="266" cy="422" r="9.6" fill="url(#halo-amber)"/><circle cx="266" cy="422" r="2.4" fill="#FFCF7A"/>
+</svg>

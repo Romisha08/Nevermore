@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The castle doors open, spilling warm golden light down the path">
+  <defs>
+    <radialGradient id="door-light" cx="0.5" cy="0.78" r="0.75">
+      <stop offset="0" stop-color="#FBF7EE"/>
+      <stop offset="0.35" stop-color="#FFCF7A"/>
+      <stop offset="1" stop-color="#F4A832"/>
+    </radialGradient>
+    <radialGradient id="door-halo">
+      <stop offset="0" stop-color="#FFCF7A" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#F4A832" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F4A832" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="door-spill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCF7A" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#F4A832" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F4A832" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm glow around the doorway and across the hilltop -->
+  <ellipse cx="800" cy="575" rx="150" ry="115" fill="url(#door-halo)"/>
+  <ellipse cx="800" cy="640" rx="230" ry="55" fill="url(#door-halo)" opacity="0.55"/>
+
+  <!-- Light spilling down the winding path -->
+  <path d="M781 606 C790 640 760 680 730 748 L900 748 C870 690 830 650 819 606 Z" fill="url(#door-spill)"/>
+
+  <!-- The open doorway -->
+  <path d="M777 607 L777 543 A23 23 0 0 1 823 543 L823 607 Z" fill="url(#door-light)"/>
+  <!-- The two door leaves, swung open -->
+  <path d="M777 607 L777 545 L767 553 L767 611 Z" fill="#120E22"/>
+  <path d="M823 607 L823 545 L833 553 L833 611 Z" fill="#120E22"/>
+  <path d="M833 553 L833 611" stroke="#2E2654" stroke-width="2"/>
+</svg>

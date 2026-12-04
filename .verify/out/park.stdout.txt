@@ -1,0 +1,16 @@
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+        1 file(s) moved.
+C:\Users\romis\nevermore\public\audio\intro\hearth-crackle.wav
+C:\Users\romis\nevermore\public\audio\intro\society-hall.wav
+C:\Users\romis\nevermore\public\audio\opening\door-open.wav
+C:\Users\romis\nevermore\public\audio\opening\gothic-ambience.wav
+C:\Users\romis\nevermore\public\audio\opening\storm-rain.wav
+C:\Users\romis\nevermore\public\audio\opening\thunder-distant.wav
+C:\Users\romis\nevermore\public\audio\opening\title-reveal.wav
+C:\Users\romis\nevermore\public\audio\opening\wind-soft.wav
+C:\Users\romis\nevermore\public\audio\sfx\characters\morrow-chime.wav
+C:\Users\romis\nevermore\public\audio\sfx\ui\begin-adventure.wav
+C:\Users\romis\nevermore\public\audio\sfx\ui\button-click.wav

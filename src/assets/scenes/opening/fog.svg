@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A band of soft drifting fog">
+  <defs>
+    <radialGradient id="fog-puff">
+      <stop offset="0" stop-color="#A8C8E8" stop-opacity="0.3"/>
+      <stop offset="0.55" stop-color="#A8C8E8" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#A8C8E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!--
+    Low-lying fog, kept below the castle base (y 632). It pools in the dips on
+    either side of the hill and along the very bottom, leaving the path
+    (x 740–860), the mushrooms (x 560–610 and 1000–1060) and the ridge top clear.
+  -->
+  <g fill="url(#fog-puff)">
+    <ellipse cx="200" cy="700" rx="320" ry="40"/>
+    <ellipse cx="460" cy="712" rx="200" ry="32"/>
+    <ellipse cx="1140" cy="712" rx="200" ry="32"/>
+    <ellipse cx="1400" cy="700" rx="320" ry="40"/>
+    <ellipse cx="300" cy="872" rx="460" ry="50"/>
+    <ellipse cx="1300" cy="872" rx="460" ry="50"/>
+    <ellipse cx="800" cy="890" rx="360" ry="40"/>
+  </g>
+</svg>

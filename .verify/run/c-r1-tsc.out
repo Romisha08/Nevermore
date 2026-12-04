@@ -1,0 +1,2 @@
+src/scenes/Atlas/camera/useCamera.test.tsx(14,32): error TS6138: Property 'cb' is declared but its value is never read.
+src/scenes/Atlas/camera/useCamera.ts(70,29): error TS2550: Property 'at' does not exist on type 'ResizeObserverEntry[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.

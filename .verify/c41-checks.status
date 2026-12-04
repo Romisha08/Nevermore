@@ -1,0 +1,5 @@
+tsc 0 
+lint 0 
+test 1 
+protect 1 
+done 

@@ -1,0 +1,134 @@
+/* ─── The Whispering Wilds: realm-only styles (Spec 04 phase 2 visual pass) ──
+   Colours come from CSS variables that each board sets from content/palette,
+   so this file holds no colour of its own. Hover and focus responses use only
+   transform and opacity changes plus static glows; Still scene and reduced
+   motion turn the movement off. The global focus ring is never removed.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* The START HERE headstone lifts and brightens when its button is hovered or focused. */
+.wilds-start-marker {
+  transition: transform 0.2s ease-out;
+}
+.wilds-start-marker .wilds-start-glow {
+  opacity: 0.75;
+  transition: opacity 0.2s ease-out;
+}
+[data-realm="whispering-wilds"]:has(
+    [data-hotspot="lost-forest-paths"]:is(:hover, :focus-visible)
+  )
+  .wilds-start-marker {
+  transform: translateY(-6px);
+}
+[data-realm="whispering-wilds"]:has(
+    [data-hotspot="lost-forest-paths"]:is(:hover, :focus-visible)
+  )
+  .wilds-start-glow {
+  opacity: 1;
+}
+[data-still="true"] .wilds-start-marker {
+  transition: none;
+}
+
+/* ─── The activity boards ─────────────────────────────────────────────────── */
+
+[data-wilds-board] {
+  border: 2px solid var(--wl-edge);
+  border-radius: 24px;
+  background: linear-gradient(180deg, var(--wl-panel-top), var(--wl-panel));
+  box-shadow:
+    0 0 0 4px var(--wl-edge-soft),
+    0 18px 48px var(--wl-shadow),
+    inset 0 0 36px var(--wl-inner);
+}
+
+/* Slots: solid, themed sockets; a filled slot glows with the board's accent. */
+[data-wilds-board] [data-drop-slot] {
+  border-style: solid;
+  border-color: var(--wl-slot-edge);
+  background: radial-gradient(
+    circle at 50% 40%,
+    var(--wl-slot-top),
+    var(--wl-slot)
+  );
+}
+[data-wilds-board] [data-drop-slot][data-locked="true"] {
+  border-color: var(--wl-accent);
+  box-shadow: 0 0 16px var(--wl-glow);
+}
+[data-wilds-board] [data-drop-slot][data-highlight="true"] {
+  border-color: var(--wl-accent);
+  box-shadow: 0 0 0 4px var(--wl-glow);
+}
+
+/* Pieces, fireflies and objects: lift on hover, glow when held or chosen. */
+[data-wilds-board] [data-piece],
+[data-wilds-board] [data-firefly],
+[data-wilds-board] [data-object] {
+  border-color: var(--wl-piece-edge);
+  background: radial-gradient(
+    circle at 50% 35%,
+    var(--wl-piece-top),
+    var(--wl-piece)
+  );
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.15s ease-out;
+}
+[data-wilds-board] [data-piece]:hover,
+[data-wilds-board] [data-firefly]:hover,
+[data-wilds-board] [data-object]:hover,
+[data-wilds-board] [data-piece]:focus-visible,
+[data-wilds-board] [data-firefly]:focus-visible,
+[data-wilds-board] [data-object]:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px var(--wl-glow);
+}
+[data-wilds-board] [data-piece][data-held="true"],
+[data-wilds-board] [data-object][aria-pressed="true"],
+[data-wilds-board] [data-firefly][data-lit="true"] {
+  border-color: var(--wl-accent);
+  box-shadow:
+    0 0 0 3px var(--wl-glow),
+    0 0 26px var(--wl-glow);
+}
+[data-wilds-board] [data-firefly][data-halo="true"] {
+  border-color: var(--wl-accent);
+}
+
+/* Riddle clue chips and the offer card take the board's colours. */
+[data-wilds-board] [data-clue],
+[data-wilds-board] [data-examine-card] {
+  border-color: var(--wl-edge);
+  background: var(--wl-slot);
+}
+[data-wilds-board] [data-clue][data-pulse="true"] {
+  border-color: var(--wl-accent);
+}
+
+/* Under Still scene and reduced motion: no movement, glows only. */
+[data-wilds-board][data-still="true"] * {
+  transition: none !important;
+}
+[data-wilds-board][data-still="true"] [data-piece]:hover,
+[data-wilds-board][data-still="true"] [data-firefly]:hover,
+[data-wilds-board][data-still="true"] [data-object]:hover,
+[data-wilds-board][data-still="true"] [data-piece]:focus-visible,
+[data-wilds-board][data-still="true"] [data-firefly]:focus-visible,
+[data-wilds-board][data-still="true"] [data-object]:focus-visible {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wilds-start-marker,
+  [data-wilds-board] * {
+    transition: none !important;
+  }
+  [data-realm="whispering-wilds"]:has(
+      [data-hotspot="lost-forest-paths"]:is(:hover, :focus-visible)
+    )
+    .wilds-start-marker,
+  [data-wilds-board] [data-piece]:hover,
+  [data-wilds-board] [data-firefly]:hover,
+  [data-wilds-board] [data-object]:hover {
+    transform: none;
+  }
+}

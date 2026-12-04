@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Hollow Hearth — emotional intelligence and empathy realm">
+  <rect width="120" height="120" rx="12" fill="#120508"/>
+  <!-- Heart shape outer -->
+  <path d="M 60 90 C 60 90 16 62 16 40 C 16 26 28 18 40 20 C 48 22 56 28 60 36 C 64 28 72 22 80 20 C 92 18 104 26 104 40 C 104 62 60 90 60 90 Z" fill="#8B2252" opacity="0.5"/>
+  <!-- Heart shape inner -->
+  <path d="M 60 84 C 60 84 22 58 22 40 C 22 29 32 24 42 26 C 50 28 56 34 60 42 C 64 34 70 28 78 26 C 88 24 98 29 98 40 C 98 58 60 84 60 84 Z" fill="#8B2252" opacity="0.8"/>
+  <!-- Inner heart highlight -->
+  <path d="M 60 78 C 60 78 28 56 28 42 C 28 33 36 28 44 30 C 52 32 58 38 60 44 C 62 38 68 32 76 30 C 84 28 92 33 92 42 C 92 56 60 78 60 78 Z" fill="#8B2252"/>
+  <!-- Flame inside heart -->
+  <path d="M 60 68 C 56 60 50 56 52 48 C 54 42 60 40 60 50 C 60 40 66 42 68 48 C 70 56 64 60 60 68 Z" fill="#FFCF7A" opacity="0.9"/>
+  <path d="M 60 64 C 58 58 54 56 56 50 C 57 46 60 46 60 54 C 60 46 63 46 64 50 C 66 56 62 58 60 64 Z" fill="#F4A832"/>
+  <!-- Warm glow rings -->
+  <circle cx="60" cy="52" r="28" fill="none" stroke="#FFCF7A" stroke-width="1" opacity="0.2"/>
+  <circle cx="60" cy="52" r="36" fill="none" stroke="#F4A832" stroke-width="1" opacity="0.1"/>
+  <!-- Small hearts floating -->
+  <path d="M 28 24 C 28 24 20 18 20 14 C 20 11 23 10 25 11 C 27 10 30 11 30 14 C 30 18 28 24 28 24 Z" fill="#8B2252" opacity="0.6"/>
+  <path d="M 92 28 C 92 28 86 23 86 20 C 86 17.5 88 16.5 90 17.5 C 91 16.5 94 17.5 94 20 C 94 23 92 28 92 28 Z" fill="#8B2252" opacity="0.5"/>
+</svg>

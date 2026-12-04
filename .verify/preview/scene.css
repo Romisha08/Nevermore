@@ -1,0 +1,82 @@
+/* Temporary preview styles: mirror StormBackdrop / Fog / Rain layout rules. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0d0a1a;
+  overflow: hidden;
+}
+/* Fixed-size box (set from ?w=&h=), so the render never depends on the browser's minimum window width. */
+.scene {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #0d0a1a;
+}
+.layer {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 62%;
+} /* APPROACH_ORIGIN */
+.layer img,
+.over img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.over {
+  position: absolute;
+  inset: -6%;
+} /* DRIFT_OVERSIZE */
+/* PORTRAIT_SKY_POSITION_CLASS: portrait:object-[56%_50%] on the moon and both cloud layers */
+@media (orientation: portrait) {
+  .sky-shift {
+    object-position: 56% 50%;
+  }
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 55%,
+    rgba(13, 10, 26, 0) 55%,
+    rgba(13, 10, 26, 0.7) 100%
+  );
+}
+.rain {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.rain-tilt {
+  position: absolute;
+  inset: -25%;
+  transform: rotate(12deg);
+}
+.streak {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(168, 200, 232, 0),
+    rgba(168, 200, 232, 1)
+  );
+  animation-name: rain-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+@keyframes rain-fall {
+  from {
+    transform: translateY(-10vh);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}

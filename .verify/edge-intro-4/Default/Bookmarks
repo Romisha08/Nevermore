@@ -1,0 +1,139 @@
+{
+   "checksum": "ee5bd14383fc1dba87c0c0c590774322",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13314456061816868",
+            "date_last_used": "0",
+            "guid": "083fa7f9-dc5b-4fa1-aeaa-a765a30d1d29",
+            "id": "10",
+            "name": "Gmail",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService",
+            "visit_count": 0
+         }, {
+            "date_added": "13314456061817907",
+            "date_last_used": "13334780491326526",
+            "guid": "bacd3454-b143-4aa0-be50-b1e686c131d3",
+            "id": "11",
+            "name": "YouTube",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://youtube.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13314456061818693",
+            "date_last_used": "0",
+            "guid": "c18aff56-65c8-4432-9cce-0b6134e2cf0e",
+            "id": "12",
+            "name": "Maps",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://maps.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13314456067198418",
+            "date_last_used": "0",
+            "guid": "82b1a92d-e9a4-4cd2-b850-29d1f0a1168c",
+            "id": "13",
+            "name": "Translate",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://translate.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13439371843258120",
+            "date_last_used": "0",
+            "guid": "dd45193b-1eee-49dc-b99a-d0a35552a504",
+            "id": "9",
+            "name": "ASUS Software Portal - Exclusive technology",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.asus.com/Software-and-Innovations-Portal/",
+            "visit_count": 0
+         }, {
+            "date_added": "13439371843257748",
+            "date_last_used": "0",
+            "guid": "6f433250-fdcc-4d23-a157-066eb2f2454b",
+            "id": "8",
+            "name": "MyASUS Software - Get the best from ASUS PC",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.asus.com/ASUS-Software/",
+            "visit_count": 0
+         }, {
+            "date_added": "13439371843253833",
+            "date_last_used": "0",
+            "guid": "e1fc9bb8-cc99-4296-b0b9-f1db64af29bd",
+            "id": "7",
+            "name": "McAfee LiveSafe",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://home.mcafee.com/root/campaign.aspx?cid=247829",
+            "visit_count": 0
+         } ],
+         "date_added": "13439371842855381",
+         "date_last_used": "0",
+         "date_modified": "13439371843258120",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13439371842855381",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13310851582834960",
+            "date_last_used": "0",
+            "guid": "25bb3a1e-4ce3-4fa6-b5ff-ebf497db648e",
+            "id": "14",
+            "name": "Bookmarks",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://workat.tech/problem-solving/article/competitive-programming-complete-roadmap-from-scratch-sbcrmnxb1sfg",
+            "visit_count": 0
+         } ],
+         "date_added": "13439371842855381",
+         "date_last_used": "0",
+         "date_modified": "13310851582834960",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13439371842855381",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCDbvROihAQAAEgAqGFZhcVRVRHY5S0NsSUoxMEhnQkpwMWc9PUgDoAYHEqwBCA4SpwEKHGltb1N3cnFJVEw3RXczUVFjanZrTkJDYlRLND0SJDI1YmIzYTFlLTRjZTMtNGZhNi1iNWZmLWViZjQ5N2RiNjQ4ZRgAIAAoADDKxarS2jA4wMaq0towQMDGqtLaMEoccmwvZkFZMXl2TTYzZzV0L0xPdVBsdzg4SHZvPVoeIhxFcHhSWUNnUlhVZEtmaGJseVc3M0VkWko1M3c9ZQAAAADCPgJgBRKMAQgDEocBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiRiZjM2OWY3My1jMTY0LTViNzgtYmE0OS1jOTc4MDE1OTJmZmUYACAAKAAw/fLtycwwOJT27cnMMECU9u3JzDBKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1lAAAAAMI+AmAAEq0BCA0SqAEKHEJVaGlGdDF3M2FISkxVVzFGazNjUmhNZndzYz0SJDgyYjFhOTJkLWU5YTQtNGNkMi1iODUwLTI5ZDFmMGExMTY4YxgAIAAoADDIxarS2jA4gcaq0towQIHGqtLaMEocM2s4cW4rdGo3d2p3VW9GL0duaTM2U1I4Zm1nPVofIh3pbjFEekZFdXdVcEljcFZ0OHRDNEhJWmFqQXdJPWUAAAAAwj4CYAUSjAEIAhKHAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkYTI0YmI0MjUtZTZmZS01ZDIyLWEwYmYtYWI4MWZlZTJmMTljGAAgACgAMPjy7cnMMDiX9e3JzDBAl/XtycwwShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9ZQAAAADCPgJgABKtAQgLEqgBChxLRUFhS25PY0xDUkhWUlV3SmNWTWlTQlVqOXM9EiRiYWNkMzQ1NC1iMTQzLTRhYTAtYmU1MC1iMWU2ODZjMTMxZDMYACAAKAAwhcu69fcyOM/GqtLaMEDPxqrS2jBKHDF4U2dIVnY2Z3FNb29qcmtqN0E4TCtnZlZLOD1aHyIdpkxkNTRPRVp6UmhBNnJ4T1o4TmNRaGgzbEJMUT1l/ZyMSsI+AmAFEq0BCAwSqAEKHE5FWU5CcHQ1cVJLMkdsSzQyNzhjZjFxMDd5dz0SJGMxOGFmZjU2LTY1YzgtNDQzMi05Y2NlLTBiNjEzNGUyY2YwZRgAIAAoADDJxarS2jA4ocaq0towQKHGqtLaMEocTTJpSStEWTlLZC9NanQ5NXg4YWwya2JmUmFRPVofIh3TT0lqazIramlkNklYdHQxWHBFdTRHZ1pYV0ZNPWWk++iYwj4CYAUSrAEIChKnAQocVldSYzk4VUcxSGU2a2lrM1VXaGFRd0RMck9BPRIkMDgzZmE3ZjktZGM1Yi00ZmExLWFlYWEtYTc2NWEzMGQxZDI5GAAgACgAML679vLPMTjvxqrS2jBA78aq0towShx0UzhwL0V0YVV0R29mdE9razZnYitmSGowNEE9Wh4iHEx6R2s2RkR2ZTJPeUdkU3FnVzFQK2dVYmJ5RT1lmz2FtsI+AmAFEowBCAEShwEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJDM3Yjk0YjRiLTRiZGMtNTA0ZC04ZmI4LTg1NWZjYTA2NzZkMBgAIAAoADD38u3JzDA4iPXtycwwQIj17cnMMEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPWUAAAAAwj4CYAASjAEIBRKHAQocd1JCclpMKzZQQTlhdktnak5QN0pYRExjZnZzPRIkYTExNjhhNDItOGQ4Mi01MjU1LTkwMGYtNGYwZDdiYzFiMDUwGAAgACgAMNq+5vCnMzjUwObwpzNA1MDm8KczShxubXg2NXNRRHZ4SThUZ0VlditBK250dG9TbjQ9ZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}

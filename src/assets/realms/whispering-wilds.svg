@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Whispering Wilds — logic and pattern realm">
+  <rect width="120" height="120" rx="12" fill="#0D1A14"/>
+  <!-- Concentric tree ring / spiral pattern -->
+  <circle cx="60" cy="60" r="48" fill="none" stroke="#3D7A5E" stroke-width="2.5" opacity="0.4"/>
+  <circle cx="60" cy="60" r="38" fill="none" stroke="#3D7A5E" stroke-width="2.5" opacity="0.6"/>
+  <circle cx="60" cy="60" r="28" fill="none" stroke="#4A7C59" stroke-width="2.5" opacity="0.8"/>
+  <circle cx="60" cy="60" r="18" fill="none" stroke="#7DB896" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="9" fill="none" stroke="#9B6DFF" stroke-width="2"/>
+  <!-- Centre spiral dot -->
+  <circle cx="60" cy="60" r="4" fill="#9B6DFF"/>
+  <!-- Radiating pattern lines -->
+  <line x1="60" y1="12" x2="60" y2="20" stroke="#3D7A5E" stroke-width="1.5" opacity="0.6"/>
+  <line x1="60" y1="100" x2="60" y2="108" stroke="#3D7A5E" stroke-width="1.5" opacity="0.6"/>
+  <line x1="12" y1="60" x2="20" y2="60" stroke="#3D7A5E" stroke-width="1.5" opacity="0.6"/>
+  <line x1="100" y1="60" x2="108" y2="60" stroke="#3D7A5E" stroke-width="1.5" opacity="0.6"/>
+  <!-- Small leaf accents -->
+  <ellipse cx="60" cy="8" rx="4" ry="6" fill="#4A7C59" transform="rotate(0, 60, 8)"/>
+  <ellipse cx="112" cy="60" rx="4" ry="6" fill="#4A7C59" transform="rotate(90, 112, 60)"/>
+</svg>

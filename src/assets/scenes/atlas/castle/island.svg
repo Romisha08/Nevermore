@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" aria-hidden="true">
+<!-- The Curious Children's Society castle island -->
+<defs>
+<linearGradient id="land" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A7C59" stop-opacity="0.95"/><stop offset="0.55" stop-color="#4A7C59" stop-opacity="0.6"/><stop offset="1" stop-color="#4A7C59" stop-opacity="0.28"/></linearGradient>
+<radialGradient id="moonlit" cx="0.72" cy="0.22" r="0.75"><stop offset="0" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient>
+<path id="coast" d="M280 42.6C285.2 43 290.3 43.5 295.5 43.9C300.6 44.2 305.8 44.4 311 44.6C316.2 44.9 321.4 44.9 326.7 45.3C331.9 45.6 337.3 45.9 342.5 46.7C347.7 47.5 353 48.5 358.1 49.9C363.2 51.4 368.2 53.2 373 55.4C377.9 57.5 382.6 60.1 387.1 62.9C391.6 65.6 396 68.7 400.2 71.7C404.5 74.8 408.7 78 412.8 81.2C416.9 84.4 421 87.7 425.1 90.9C429.1 94.2 433.2 97.4 437.2 100.8C441.1 104.1 445.1 107.5 448.9 111.1C452.6 114.7 456.3 118.5 459.7 122.4C463.1 126.3 466.3 130.5 469.3 134.8C472.2 139 474.9 143.5 477.5 148C480.1 152.5 482.4 157.2 484.7 161.8C487 166.5 489.1 171.1 491.3 175.8C493.5 180.5 495.7 185.1 497.8 189.8C499.9 194.5 502.1 199.2 504 204C505.9 208.7 507.9 213.6 509.4 218.5C510.8 223.5 512.1 228.6 512.9 233.7C513.7 238.8 514 244 514 249.2C513.9 254.4 513.3 259.6 512.5 264.8C511.7 269.9 510.4 275 509.3 280C508.2 285 506.8 289.9 505.8 294.8C504.8 299.7 503.8 304.5 503.3 309.4C502.7 314.3 502.6 319.2 502.6 324.3C502.6 329.3 503 334.5 503.3 339.8C503.6 345.2 504.2 350.7 504.4 356.2C504.5 361.7 504.6 367.3 504.1 372.8C503.6 378.3 502.7 383.8 501.2 389.1C499.7 394.3 497.6 399.4 495.1 404.2C492.6 409 489.5 413.5 486.3 417.9C483.1 422.2 479.4 426.2 475.8 430.3C472.2 434.3 468.4 438.1 464.7 442C461 445.9 457.3 449.7 453.6 453.6C449.8 457.4 446.2 461.3 442.3 465.1C438.5 468.8 434.6 472.6 430.4 476C426.2 479.4 421.9 482.7 417.2 485.4C412.6 488.1 407.7 490.5 402.6 492.4C397.6 494.3 392.2 495.7 386.9 496.8C381.6 497.9 376.1 498.4 370.7 499C365.4 499.6 360 499.9 354.8 500.4C349.6 500.9 344.5 501.3 339.5 502.1C334.5 502.9 329.7 503.9 324.8 505.1C319.9 506.3 315.1 507.8 310.2 509.2C305.3 510.6 300.3 512.2 295.3 513.4C290.3 514.6 285.1 515.8 280 516.4C274.9 517 269.6 517.2 264.5 516.9C259.3 516.5 254.2 515.6 249.1 514.4C244.1 513.2 239.2 511.4 234.3 509.5C229.5 507.6 224.8 505.4 220.2 503.2C215.5 501.1 211 498.8 206.4 496.7C201.8 494.7 197.3 492.7 192.7 490.8C188.1 488.9 183.4 487.2 178.7 485.4C174 483.7 169.2 482 164.4 480.2C159.7 478.3 154.8 476.5 150.1 474.4C145.4 472.3 140.7 470 136.1 467.5C131.5 465 127 462.3 122.6 459.5C118.1 456.7 113.8 453.6 109.5 450.5C105.2 447.4 101 444.1 96.8 440.7C92.6 437.3 88.4 433.8 84.4 430.1C80.4 426.4 76.4 422.6 72.7 418.5C69.1 414.4 65.5 410.1 62.5 405.6C59.4 401 56.7 396.2 54.6 391.2C52.4 386.2 50.7 380.8 49.5 375.5C48.3 370.1 47.7 364.5 47.3 359C46.9 353.5 47 347.9 47 342.4C47.1 337 47.5 331.5 47.6 326.2C47.7 320.9 47.8 315.7 47.7 310.6C47.5 305.4 47.2 300.4 46.8 295.3C46.4 290.2 45.8 285.1 45.4 280C45 274.9 44.4 269.7 44.3 264.6C44.3 259.4 44.3 254.2 44.9 249C45.5 243.9 46.5 238.8 47.8 233.8C49.1 228.8 51 223.9 53 219.2C54.9 214.4 57.3 209.8 59.5 205.2C61.8 200.6 64.2 196.1 66.4 191.5C68.6 186.9 70.6 182.4 72.6 177.7C74.6 173 76.3 168.3 78.1 163.4C79.9 158.6 81.6 153.6 83.6 148.7C85.6 143.9 87.6 138.9 90.1 134.3C92.6 129.7 95.4 125.1 98.7 121C102 116.9 105.7 113.1 109.7 109.7C113.7 106.3 118.2 103.3 122.6 100.6C127.1 97.8 131.9 95.5 136.6 93.1C141.2 90.7 145.9 88.5 150.5 86.2C155 83.8 159.5 81.4 163.8 78.8C168.2 76.1 172.4 73.3 176.6 70.4C180.9 67.5 185.1 64.3 189.4 61.4C193.8 58.4 198.2 55.4 202.9 52.8C207.5 50.2 212.3 47.8 217.3 46C222.3 44.1 227.4 42.7 232.6 41.8C237.8 40.9 243.2 40.6 248.5 40.4C253.7 40.3 259.1 40.7 264.3 41.1C269.6 41.4 274.8 42.1 280 42.6Z"/>
+</defs>
+<g id="prop-coast-shadow"><use href="#coast" transform="translate(-14 16)" fill="#0D0A1A" opacity="0.6"/></g>
+<g id="prop-foam"><use href="#coast" fill="none" stroke="#A8C8E8" stroke-width="14" opacity="0.14"/><use href="#coast" fill="none" stroke="#EEF0F8" stroke-width="2" opacity="0.4" stroke-dasharray="16 12"/></g>
+<g id="prop-ground"><use href="#coast" fill="#1A1430"/><use href="#coast" fill="url(#land)"/><use href="#coast" fill="url(#moonlit)"/></g>
+<g id="prop-cliff"><use href="#coast" fill="none" stroke="#0D0A1A" stroke-width="16" opacity="0.35" transform="translate(-3 5)"/><use href="#coast" fill="none" stroke="#FFCF7A" stroke-width="3" opacity="0.4"/></g>
+<g id="prop-tufts"><path d="M351.3 230.2q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M322.2 308.1q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M436.9 366.9q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M227 309.5q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M138.2 301.4q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M220.9 344.8q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M294.1 276.8q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M219.2 104.3q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M292.3 133.1q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M276.5 85.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M234.9 123.1q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M424.9 395.8q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M107.8 313.2q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M189.2 418.7q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M193.2 225.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M443.7 376.8q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M348.4 259.3q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M211.3 302.2q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M248.8 237.2q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M160.9 328.7q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M377.6 111.2q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M365.1 230.3q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M232.3 400.7q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M171.7 405.1q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M122.2 240.5q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M428.7 156.4q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M258.7 271.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M330.8 323.8q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M333 248.3q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M250.6 134.3q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M393.3 233.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M339 321.3q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M152.2 229.9q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M210.8 234.3q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M235.2 127.2q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M419.8 161.7q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M304.7 302.2q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M388.2 195.7q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M135.7 183.2q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M379 161.4q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M124.9 398.1q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M404.5 150q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M317.8 91.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M186.9 427.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M275 117.8q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M166.1 171.8q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M203.4 259.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M230.4 233.2q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M421.7 346.2q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M176.8 299.5q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M315.8 377.9q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M315.3 415.4q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M356 163.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M165.9 322.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M317.7 400.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M134.1 360.7q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.3"/><path d="M224.7 383.6q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M157.9 281.3q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M313.3 234.6q4 -7 8 0" stroke="#0D0A1A" stroke-width="1.6" fill="none" opacity="0.35"/><path d="M405.9 260.7q4 -7 8 0" stroke="#7DB896" stroke-width="1.6" fill="none" opacity="0.35"/></g>
+<g id="prop-courtyard"><circle cx="280" cy="300" r="128" fill="#2E2654" opacity="0.8"/><circle cx="280" cy="300" r="128" fill="none" stroke="#C8A96E" stroke-width="3" opacity="0.5"/><circle cx="280" cy="300" r="100" fill="none" stroke="#C8A96E" stroke-width="1.5" opacity="0.3" stroke-dasharray="4 6"/></g>
+<g id="prop-hill"><ellipse cx="280" cy="320" rx="98" ry="34" fill="#241D42"/><path d="M182 320Q280 260 378 320" fill="#4A7C59" opacity="0.6"/></g>
+<g id="prop-winding-path"><path d="M280 340Q300 380 270 410Q250 430 280 460" fill="none" stroke="#C8A96E" stroke-width="8" opacity="0.6"/></g>
+<g id="prop-castle"><g transform="translate(-200 -31.2) scale(0.6)"><defs>
+    <!-- Stone: dark, catching faint moonlight on the right-hand side -->
+    <linearGradient id="castle-stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D0A1A"/>
+      <stop offset="0.65" stop-color="#0D0A1A"/>
+      <stop offset="1" stop-color="#241D42"/>
+    </linearGradient>
+    <linearGradient id="castle-roof" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D0A1A"/>
+      <stop offset="0.6" stop-color="#1A1430"/>
+      <stop offset="1" stop-color="#2E2654"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Foundation on the hilltop -->
+  <path d="M630 632 L640 606 L960 606 L972 632 Z" fill="#0D0A1A"/>
+
+  <!-- Right turret (leans right) -->
+  <rect x="893" y="406" width="54" height="206" fill="url(#castle-stone)"/>
+  <path d="M882 408 L958 408 L934 306 Z" fill="url(#castle-roof)"/>
+  <path d="M934 306 Q944 290 956 296" fill="none" stroke="#0D0A1A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="884" y="404" width="74" height="6" fill="#241D42"/>
+
+  <!-- Left turret (leans left) -->
+  <rect x="653" y="388" width="54" height="224" fill="url(#castle-stone)"/>
+  <path d="M644 392 L716 392 L670 288 Z" fill="url(#castle-roof)"/>
+  <path d="M670 288 Q662 272 650 277" fill="none" stroke="#0D0A1A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="644" y="388" width="72" height="6" fill="#241D42"/>
+
+  <!-- Main hall with a slightly crooked roof and a leaning chimney -->
+  <path d="M728 446 L742 446 L748 410 L735 408 Z" fill="#0D0A1A"/>
+  <rect x="731" y="403" width="20" height="6" rx="1" fill="#241D42" transform="rotate(6 741 406)"/>
+  <rect x="690" y="476" width="220" height="136" fill="url(#castle-stone)"/>
+  <path d="M678 480 L922 480 L892 432 L716 436 Z" fill="url(#castle-roof)"/>
+  <rect x="678" y="476" width="244" height="6" fill="#241D42"/>
+
+  <!-- Central tower with a wider top room, corbels and a tall leaning roof -->
+  <rect x="764" y="300" width="72" height="312" fill="url(#castle-stone)"/>
+  <rect x="754" y="304" width="92" height="44" fill="url(#castle-stone)"/>
+  <path d="M754 348 L764 360 L764 348 Z" fill="#0D0A1A"/>
+  <path d="M846 348 L836 360 L836 348 Z" fill="#0D0A1A"/>
+  <path d="M744 308 L856 308 L812 176 Z" fill="url(#castle-roof)"/>
+  <rect x="744" y="304" width="112" height="6" fill="#241D42"/>
+  <!-- Pennant -->
+  <path d="M812 178 L812 152" stroke="#0D0A1A" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M812 153 C826 148 836 160 850 154 C842 162 828 166 812 166 Z" fill="#9B6DFF"/>
+  <path d="M812 160 C826 156 834 163 846 158" fill="none" stroke="#C4A8FF" stroke-width="1.2" opacity="0.7"/>
+  <!-- Little balcony -->
+  <rect x="758" y="384" width="84" height="7" fill="#241D42"/>
+  <g fill="#241D42">
+    <rect x="762" y="374" width="3" height="10"/>
+    <rect x="780" y="374" width="3" height="10"/>
+    <rect x="817" y="374" width="3" height="10"/>
+    <rect x="835" y="374" width="3" height="10"/>
+  </g>
+  <rect x="760" y="372" width="80" height="3" fill="#241D42"/>
+
+  <!-- Roof tile hints -->
+  <g fill="none" stroke="#2E2654" stroke-width="1.5" opacity="0.8">
+    <path d="M757 280 Q802 288 848 280"/>
+    <path d="M773 250 Q805 257 837 250"/>
+    <path d="M789 220 Q808 226 827 220"/>
+    <path d="M655 366 Q682 372 708 366"/>
+    <path d="M662 338 Q682 343 700 338"/>
+    <path d="M889 384 Q915 390 950 384"/>
+    <path d="M897 356 Q917 361 943 356"/>
+    <path d="M700 462 Q800 470 908 462"/>
+  </g>
+
+  <!-- Stone courses -->
+  <g stroke="#241D42" stroke-width="1.5" opacity="0.7">
+    <path d="M696 560 H724 M708 588 H740 M742 530 H760"/>
+    <path d="M842 560 H880 M856 590 H900 M884 532 H906"/>
+    <path d="M770 470 H794 M806 540 H830 M772 520 H790"/>
+    <path d="M660 560 H684 M664 470 H690"/>
+    <path d="M900 580 H930 M908 490 H936"/>
+  </g>
+
+  <!-- Door recess -->
+  <path d="M777 607 L777 543 A23 23 0 0 1 823 543 L823 607 Z" fill="#0D0A1A" stroke="#2E2654" stroke-width="3"/>
+  <rect x="768" y="606" width="64" height="6" fill="#241D42"/>
+  <rect x="760" y="612" width="80" height="6" fill="#1A1430"/>
+
+  <!-- Window recesses (the glowing panes are in castle-windows.svg) -->
+  <g fill="#0D0A1A" stroke="#2E2654" stroke-width="3">
+    <path d="M781 336 L781 317 A7 7 0 0 1 795 317 L795 336 Z"/>
+    <path d="M805 336 L805 317 A7 7 0 0 1 819 317 L819 336 Z"/>
+    <path d="M791 432 L791 409 A9 9 0 0 1 809 409 L809 432 Z"/>
+    <circle cx="800" cy="488" r="10"/>
+    <path d="M673 444 L673 427 A7 7 0 0 1 687 427 L687 444 Z"/>
+    <path d="M673 522 L673 505 A7 7 0 0 1 687 505 L687 522 Z"/>
+    <path d="M913 464 L913 447 A7 7 0 0 1 927 447 L927 464 Z"/>
+    <path d="M913 540 L913 523 A7 7 0 0 1 927 523 L927 540 Z"/>
+    <path d="M719 542 L719 521 A9 9 0 0 1 737 521 L737 542 Z"/>
+    <path d="M863 542 L863 521 A9 9 0 0 1 881 521 L881 542 Z"/>
+  </g>
+  <g fill="#241D42">
+    <rect x="779" y="336" width="18" height="3"/>
+    <rect x="803" y="336" width="18" height="3"/>
+    <rect x="789" y="432" width="22" height="3"/>
+    <rect x="671" y="444" width="18" height="3"/>
+    <rect x="671" y="522" width="18" height="3"/>
+    <rect x="911" y="464" width="18" height="3"/>
+    <rect x="911" y="540" width="18" height="3"/>
+    <rect x="717" y="542" width="22" height="3"/>
+    <rect x="861" y="542" width="22" height="3"/>
+  </g>
+
+  <!-- Moonlit edges (the moon is up and to the right) -->
+  <g fill="none" stroke="#2E2654" stroke-width="3" stroke-linecap="round">
+    <path d="M947 410 L947 612"/>
+    <path d="M836 360 L836 612"/>
+    <path d="M846 308 L846 348"/>
+    <path d="M910 482 L910 606"/>
+    <path d="M707 394 L707 476"/>
+    <path d="M856 308 L812 176"/>
+    <path d="M716 392 L670 288"/>
+    <path d="M958 408 L934 306"/>
+    <path d="M922 480 L892 432"/>
+  </g>
+  <g fill="none" stroke="#C4A8FF" stroke-width="1.2" stroke-linecap="round" opacity="0.35">
+    <path d="M855 306 L813 180"/>
+    <path d="M957 406 L935 310"/>
+  </g>
+</g></g>
+<g id="prop-gateposts"><rect x="215" y="158.1" width="10" height="20" fill="#2E2654"/><rect x="213" y="154.1" width="14" height="5" fill="#C8A96E"/><rect x="335" y="158.1" width="10" height="20" fill="#2E2654"/><rect x="333" y="154.1" width="14" height="5" fill="#C8A96E"/><rect x="395" y="262" width="10" height="20" fill="#2E2654"/><rect x="393" y="258" width="14" height="5" fill="#C8A96E"/><rect x="335" y="365.9" width="10" height="20" fill="#2E2654"/><rect x="333" y="361.9" width="14" height="5" fill="#C8A96E"/><rect x="215" y="365.9" width="10" height="20" fill="#2E2654"/><rect x="213" y="361.9" width="14" height="5" fill="#C8A96E"/><rect x="155" y="262" width="10" height="20" fill="#2E2654"/><rect x="153" y="258" width="14" height="5" fill="#C8A96E"/></g>
+<g id="prop-shrubs"><ellipse cx="145" cy="225" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="147.8" y="209.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="150" cy="202.9" r="11.2" fill="#2D5A3D"/><circle cx="143.2" cy="207.4" r="7.6" fill="#2D5A3D"/><circle cx="156.5" cy="207" r="7.2" fill="#2D5A3D"/><circle cx="153.2" cy="199.8" r="5.8" fill="#7DB896" opacity="0.45"/><ellipse cx="405" cy="225" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="407.8" y="209.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="410" cy="202.9" r="11.2" fill="#2D5A3D"/><circle cx="403.2" cy="207.4" r="7.6" fill="#2D5A3D"/><circle cx="416.5" cy="207" r="7.2" fill="#2D5A3D"/><circle cx="413.2" cy="199.8" r="5.8" fill="#7DB896" opacity="0.45"/><ellipse cx="165" cy="385" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="167.8" y="369.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="170" cy="362.9" r="11.2" fill="#2D5A3D"/><circle cx="163.2" cy="367.4" r="7.6" fill="#2D5A3D"/><circle cx="176.5" cy="367" r="7.2" fill="#2D5A3D"/><circle cx="173.2" cy="359.8" r="5.8" fill="#7DB896" opacity="0.45"/><ellipse cx="385" cy="385" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="387.8" y="369.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="390" cy="362.9" r="11.2" fill="#2D5A3D"/><circle cx="383.2" cy="367.4" r="7.6" fill="#2D5A3D"/><circle cx="396.5" cy="367" r="7.2" fill="#2D5A3D"/><circle cx="393.2" cy="359.8" r="5.8" fill="#7DB896" opacity="0.45"/><ellipse cx="115" cy="305" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="117.8" y="289.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="120" cy="282.9" r="11.2" fill="#2D5A3D"/><circle cx="113.2" cy="287.4" r="7.6" fill="#2D5A3D"/><circle cx="126.5" cy="287" r="7.2" fill="#2D5A3D"/><circle cx="123.2" cy="279.8" r="5.8" fill="#7DB896" opacity="0.45"/><ellipse cx="435" cy="305" rx="16.2" ry="6.3" fill="#0D0A1A" opacity="0.35"/><rect x="437.8" y="289.2" width="4.3" height="11.2" fill="#1C1424"/><circle cx="440" cy="282.9" r="11.2" fill="#2D5A3D"/><circle cx="433.2" cy="287.4" r="7.6" fill="#2D5A3D"/><circle cx="446.5" cy="287" r="7.2" fill="#2D5A3D"/><circle cx="443.2" cy="279.8" r="5.8" fill="#7DB896" opacity="0.45"/></g>
+<g id="prop-flower-beds"><ellipse cx="220" cy="360" rx="18" ry="6" fill="#2D5A3D"/><circle cx="208" cy="359" r="2" fill="#FFCF7A"/><circle cx="216" cy="359" r="2" fill="#C4A8FF"/><circle cx="224" cy="359" r="2" fill="#FFCF7A"/><circle cx="232" cy="359" r="2" fill="#C4A8FF"/><ellipse cx="340" cy="360" rx="18" ry="6" fill="#2D5A3D"/><circle cx="328" cy="359" r="2" fill="#FFCF7A"/><circle cx="336" cy="359" r="2" fill="#C4A8FF"/><circle cx="344" cy="359" r="2" fill="#FFCF7A"/><circle cx="352" cy="359" r="2" fill="#C4A8FF"/></g>
+</svg>

@@ -1,0 +1,38 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.4 [39m[90mC:/Users/romis/nevermore[39m
+
+ [31m❯[39m src/scenes/Atlas/keyframes.atlas.test.ts [2m([22m[2m10 tests[22m[2m | [22m[31m10 failed[39m[2m)[22m[32m 33[2mms[22m[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines ship-sail using only transform and opacity[39m[32m 14[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines ship-bob using only transform and opacity[39m[32m 2[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sea-shimmer-a using only transform and opacity[39m[32m 1[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sea-shimmer-b using only transform and opacity[39m[32m 1[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines steam-rise using only transform and opacity[39m[32m 1[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines gear-turn using only transform and opacity[39m[32m 1[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sway using only transform and opacity[39m[32m 1[2mms[22m[39m
+[31m     → expected 0 to be greater than 0[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mhas a utility class for each new keyframe[39m[32m 4[2mms[22m[39m
+[31m     → expected '' to contain '.animate-ship-sail {'[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22mkeeps the Spec 02 keyframes in place[39m[32m 1[2mms[22m[39m
+[31m     → expected '' to contain '@keyframes float {'[39m
+[31m   [31m×[31m Atlas keyframes (design §8.2, amendment A2)[2m > [22muses the slow-loop durations from the design[39m[32m 3[2mms[22m[39m
+[31m     → expected '' to match /\.animate-sea-shimmer-a \{\s*animatio…/[39m
+ [32m✓[39m src/scenes/Atlas/atlasUiStore.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/morrowAtlasDialogue.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/detailLevel.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasLayout.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/camera/cameraMath.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/atlasContent.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/scenes/Atlas/camera/layoutMath.test.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 380[2mms[22m[39m
+   [33m[2m✓[22m[39m computeStageLayout (design §9.3)[2m > [22mkeeps every hit circle at least 44 px and the map uncropped across the supported range [33m 363[2mms[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m7 passed[39m[22m[90m (8)[39m
+[2m      Tests [22m [1m[31m10 failed[39m[22m[2m | [22m[1m[32m60 passed[39m[22m[90m (70)[39m
+[2m   Start at [22m 19:41:30
+[2m   Duration [22m 6.48s[2m (transform 1.35s, setup 6.77s, collect 3.28s, tests 524ms, environment 20.71s, prepare 4.20s)[22m
+

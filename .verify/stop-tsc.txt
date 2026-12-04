@@ -1,0 +1,30 @@
+start 17:05:54.74
+SUCCESS: The process with PID 7536 (child process of PID 2432) has been terminated.
+--- remaining node/esbuild/cmd-running-verify processes
+
+ProcessId CommandLine                                                                                              
+--------- -----------                                                                                              
+    23040 "C:\Program Files\nodejs\\node.exe"  "C:\Program Files\nodejs\\node_modules\npm\bin\npm-cli.js" run build
+
+
+
+
+--- f3 logs so far
+start 19-11-2026 16:58:09.73
+npm ci done 16:58:14.36
+npm test done 17:04:27.17
+lint done 17:04:27.88
+tsc done 17:05:54.96
+build done 17:05:55.55
+STEP_DONE 17:05:55.81
+
+> nevermore@0.0.0 lint
+> eslint src
+
+'eslint' is not recognized as an internal or external command,
+operable program or batch file.
+EXIT_CODE=1
+Need to install the following packages:
+tsc@2.0.4
+Ok to proceed? (y) EXIT_CODE=1
+STEP_DONE

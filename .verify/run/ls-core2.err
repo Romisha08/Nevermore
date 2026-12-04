@@ -1,0 +1,18 @@
+node:fs:1569
+  const result = binding.readdir(
+                         ^
+
+Error: ENOENT: no such file or directory, scandir 'C:\Users\romis\nevermore\src\app'
+    at readdirSync (node:fs:1569:26)
+    at walk (file:///C:/Users/romis/nevermore/.verify/s3-ls.mjs:5:19)
+    at file:///C:/Users/romis/nevermore/.verify/s3-ls.mjs:12:40
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\romis\\nevermore\\src\\app'
+}
+
+Node.js v24.12.0

@@ -1,0 +1,5 @@
+6712  node.exe  "node"   "C:\Users\romis\nevermore\node_modules\.bin\\..\vite\bin\vite.js" preview --port 4173 --strictPort
+24440  esbuild.exe  C:\Users\romis\nevermore\node_modules\@esbuild\win32-x64\esbuild.exe --service=0.25.12 --ping
+28220  node.exe  "node"   "C:\Users\romis\nevermore\node_modules\.bin\\..\vite\bin\vite.js" 
+26188  esbuild.exe  C:\Users\romis\nevermore\node_modules\@esbuild\win32-x64\esbuild.exe --service=0.25.12 --ping
+matched 4 process(es) (listed only)

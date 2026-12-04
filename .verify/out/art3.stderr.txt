@@ -1,0 +1,7 @@
+[11248:25652:1119/203334.915:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+754112 bytes written to file C:\Users\romis\nevermore\.verify\shots-atlas\world2.png
+[11248:26216:1119/203335.096:ERROR:components\sync\engine\get_updates_processor.cc:426] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_ABORTED)
+[10412:23128:1119/203336.546:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+1467584 bytes written to file C:\Users\romis\nevermore\.verify\shots-atlas\kingdoms2.png
+[24100:21384:1119/203338.136:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+1433776 bytes written to file C:\Users\romis\nevermore\.verify\shots-atlas\kingdoms2-visited.png

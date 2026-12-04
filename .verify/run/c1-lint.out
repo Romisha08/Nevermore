@@ -1,0 +1,12 @@
+
+C:\Users\romis\nevermore\src\scenes\Atlas\camera\useCamera.ts
+  69:13  error  Unnecessary conditional, value is always truthy  @typescript-eslint/no-unnecessary-condition
+
+C:\Users\romis\nevermore\src\scenes\Atlas\components\KingdomArt.tsx
+  14:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\romis\nevermore\src\scenes\Atlas\components\RoadsAndBridges.tsx
+  8:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+✖ 3 problems (1 error, 2 warnings)
+

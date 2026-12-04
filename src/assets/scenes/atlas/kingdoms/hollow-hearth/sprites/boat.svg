@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+<!-- hollow-hearth: boat sprite -->
+<path d="M14 60Q50 80 86 60L80 70Q50 84 20 70Z" fill="#8B4513"/><path d="M50 60V22" stroke="#1C1424" stroke-width="2.5"/><path d="M50 24L74 56H50Z" fill="#E8D5A3" opacity="0.9"/><circle cx="50" cy="20" r="3" fill="#FFCF7A"/>
+</svg>

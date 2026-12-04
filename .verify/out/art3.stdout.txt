@@ -1,0 +1,3 @@
+art: 47 SVG files, 353508 bytes (limit 716800)
+check passed
+shots done

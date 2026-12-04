@@ -1,0 +1,45 @@
+/* ─── The Peculiar Atelier: realm-only styles (Spec 04 PA1, design §5.5.1) ────
+   The living brushes' bristles twitch on their own. Two groups per brush turn a
+   few degrees about the ferrule in small irregular steps, so they read as
+   restless strands rather than a steady swing. Transform only, 2 to 8 s loops,
+   ease-in-out, and off under reduced motion (the entrance itself is replaced by
+   a 0.4 s fade then). This file holds no colour.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+@keyframes atelier-bristle-twitch-a {
+  0% { transform: rotate(0deg); }
+  14% { transform: rotate(3.5deg); }
+  22% { transform: rotate(-1deg); }
+  41% { transform: rotate(2deg); }
+  55% { transform: rotate(-3deg); }
+  63% { transform: rotate(0.5deg); }
+  82% { transform: rotate(-2deg); }
+  100% { transform: rotate(1deg); }
+}
+
+@keyframes atelier-bristle-twitch-b {
+  0% { transform: rotate(0deg); }
+  11% { transform: rotate(-3deg); }
+  30% { transform: rotate(1.5deg); }
+  38% { transform: rotate(-0.5deg); }
+  57% { transform: rotate(3deg); }
+  72% { transform: rotate(-1.5deg); }
+  90% { transform: rotate(2deg); }
+  100% { transform: rotate(-1deg); }
+}
+
+.atelier-twitch-a {
+  animation: atelier-bristle-twitch-a 2.4s ease-in-out infinite alternate;
+}
+
+.atelier-twitch-b {
+  animation: atelier-bristle-twitch-b 3.1s ease-in-out infinite alternate;
+  animation-delay: -0.7s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atelier-twitch-a,
+  .atelier-twitch-b {
+    animation: none;
+  }
+}

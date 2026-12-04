@@ -1,0 +1,740 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Nevermore — Ambient Animation Keyframes
+   
+   Rules for all ambient CSS animations:
+   1. Use only transform and opacity — compositor thread only, no layout
+   2. Durations: 2s–8s for slow, dreamlike quality
+   3. Timing: ease-in-out or custom cubic-bezier — never linear for organic feel
+   4. Infinite loops: use animation-direction: alternate for breathing effects
+   5. All ambient animations are disabled by prefers-reduced-motion in global.css
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* float — gentle vertical bob, used for floating particles and characters */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* flicker — opacity variation, simulates candlelight */
+@keyframes flicker {
+  0% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  75% {
+    opacity: 0.78;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* glow-pulse — brightness pulse for glowing elements (lanterns, mushrooms, Morrow) */
+@keyframes glow-pulse {
+  0% {
+    opacity: 0.7;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 1;
+    filter: brightness(1.2);
+  }
+  100% {
+    opacity: 0.7;
+    filter: brightness(1);
+  }
+}
+
+/* drift — slow horizontal translation for mist, clouds, drifting particles */
+@keyframes drift {
+  0% {
+    transform: translateX(-8px);
+  }
+  50% {
+    transform: translateX(8px);
+  }
+  100% {
+    transform: translateX(-8px);
+  }
+}
+
+/* shimmer — brightness sweep across a surface (parchment, map highlights) */
+@keyframes shimmer {
+  0% {
+    opacity: 0.6;
+    filter: brightness(0.9);
+  }
+  50% {
+    opacity: 1;
+    filter: brightness(1.15);
+  }
+  100% {
+    opacity: 0.6;
+    filter: brightness(0.9);
+  }
+}
+
+/* ─── Utility Animation Classes ─────────────────────────────────────────────
+   Apply these classes directly on elements that need ambient animation.
+   Duration and timing can be overridden per-element with inline styles.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-flicker {
+  animation: flicker 3s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: drift 7s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 4s ease-in-out infinite;
+}
+
+/* ─── Spec 02: storm and hall scenes ────────────────────────────────────────
+   transform and opacity only. Exceptions to rules 2 and 3 above (design §6.3,
+   §6.4, §12): falling rain is linear, and fog and clouds drift over 35–70 s
+   because fast-moving fog reads as restless rather than calm.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* rain-fall — one rain streak falling through its container (linear) */
+@keyframes rain-fall {
+  from {
+    transform: translateY(-10vh);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* fog-drift — slow side-to-side drift for fog bands and cloud layers */
+@keyframes fog-drift {
+  from {
+    transform: translateX(-6%);
+  }
+  to {
+    transform: translateX(6%);
+  }
+}
+
+/* dust-float — a dust mote rising slowly through candlelight */
+@keyframes dust-float {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate(10px, -24px);
+    opacity: 0;
+  }
+}
+
+.animate-fog-drift {
+  animation: fog-drift 45s ease-in-out infinite alternate;
+}
+
+.animate-dust-float {
+  animation: dust-float 7s ease-in-out infinite;
+}
+
+/* line-fade — each new dialogue line fades in over 250 ms (design §7.4).
+   Two identical keyframes: switching between them restarts the fade on every
+   line without remounting the DialogBox, so its live region stays in place. */
+@keyframes line-fade-a {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes line-fade-b {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-line-fade-a {
+  animation: line-fade-a 250ms ease-out both;
+}
+
+.animate-line-fade-b {
+  animation: line-fade-b 250ms ease-out both;
+}
+
+/* lantern-float — a floating lantern bobs and sways very gently.
+   Lift and duration are set per lantern (--lantern-lift), so each moves on its own. */
+@keyframes lantern-float {
+  from {
+    transform: translateY(0) rotate(-1.2deg);
+  }
+  to {
+    transform: translateY(var(--lantern-lift, -10px)) rotate(1.2deg);
+  }
+}
+
+.animate-lantern-float {
+  animation: lantern-float 8s ease-in-out infinite alternate;
+}
+
+/* ─── Opening: magical wisps and purple fireflies ──────────────────────────── */
+
+/* wisp-travel — a light streak runs along its curved path, fading in and out,
+   then rests before the next pass. Offsets come from each stroke (--wisp-from/--wisp-to). */
+@keyframes wisp-travel {
+  0% {
+    stroke-dashoffset: var(--wisp-from);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  57% {
+    opacity: 1;
+  }
+  65% {
+    stroke-dashoffset: var(--wisp-to);
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: var(--wisp-to);
+    opacity: 0;
+  }
+}
+
+/* firefly-drift-a/b/c — three gentle wandering loops, scaled by depth (--ff-amp). */
+@keyframes firefly-drift-a {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(
+      calc(14px * var(--ff-amp, 1)),
+      calc(-18px * var(--ff-amp, 1))
+    );
+  }
+  50% {
+    transform: translate(
+      calc(-6px * var(--ff-amp, 1)),
+      calc(-30px * var(--ff-amp, 1))
+    );
+  }
+  75% {
+    transform: translate(
+      calc(-16px * var(--ff-amp, 1)),
+      calc(-10px * var(--ff-amp, 1))
+    );
+  }
+}
+
+@keyframes firefly-drift-b {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(
+      calc(-18px * var(--ff-amp, 1)),
+      calc(10px * var(--ff-amp, 1))
+    );
+  }
+  66% {
+    transform: translate(
+      calc(10px * var(--ff-amp, 1)),
+      calc(-22px * var(--ff-amp, 1))
+    );
+  }
+}
+
+@keyframes firefly-drift-c {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(
+      calc(8px * var(--ff-amp, 1)),
+      calc(24px * var(--ff-amp, 1))
+    );
+  }
+}
+
+/* firefly-cluster — members drift in from their own offsets, linger together, then disperse. */
+@keyframes firefly-cluster {
+  0%,
+  100% {
+    transform: translate(var(--ff-cx, 0), var(--ff-cy, 0));
+  }
+  40%,
+  60% {
+    transform: translate(0, 0);
+  }
+}
+
+/* firefly-pulse — a subtle, independent glow. */
+@keyframes firefly-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-firefly-drift-a {
+  animation: firefly-drift-a 12s ease-in-out infinite;
+}
+.animate-firefly-drift-b {
+  animation: firefly-drift-b 12s ease-in-out infinite;
+}
+.animate-firefly-drift-c {
+  animation: firefly-drift-c 12s ease-in-out infinite;
+}
+.animate-firefly-cluster {
+  animation: firefly-cluster 18s ease-in-out infinite;
+}
+.animate-firefly-pulse {
+  animation: firefly-pulse 3.5s ease-in-out infinite;
+}
+.animate-wisp-travel {
+  animation: wisp-travel 20s linear infinite;
+}
+
+/* firefly-gather — on the lantern tap, a firefly drifts in, circles close, then fades upward. */
+@keyframes firefly-gather {
+  0% {
+    transform: translate(var(--gx-from), var(--gy-from)) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  65% {
+    transform: translate(var(--gx-to), var(--gy-to)) scale(1);
+  }
+  85% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(var(--gx-to), calc(var(--gy-to) - 18px)) scale(0.9);
+    opacity: 0;
+  }
+}
+
+/* wisp-swirl — on the lantern tap, a small comet of light circles the lantern once. */
+@keyframes wisp-swirl {
+  0% {
+    transform: rotate(var(--swirl-from));
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: rotate(calc(var(--swirl-from) + 300deg));
+    opacity: 0;
+  }
+}
+
+.animate-firefly-gather {
+  animation: firefly-gather 2.6s ease-out both;
+}
+.animate-wisp-swirl {
+  animation: wisp-swirl 2.2s ease-in-out both;
+}
+
+/* firefly-sparkle — a tiny sparkle beside some fireflies glints in and out. */
+@keyframes firefly-sparkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+
+.animate-firefly-sparkle {
+  animation: firefly-sparkle 2.8s ease-in-out infinite;
+}
+
+/* ─── Spec 03: Enchanted Atlas ──────────────────────────────────────────────
+   transform and opacity only. Exceptions to rule 2 (design §8.2, amendment A2):
+   ships, the CSS sea shimmer and gear turns loop over 35–120 s because big
+   things crossing a scene read as calm only when slow.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* ship-sail — a ship drifts along its track and back. The track is set per ship
+   with --sail-dx and --sail-dy (world units). */
+@keyframes ship-sail {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(var(--sail-dx, 120px), var(--sail-dy, 0px));
+  }
+}
+
+/* ship-bob — a gentle roll on the water. */
+@keyframes ship-bob {
+  from {
+    transform: translateY(0) rotate(-1.2deg);
+  }
+  to {
+    transform: translateY(3px) rotate(1.2deg);
+  }
+}
+
+/* sea-shimmer-a/b — two tiled glint layers drift slowly in opposite directions (CSS sea). */
+@keyframes sea-shimmer-a {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-256px, 0);
+  }
+}
+
+@keyframes sea-shimmer-b {
+  from {
+    transform: translate(-128px, 128px);
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+
+/* steam-rise — a puff of steam or smoke lifts and fades. */
+@keyframes steam-rise {
+  0% {
+    transform: translateY(0) scale(0.7);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-46px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* gear-turn — a giant gear turns very slowly. */
+@keyframes gear-turn {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* sway — a weathervane or boat rocks side to side. */
+@keyframes sway {
+  from {
+    transform: rotate(-6deg);
+  }
+  to {
+    transform: rotate(6deg);
+  }
+}
+
+.animate-ship-sail {
+  animation: ship-sail 80s ease-in-out infinite alternate;
+}
+.animate-ship-bob {
+  animation: ship-bob 6s ease-in-out infinite alternate;
+}
+.animate-sea-shimmer-a {
+  animation: sea-shimmer-a 100s ease-in-out infinite alternate;
+}
+.animate-sea-shimmer-b {
+  animation: sea-shimmer-b 120s ease-in-out infinite alternate;
+}
+.animate-steam-rise {
+  animation: steam-rise 6s ease-out infinite;
+}
+.animate-gear-turn {
+  animation: gear-turn 70s linear infinite;
+}
+.animate-sway {
+  animation: sway 6s ease-in-out infinite alternate;
+}
+
+/* ─── Spec 04: playable realms ──────────────────────────────────────────────
+   transform and opacity only. Small motions stay within 2–8 s, ease-in-out.
+   Constant-rate mechanical rotation (gears, propellers) is the only use of
+   linear timing (amendment A1, narrowed): hub turns take 60–90 s, a running
+   machine 8 s or slower. Amplitudes come from CSS variables per element.
+   Every loop pauses when the stage is hidden ([data-paused]) and stops under
+   Still scene ([data-still]); the global reduced-motion rule also applies.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* realm-leaf-drift — a leaf or petal wanders a little and turns. */
+@keyframes realm-leaf-drift {
+  from {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate(var(--drift-x, 18px), var(--drift-y, 26px)) rotate(var(--drift-turn, 24deg));
+  }
+}
+
+/* realm-mote-rise — a mote of pollen or dust rises and fades. */
+@keyframes realm-mote-rise {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  25% {
+    opacity: var(--mote-glow, 0.7);
+  }
+  75% {
+    opacity: var(--mote-glow, 0.7);
+  }
+  100% {
+    transform: translate(var(--mote-x, 8px), var(--mote-y, -30px));
+    opacity: 0;
+  }
+}
+
+/* realm-bob — a floating object bobs. */
+@keyframes realm-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(var(--bob, -6px));
+  }
+}
+
+/* realm-sway — a branch, lantern or sign rocks around its pivot. */
+@keyframes realm-sway {
+  from {
+    transform: rotate(calc(var(--sway, 2deg) * -1));
+  }
+  to {
+    transform: rotate(var(--sway, 2deg));
+  }
+}
+
+/* realm-glint — a small light brightens and dims. */
+@keyframes realm-glint {
+  from {
+    opacity: var(--glint-low, 0.35);
+  }
+  to {
+    opacity: var(--glint-high, 1);
+  }
+}
+
+/* realm-flame — a candle flame breathes. */
+@keyframes realm-flame {
+  from {
+    transform: scale(1, 1);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(0.94, 1.06);
+    opacity: 1;
+  }
+}
+
+/* realm-ripple — a ring spreads across water and fades. */
+@keyframes realm-ripple {
+  from {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+/* realm-page-flutter — a page lifts slightly at its edge. */
+@keyframes realm-page-flutter {
+  from {
+    transform: rotate(0deg) translateY(0);
+  }
+  to {
+    transform: rotate(var(--flutter, 4deg)) translateY(-3px);
+  }
+}
+
+/* realm-pendulum — a pendulum swings. */
+@keyframes realm-pendulum {
+  from {
+    transform: rotate(calc(var(--swing, 8deg) * -1));
+  }
+  to {
+    transform: rotate(var(--swing, 8deg));
+  }
+}
+
+/* realm-gear-spin — constant-rate mechanical rotation (linear, A1). */
+@keyframes realm-gear-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* realm-propeller — a propeller or wheel turns at a constant rate (linear, A1). */
+@keyframes realm-propeller {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* realm-beam-breathe — a soft light beam brightens and dims. */
+@keyframes realm-beam-breathe {
+  from {
+    opacity: var(--beam-low, 0.6);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* realm-plant-sway — a frond or vine sways from its base. */
+@keyframes realm-plant-sway {
+  from {
+    transform: rotate(calc(var(--sway, 3deg) * -1)) scaleY(1);
+  }
+  to {
+    transform: rotate(var(--sway, 3deg)) scaleY(1.02);
+  }
+}
+
+/* realm-cat-tail — a tail swishes slowly. */
+@keyframes realm-cat-tail {
+  from {
+    transform: rotate(-10deg);
+  }
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+/* realm-wing-flap — a small wing flutters. */
+@keyframes realm-wing-flap {
+  from {
+    transform: rotate(0deg) scaleY(1);
+  }
+  to {
+    transform: rotate(var(--flap, -14deg)) scaleY(0.92);
+  }
+}
+
+/* realm-bob-slow — a large floating thing drifts up and down. */
+@keyframes realm-bob-slow {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(var(--bob, -10px));
+  }
+}
+
+.animate-realm-leaf-drift {
+  animation: realm-leaf-drift 8s ease-in-out infinite alternate;
+}
+.animate-realm-mote-rise {
+  animation: realm-mote-rise 7s ease-in-out infinite;
+}
+.animate-realm-bob {
+  animation: realm-bob 4s ease-in-out infinite alternate;
+}
+.animate-realm-sway {
+  animation: realm-sway 6s ease-in-out infinite alternate;
+}
+.animate-realm-glint {
+  animation: realm-glint 3s ease-in-out infinite alternate;
+}
+.animate-realm-flame {
+  animation: realm-flame 2.6s ease-in-out infinite alternate;
+}
+.animate-realm-ripple {
+  animation: realm-ripple 5s ease-in-out infinite;
+}
+.animate-realm-page-flutter {
+  animation: realm-page-flutter 5s ease-in-out infinite alternate;
+}
+.animate-realm-pendulum {
+  animation: realm-pendulum 5s ease-in-out infinite alternate;
+}
+.animate-realm-gear-spin {
+  animation: realm-gear-spin 70s linear infinite;
+}
+.animate-realm-gear-run {
+  animation: realm-gear-spin 8s linear infinite;
+}
+.animate-realm-propeller {
+  animation: realm-propeller 8s linear infinite;
+}
+.animate-realm-beam-breathe {
+  animation: realm-beam-breathe 6s ease-in-out infinite alternate;
+}
+.animate-realm-plant-sway {
+  animation: realm-plant-sway 7s ease-in-out infinite alternate;
+}
+.animate-realm-cat-tail {
+  animation: realm-cat-tail 6s ease-in-out infinite alternate;
+}
+.animate-realm-wing-flap {
+  animation: realm-wing-flap 2s ease-in-out infinite alternate;
+}
+.animate-realm-bob-slow {
+  animation: realm-bob-slow 8s ease-in-out infinite alternate;
+}
+
+/* A hidden page pauses every loop on the stage; Still scene stops them. */
+[data-paused='true'] [class*='animate-'] {
+  animation-play-state: paused !important;
+}
+[data-still='true'] [class*='animate-'] {
+  animation: none !important;
+}

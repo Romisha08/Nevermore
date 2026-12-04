@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rolling hills with a winding path, crooked trees and glowing mushrooms">
+  <defs>
+    <linearGradient id="hill-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241D42"/>
+      <stop offset="1" stop-color="#1A1430"/>
+    </linearGradient>
+    <linearGradient id="hill-mound" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1430"/>
+      <stop offset="1" stop-color="#0D0A1A"/>
+    </linearGradient>
+    <!-- Earthy packed-dirt path: dark brown (#8B4513) over the night hill. It glows only from the door spill. -->
+    <linearGradient id="hill-path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B4513" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8B4513" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="hill-glow-amber">
+      <stop offset="0" stop-color="#FFCF7A" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFCF7A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hill-glow-purple">
+      <stop offset="0" stop-color="#C4A8FF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Far rolling hills, with a faint mossy tint -->
+  <path d="M0 690 C200 640 380 660 520 640 C640 625 700 616 800 613 C900 616 960 626 1080 640 C1220 660 1400 640 1600 682 L1600 900 L0 900 Z" fill="url(#hill-far)"/>
+  <path d="M0 690 C200 640 380 660 520 640 C640 625 700 616 800 613 C900 616 960 626 1080 640 C1220 660 1400 640 1600 682 L1600 900 L0 900 Z" fill="#4A7C59" opacity="0.1"/>
+  <path d="M0 690 C200 640 380 660 520 640 C640 625 700 616 800 613 C900 616 960 626 1080 640 C1220 660 1400 640 1600 682" fill="none" stroke="#C4A8FF" stroke-width="1.5" opacity="0.14"/>
+
+  <!-- Crooked storybook trees on the far hills -->
+  <g fill="#0D0A1A" stroke="#0D0A1A" stroke-linecap="round">
+    <path d="M240 674 C244 640 236 612 250 584 L257 586 C249 612 255 640 253 674 Z" stroke="none"/>
+    <path d="M250 604 C230 592 220 574 228 560 C233 552 243 556 239 564" fill="none" stroke-width="4"/>
+    <path d="M252 592 C270 576 292 578 298 564 C302 556 294 550 289 558" fill="none" stroke-width="4"/>
+    <path d="M249 624 C236 618 226 622 219 612" fill="none" stroke-width="3"/>
+    <path d="M254 586 C258 570 252 556 262 546" fill="none" stroke-width="3"/>
+
+    <path d="M1352 664 C1348 634 1356 606 1344 580 L1337 582 C1347 606 1340 634 1340 664 Z" stroke="none"/>
+    <path d="M1343 600 C1362 588 1374 570 1366 556 C1361 548 1351 552 1355 560" fill="none" stroke-width="4"/>
+    <path d="M1341 590 C1324 574 1302 578 1296 564 C1292 556 1300 550 1305 558" fill="none" stroke-width="4"/>
+    <path d="M1345 620 C1358 614 1368 618 1375 608" fill="none" stroke-width="3"/>
+  </g>
+
+  <!-- The castle's hill -->
+  <path d="M420 900 C520 762 622 662 702 632 C760 612 840 612 900 630 C980 660 1080 762 1180 900 Z" fill="url(#hill-mound)"/>
+  <path d="M800 613 C860 614 902 632 940 652 C1000 690 1050 740 1090 800" fill="none" stroke="#C4A8FF" stroke-width="2" opacity="0.16"/>
+
+  <!-- Winding path up to the castle door -->
+  <path d="M781 607 C786 640 760 668 748 700 C740 722 746 738 752 748 L852 748 C860 730 862 712 852 692 C836 662 822 640 819 607 Z" fill="url(#hill-path)"/>
+  <path d="M790 640 C780 660 770 676 766 694" fill="none" stroke="#C8A96E" stroke-width="2" opacity="0.1"/>
+  <path d="M812 640 C820 660 832 676 836 696" fill="none" stroke="#C8A96E" stroke-width="2" opacity="0.1"/>
+
+  <!-- Foreground ridge -->
+  <path d="M0 900 L0 770 C110 752 230 772 360 758 C470 746 560 748 640 742 C720 736 760 742 800 744 C860 746 920 740 980 744 C1080 750 1180 742 1290 756 C1400 770 1500 752 1600 764 L1600 900 Z" fill="#0D0A1A"/>
+  <!-- Grass tufts on the ridge -->
+  <g fill="#0D0A1A">
+    <path d="M300 762 L304 744 L308 762 Z"/>
+    <path d="M310 762 L316 748 L319 762 Z"/>
+    <path d="M470 749 L474 732 L478 749 Z"/>
+    <path d="M480 749 L485 737 L488 749 Z"/>
+    <path d="M660 742 L664 726 L668 742 Z"/>
+    <path d="M930 742 L934 726 L938 742 Z"/>
+    <path d="M940 743 L945 731 L948 743 Z"/>
+    <path d="M1130 747 L1134 730 L1138 747 Z"/>
+    <path d="M1260 754 L1264 738 L1268 754 Z"/>
+    <path d="M1270 755 L1275 742 L1278 755 Z"/>
+  </g>
+
+  <!-- Glowing mushrooms, left cluster -->
+  <circle cx="586" cy="736" r="30" fill="url(#hill-glow-amber)" opacity="0.8"/>
+  <rect x="583" y="732" width="4" height="12" rx="2" fill="#E8D5A3" opacity="0.75"/>
+  <path d="M575 735 Q585 720 595 735 Z" fill="#F4A832"/>
+  <circle cx="581" cy="731" r="1.4" fill="#FBF7EE" opacity="0.8"/>
+  <rect x="597" y="737" width="3" height="8" rx="1.5" fill="#E8D5A3" opacity="0.7"/>
+  <path d="M592 739 Q598 730 605 739 Z" fill="#FFCF7A"/>
+  <rect x="570" y="739" width="3" height="6" rx="1.5" fill="#E8D5A3" opacity="0.6"/>
+  <path d="M566 740 Q571.5 733 577 740 Z" fill="#C4A8FF"/>
+
+  <!-- Glowing mushrooms, right cluster -->
+  <circle cx="1030" cy="740" r="30" fill="url(#hill-glow-purple)" opacity="0.8"/>
+  <rect x="1027" y="736" width="4" height="12" rx="2" fill="#E8D5A3" opacity="0.75"/>
+  <path d="M1019 739 Q1029 724 1039 739 Z" fill="#C4A8FF"/>
+  <circle cx="1025" cy="735" r="1.4" fill="#FBF7EE" opacity="0.8"/>
+  <rect x="1042" y="741" width="3" height="8" rx="1.5" fill="#E8D5A3" opacity="0.7"/>
+  <path d="M1037 743 Q1043 734 1050 743 Z" fill="#9B6DFF"/>
+  <rect x="1013" y="743" width="3" height="6" rx="1.5" fill="#E8D5A3" opacity="0.6"/>
+  <path d="M1009 744 Q1014.5 737 1020 744 Z" fill="#FFCF7A"/>
+</svg>

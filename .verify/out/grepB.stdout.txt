@@ -1,0 +1,7 @@
+37:  // The generated WAVs on disk (a lazy glob lists the files and loads nothing).
+39:    Object.keys(import.meta.glob("../../../public/audio/**/*.wav")).map((key) =>
+45:  it("finds the generated audio files", () => {
+46:    expect(generated.size).toBe(11);
+51:      "/audio/opening/gothic-ambience.wav",
+54:      "/audio/opening/storm-rain.wav",
+64:      "/audio/opening/wind-soft.wav",

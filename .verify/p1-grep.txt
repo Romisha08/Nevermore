@@ -1,0 +1,31 @@
+src\ui\AmbientParticles\AmbientParticles.tsx:8:export const PARTICLE_CAPS = { hub: 24, activity: 12, lite: 8, still: 0 } as const
+src\ui\AmbientParticles\AmbientParticles.tsx:25:export function particleCap(context: 'hub' | 'activity', detail: DetailLevel, still: boolean): number {
+src\ui\AmbientParticles\AmbientParticles.tsx:26:  if (still) return PARTICLE_CAPS.still
+src\ui\AmbientParticles\AmbientParticles.tsx:27:  if (detail === 'lite') return PARTICLE_CAPS.lite
+src\ui\AmbientParticles\AmbientParticles.tsx:28:  return PARTICLE_CAPS[context]
+src\ui\AmbientParticles\AmbientParticles.tsx:39:  const n = Math.min(count, particleCap(context, detail, still))
+src\ui\AmbientParticles\index.ts:1:export { AmbientParticles, PARTICLE_CAPS, particleCap } from './AmbientParticles'
+src\ui\Cuboid\Cuboid.tsx:7:export const MAX_CUBOIDS = 12
+src\ui\Cuboid\Cuboid.tsx:12:export function liveCuboids(): number {
+src\ui\Cuboid\Cuboid.tsx:47:    if (import.meta.env.DEV && live > MAX_CUBOIDS) {
+src\ui\Cuboid\Cuboid.tsx:48:      console.warn(`[realm] ${String(live)} cuboids are mounted; the budget is ${String(MAX_CUBOIDS)} (design §9.4)`)
+src\ui\Cuboid\index.ts:1:export { Cuboid, MAX_CUBOIDS, liveCuboids } from './Cuboid'
+src\ui\Extrusion\Extrusion.tsx:29:export function spinClass(spin: ExtrusionSpin, detail: DetailLevel, still: boolean): string {
+src\ui\Extrusion\Extrusion.tsx:46:        className={`relative h-full w-full ${spinClass(spin, detail, still)}`}
+src\ui\Extrusion\index.ts:1:export { Extrusion, spinClass } from './Extrusion'
+src\ui\FinaleLayer\FinaleLayer.tsx:8:export const MAX_FINALE_MS = 8000
+src\ui\FinaleLayer\FinaleLayer.tsx:10:export const MIN_CAPTION_MS = 3000
+src\ui\FinaleLayer\FinaleLayer.tsx:22:export function captionAt(captions: readonly FinaleCaption[], elapsed: number): string {
+src\ui\FinaleLayer\FinaleLayer.tsx:45:    const lastCaption = captions.length > 0 ? captions[captions.length - 1].atMs + MIN_CAPTION_MS : 0
+src\ui\FinaleLayer\FinaleLayer.tsx:46:    const end = Math.min(MAX_FINALE_MS, Math.max(lastCaption, 1000))
+src\ui\FinaleLayer\FinaleLayer.tsx:66:  const caption = captionAt(captions, elapsed)
+src\ui\FinaleLayer\index.ts:1:export { FinaleLayer, MAX_FINALE_MS, MIN_CAPTION_MS, captionAt } from './FinaleLayer'
+src\ui\Hotspot\Hotspot.tsx:9:export const HOTSPOT_MIN_DIAMETER = 124
+src\ui\Hotspot\Hotspot.tsx:30:export function hotspotName(label: string, kind: HotspotKind, state: HotspotState): string {
+src\ui\Hotspot\Hotspot.tsx:47:  diameter = HOTSPOT_MIN_DIAMETER,
+src\ui\Hotspot\Hotspot.tsx:56:  const size = Math.max(diameter, HOTSPOT_MIN_DIAMETER)
+src\ui\Hotspot\Hotspot.tsx:71:      aria-label={hotspotName(label, kind, state)}
+src\ui\Hotspot\index.ts:1:export { HOTSPOT_MIN_DIAMETER, Hotspot, hotspotName } from './Hotspot'
+src\ui\ProgressLanterns\index.ts:1:export { ProgressLanterns, lanternText } from './ProgressLanterns'
+src\ui\ProgressLanterns\ProgressLanterns.tsx:11:export function lanternText(lanterns: readonly LanternState[]): string {
+src\ui\ProgressLanterns\ProgressLanterns.tsx:23:      <p className="sr-only">{lanternText(lanterns)}</p>

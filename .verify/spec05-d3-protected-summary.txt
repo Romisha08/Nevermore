@@ -1,0 +1,2 @@
+new files in allowed places: 35
+protected check passed

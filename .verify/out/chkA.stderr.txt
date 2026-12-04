@@ -1,0 +1,22 @@
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Opening/openingSequence.test.ts[2m > [22mstorm soundscape[2m > [22mfinds the generated audio files
+[31m[1mAssertionError[22m: expected 16 to be 11 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 11[39m
+[31m+ 16[39m
+
+[36m [2m❯[22m src/scenes/Opening/openingSequence.test.ts:[2m46:28[22m[39m
+    [90m 44| [39m
+    [90m 45| [39m  [34mit[39m([32m"finds the generated audio files"[39m[33m,[39m () [33m=>[39m {
+    [90m 46| [39m    [34mexpect[39m(generated[33m.[39msize)[33m.[39m[34mtoBe[39m([34m11[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m 47| [39m  })[33m;[39m
+    [90m 48| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+

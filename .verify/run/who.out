@@ -1,0 +1,4 @@
+parent 12360: cmd.exe  started 20-11-2026 15:16:15  C:\WINDOWS\system32\cmd.exe /d /s /c vite
+vite 28220 started 20-11-2026 15:16:15
+node_modules entries: 46
+vitest present: False  react present: False  vite present: False

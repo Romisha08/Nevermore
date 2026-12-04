@@ -1,0 +1,10 @@
+src\scenes\Atlas\camera\cameraController.ts:12: // and tweens never re-render the scene. The world container and the markers
+src\scenes\Atlas\camera\cameraController.ts:68: private readonly world: HTMLElement | null,
+src\scenes\Atlas\camera\cameraController.ts:189: if (this.world) this.world.style.willChange = moving ? 'transform' : ''
+src\scenes\Atlas\camera\useCamera.ts:42: worldRef: RefObject<HTMLElement | null>,
+src\scenes\Atlas\camera\useCamera.ts:52: const controller = new CameraController(stage, worldRef.current, {
+src\scenes\Atlas\camera\useCamera.ts:93: }, [stageRef, worldRef, reducedMotion]);
+src\scenes\Atlas\AtlasScene.tsx:11: * The Enchanted Atlas at `/atlas` (Spec 03). Group C: the illustrated world
+src\scenes\Atlas\AtlasScene.tsx:20: const worldRef = useRef<HTMLDivElement>(null)
+src\scenes\Atlas\AtlasScene.tsx:21: useCamera(stageRef, worldRef, { reducedMotion: motion === 'static', settle: motion === 'full' })
+src\scenes\Atlas\AtlasScene.tsx:35: <WorldView ref={worldRef} motion={motion} />

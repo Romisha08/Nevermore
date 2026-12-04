@@ -1,0 +1,76 @@
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 10 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines ship-sail using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines ship-bob using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sea-shimmer-a using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sea-shimmer-b using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines steam-rise using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines gear-turn using only transform and opacity
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mdefines sway using only transform and opacity
+[31m[1mAssertionError[22m: expected 0 to be greater than 0[39m
+[36m [2m❯[22m src/scenes/Atlas/keyframes.atlas.test.ts:[2m25:25[22m[39m
+    [90m 23| [39m  it.each(NEW_KEYFRAMES)('defines %s using only transform and opacity'…
+    [90m 24| [39m    [35mconst[39m body [33m=[39m [34mkeyframeBody[39m(name)
+    [90m 25| [39m    [34mexpect[39m(body[33m.[39mlength)[33m.[39m[34mtoBeGreaterThan[39m([34m0[39m)
+    [90m   | [39m                        [31m^[39m
+    [90m 26| [39m    const properties = [...body.matchAll(/([a-z-]+)\s*:/g)].map((m) =>…
+    [90m 27| [39m    [34mexpect[39m(properties[33m.[39mlength)[33m.[39m[34mtoBeGreaterThan[39m([34m0[39m)
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/10]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mhas a utility class for each new keyframe
+[31m[1mAssertionError[22m: expected '' to contain '.animate-ship-sail {'[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- .animate-ship-sail {[39m
+
+[36m [2m❯[22m src/scenes/Atlas/keyframes.atlas.test.ts:[2m32:51[22m[39m
+    [90m 30| [39m
+    [90m 31| [39m  [34mit[39m([32m'has a utility class for each new keyframe'[39m[33m,[39m () [33m=>[39m {
+    [90m 32| [39m    for (const name of NEW_KEYFRAMES) expect(css).toContain(`.animate-…
+    [90m   | [39m                                                  [31m^[39m
+    [90m 33| [39m  })
+    [90m 34| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/10]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22mkeeps the Spec 02 keyframes in place
+[31m[1mAssertionError[22m: expected '' to contain '@keyframes float {'[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- @keyframes float {[39m
+
+[36m [2m❯[22m src/scenes/Atlas/keyframes.atlas.test.ts:[2m37:19[22m[39m
+    [90m 35| [39m  [34mit[39m([32m'keeps the Spec 02 keyframes in place'[39m[33m,[39m () [33m=>[39m {
+    [90m 36| [39m    for (const name of ['float', 'flicker', 'glow-pulse', 'drift', 'sh…
+    [90m 37| [39m      [34mexpect[39m(css)[33m.[39m[34mtoContain[39m([32m`@keyframes [39m[36m${[39mname[36m}[39m[32m {`[39m)
+    [90m   | [39m                  [31m^[39m
+    [90m 38| [39m    }
+    [90m 39| [39m  })
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/10]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Atlas/keyframes.atlas.test.ts[2m > [22mAtlas keyframes (design §8.2, amendment A2)[2m > [22muses the slow-loop durations from the design
+[31m[1mAssertionError[22m: expected '' to match /\.animate-sea-shimmer-a \{\s*animatio…/[39m
+
+[32m- Expected:[39m 
+/\.animate-sea-shimmer-a \{\s*animation: sea-shimmer-a 100s/
+
+[31m+ Received:[39m 
+""
+
+[36m [2m❯[22m src/scenes/Atlas/keyframes.atlas.test.ts:[2m42:17[22m[39m
+    [90m 40| [39m
+    [90m 41| [39m  [34mit[39m([32m'uses the slow-loop durations from the design'[39m[33m,[39m () [33m=>[39m {
+    [90m 42| [39m    expect(css).toMatch(/\.animate-sea-shimmer-a \{\s*animation: sea-s…
+    [90m   | [39m                [31m^[39m
+    [90m 43| [39m    expect(css).toMatch(/\.animate-sea-shimmer-b \{\s*animation: sea-s…
+    [90m 44| [39m    expect(css).toMatch(/\.animate-gear-turn \{\s*animation: gear-turn…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/10]⎯[22m[39m
+

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 400" aria-hidden="true">
+<!-- A soft fog band -->
+<defs><radialGradient id="fog"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.55" stop-color="#C4A8FF" stop-opacity="0.18"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="300" cy="200" rx="420" ry="150" fill="url(#fog)"/><ellipse cx="900" cy="210" rx="520" ry="150" fill="url(#fog)"/><ellipse cx="1500" cy="190" rx="460" ry="150" fill="url(#fog)"/><ellipse cx="2100" cy="205" rx="520" ry="150" fill="url(#fog)"/><ellipse cx="2700" cy="200" rx="420" ry="150" fill="url(#fog)"/>
+<ellipse cx="600" cy="220" rx="300" ry="90" fill="url(#fog)"/><ellipse cx="1200" cy="180" rx="320" ry="90" fill="url(#fog)"/><ellipse cx="1800" cy="220" rx="300" ry="90" fill="url(#fog)"/><ellipse cx="2400" cy="190" rx="320" ry="90" fill="url(#fog)"/>
+</svg>

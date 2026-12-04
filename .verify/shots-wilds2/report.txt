@@ -1,0 +1,6 @@
+hub 1366x768  {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":null,"bar":null}}
+start-focus 1366x768 focus-start {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":null,"bar":null}}
+paths 1366x768 lost-forest-paths {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":[299,327,1067,603],"bar":[0,64,1366,124]}}
+fireflies 1366x768 firefly-sequence {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":[299,351,1067,579],"bar":[0,64,1366,124]}}
+riddles 1366x768 ancient-tree-riddles {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":[235,320,1131,610],"bar":[0,64,1366,124]}}
+hub-portrait 390x844  {"viewport":[390,844],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[251,12,374,56],"lanterns":[151,18,239,50],"tray":[16,680,306,828],"board":null,"bar":null}}

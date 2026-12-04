@@ -1,0 +1,5 @@
+desktop-1920x1080 1920x1080  state=ready {"inner":[1920,1080],"stage":[1500,1080],"dock":[420,1080],"canvas":[960,540,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":155,"h1":1,"cam":"0.5142857142857142"}
+laptop-1280x720 1280x720  state=ready {"inner":[1280,720],"stage":[896,720],"dock":[384,720],"canvas":[640,360,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":155,"h1":1,"cam":"0.34285714285714286"}
+ultrawide-3440x1440 3440x1440  state=ready {"inner":[3440,1440],"stage":[3020,1440],"dock":[420,1440],"canvas":[1545,646,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":155,"h1":1,"cam":"0.6857142857142857"}
+phone-390x844 390x844  state=ready {"inner":[390,844],"stage":[390,489.53125],"dock":[390,354.46875],"canvas":[195,422,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":154,"h1":1,"cam":"0.18571428571428572"}
+desktop-lite-1920x1080 1920x1080 atlasDetail=lite state=ready {"inner":[1920,1080],"stage":[1500,1080],"dock":[420,1080],"canvas":null,"seaMode":"css","imgs":47,"animated":0,"nodes":131,"h1":1,"cam":"0.5142857142857142"}

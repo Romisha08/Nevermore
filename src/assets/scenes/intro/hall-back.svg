@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <!-- Society Hall layer 1: stone walls, arches and the tall window (design §7.1) -->
+  <defs>
+    <linearGradient id="hall-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1430"/>
+      <stop offset="0.55" stop-color="#241D42"/>
+      <stop offset="1" stop-color="#2E2654"/>
+    </linearGradient>
+    <linearGradient id="hall-sky" x1="0" y1="170" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0D0A1A"/>
+      <stop offset="0.55" stop-color="#1A1430"/>
+      <stop offset="1" stop-color="#6BA3D6" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="hall-moon-halo" cx="845" cy="245" r="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C4A8FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hall-stones" width="120" height="60" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="120" height="60" fill="none" stroke="#1A1430" stroke-width="2" opacity="0.5"/>
+      <path d="M60 30 V60 M0 30 H120" stroke="#1A1430" stroke-width="2" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#hall-wall)"/>
+  <rect x="0" y="0" width="1600" height="760" fill="url(#hall-stones)"/>
+  <path d="M150 760 L150 360 A160 160 0 0 1 470 360 L470 760 Z" fill="#1A1430"/>
+  <path d="M180 760 L180 370 A130 130 0 0 1 440 370 L440 760 Z" fill="#0D0A1A" opacity="0.55"/>
+  <path d="M1130 760 L1130 360 A160 160 0 0 1 1450 360 L1450 760 Z" fill="#1A1430"/>
+  <path d="M1160 760 L1160 370 A130 130 0 0 1 1420 370 L1420 760 Z" fill="#0D0A1A" opacity="0.55"/>
+  <path d="M660 562 L660 280 A140 140 0 0 1 940 280 L940 562 Z" fill="#2E2654"/>
+  <path d="M690 540 L690 280 A110 110 0 0 1 910 280 L910 540 Z" fill="url(#hall-sky)"/>
+  <circle cx="845" cy="245" r="60" fill="url(#hall-moon-halo)"/>
+  <circle cx="845" cy="245" r="28" fill="#F5EDD6"/>
+  <circle cx="836" cy="238" r="5" fill="#E8D5A3" opacity="0.7"/>
+  <ellipse cx="800" cy="300" rx="70" ry="10" fill="#2E2654" opacity="0.75"/>
+  <ellipse cx="870" cy="268" rx="45" ry="7" fill="#2E2654" opacity="0.6"/>
+  <path d="M690 540 L690 505 C740 480 800 498 850 486 C880 480 900 488 910 482 L910 540 Z" fill="#0D0A1A"/>
+  <rect x="0" y="752" width="1600" height="12" fill="#2E2654"/>
+  <rect x="0" y="764" width="1600" height="136" fill="#1A1430"/>
+  <path d="M0 790 H1600" stroke="#241D42" stroke-width="2"/>
+  <path d="M0 820 H1600" stroke="#241D42" stroke-width="2"/>
+  <path d="M0 850 H1600" stroke="#241D42" stroke-width="2"/>
+  <path d="M0 880 H1600" stroke="#241D42" stroke-width="2"/>
+  <ellipse cx="800" cy="842" rx="430" ry="52" fill="#4A3580" opacity="0.55"/>
+  <ellipse cx="800" cy="842" rx="400" ry="42" fill="none" stroke="#C8A96E" stroke-width="3" opacity="0.35"/>
+</svg>

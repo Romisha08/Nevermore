@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="scene.css" />
+  </head>
+  <body>
+    <!-- Temporary preview: the Group C layers, back to front (design §6.1). -->
+    <div class="scene">
+      <div class="layer" data-layer="sky">
+        <img src="../../src/assets/scenes/opening/sky.svg" alt="" />
+      </div>
+      <div class="layer" data-layer="moon">
+        <img
+          class="sky-shift"
+          src="../../src/assets/scenes/opening/moon.svg"
+          alt=""
+        />
+      </div>
+      <div class="layer" data-layer="cloudsBack">
+        <div class="over">
+          <img
+            class="sky-shift"
+            src="../../src/assets/scenes/opening/clouds-back.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="layer" data-layer="hill">
+        <img src="../../src/assets/scenes/opening/hill.svg" alt="" />
+      </div>
+      <div class="layer" data-layer="castle">
+        <img src="../../src/assets/scenes/opening/castle.svg" alt="" />
+      </div>
+      <div class="layer" data-layer="windows">
+        <img src="../../src/assets/scenes/opening/castle-windows.svg" alt="" />
+      </div>
+      <div class="layer" data-layer="doorGlow" id="door-glow">
+        <img
+          src="../../src/assets/scenes/opening/castle-door-glow.svg"
+          alt=""
+        />
+      </div>
+      <div class="layer" data-layer="cloudsFront">
+        <div class="over">
+          <img
+            class="sky-shift"
+            src="../../src/assets/scenes/opening/clouds-front.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="layer" data-layer="fog">
+        <!-- FOG_BANDS -->
+        <div class="over" style="opacity: 0.4; transform: translateY(0%)">
+          <img src="../../src/assets/scenes/opening/fog.svg" alt="" />
+        </div>
+        <div class="over" style="opacity: 0.32; transform: translateY(-1.5%)">
+          <img src="../../src/assets/scenes/opening/fog.svg" alt="" />
+        </div>
+        <div class="over" style="opacity: 0.25; transform: translateY(-3%)">
+          <img src="../../src/assets/scenes/opening/fog.svg" alt="" />
+        </div>
+      </div>
+      <div class="rain"><div class="rain-tilt"></div></div>
+      <div class="vignette"></div>
+    </div>
+    <script src="rain.js"></script>
+    <script>
+      const params = new URLSearchParams(location.search);
+      const scene = document.querySelector(".scene");
+      if (params.get("w")) scene.style.width = `${params.get("w")}px`;
+      if (params.get("h")) scene.style.height = `${params.get("h")}px`;
+      if (params.get("doors") === "closed")
+        document.getElementById("door-glow").remove();
+      if (params.get("approach") === "end") {
+        // APPROACH_SCALE, with PORTRAIT_APPROACH_DAMPING (0.5) when the box is portrait.
+        const scale = {
+          sky: 1.03,
+          moon: 1.05,
+          cloudsBack: 1.08,
+          hill: 1.18,
+          castle: 1.25,
+          windows: 1.25,
+          doorGlow: 1.25,
+          cloudsFront: 1.12,
+          fog: 1.35,
+        };
+        const portrait = scene.clientHeight > scene.clientWidth;
+        for (const el of document.querySelectorAll("[data-layer]")) {
+          const full = scale[el.dataset.layer];
+          el.style.transform = `scale(${portrait ? 1 + (full - 1) * 0.5 : full})`;
+        }
+      }
+    </script>
+  </body>
+</html>

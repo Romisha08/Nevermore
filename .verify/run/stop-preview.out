@@ -1,0 +1,5 @@
+child   24440  esbuild.exe
+preview 6712
+stopped 1 preview server(s)
+still running: 28220  node.exe  parent 12360  "node"   "C:\Users\romis\nevermore\node_modules\.bin\\..\vite\bin\vite.js" 
+still running: 26188  esbuild.exe  parent 28220  C:\Users\romis\nevermore\node_modules\@esbuild\win32-x64\esbuild.exe --service=0.25.12 --ping

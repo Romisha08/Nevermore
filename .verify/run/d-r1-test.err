@@ -1,0 +1,71 @@
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/core/routing/routes.test.tsx[2m > [22mroutes (Spec 03)[2m > [22mrenders the Enchanted Atlas at /atlas, not the legacy stub
+[31m[1mTestingLibraryElementError[22m: Unable to find role="heading" and name "The Enchanted Atlas"
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<main[31m
+      [33mclass[31m=[32m"flex h-dvh w-full flex-col items-center justify-center gap-space-5 bg-night-deep"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33maria-hidden[31m=[32m"true"[31m
+        [33mclass[31m=[32m"h-[72px] w-[72px] rounded-full animate-glow-pulse"[31m
+        [33mstyle[31m=[32m"background: radial-gradient(closest-side, rgba(255, 207, 122, 0.95), rgba(244, 168, 50, 0.55) 45%, rgba(244, 168, 50, 0) 100%);"[31m
+      [36m/>[31m
+      [36m<p[31m
+        [33mclass[31m=[32m"font-ui text-body text-parchment-light"[31m
+        [33mrole[31m=[32m"status"[31m
+      [36m>[31m
+        [0mOpening the Atlas…[0m
+      [36m</p>[31m
+    [36m</main>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<main[31m
+      [33mclass[31m=[32m"flex h-dvh w-full flex-col items-center justify-center gap-space-5 bg-night-deep"[31m
+    [36m>[31m
+      [36m<div[31m
+        [33maria-hidden[31m=[32m"true"[31m
+        [33mclass[31m=[32m"h-[72px] w-[72px] rounded-full animate-glow-pulse"[31m
+        [33mstyle[31m=[32m"background: radial-gradient(closest-side, rgba(255, 207, 122, 0.95), rgba(244, 168, 50, 0.55) 45%, rgba(244, 168, 50, 0) 100%);"[31m
+      [36m/>[31m
+      [36m<p[31m
+        [33mclass[31m=[32m"font-ui text-body text-parchment-light"[31m
+        [33mrole[31m=[32m"status"[31m
+      [36m>[31m
+        [0mOpening the Atlas…[0m
+      [36m</p>[31m
+    [36m</main>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2m❯[22m node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2m❯[22m src/core/routing/routes.test.tsx:[2m80:25[22m[39m
+    [90m 78| [39m  it('renders the Enchanted Atlas at /atlas, not the legacy stub', asy…
+    [90m 79| [39m    [34mrenderAt[39m([32m'/atlas'[39m)
+    [90m 80| [39m    expect(await screen.findByRole('heading', { level: 1, name: 'The E…
+    [90m   | [39m                        [31m^[39m
+    [90m 81| [39m    expect(screen.queryByText(/Coming in Spec 3/)).not.toBeInTheDocume…
+    [90m 82| [39m  })
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/scenes/Atlas/sea/createSeaRenderer.test.ts[2m > [22mcreateSeaRenderer (task D2)[2m > [22mcaps the canvas at 1 million pixels, half size where smaller, never below a quarter
+[31m[1mAssertionError[22m: expected 1000262 to be less than or equal to 1000000[39m
+[36m [2m❯[22m src/scenes/Atlas/sea/createSeaRenderer.test.ts:[2m101:42[22m[39m
+    [90m 99| [39m    [35mif[39m ([33m![39mresult[33m.[39mok) [35mthrow[39m [35mnew[39m [33mError[39m([32m"expected a renderer"[39m)[33m;[39m
+    [90m100| [39m    result[33m.[39mrenderer[33m.[39m[34mresize[39m([34m3440[39m[33m,[39m [34m1440[39m)[33m;[39m
+    [90m101| [39m    expect(canvas.width * canvas.height).toBeLessThanOrEqual(MAX_PIXEL…
+    [90m   | [39m                                         [31m^[39m
+    [90m102| [39m  })[33m;[39m
+    [90m103| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+

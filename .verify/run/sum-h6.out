@@ -1,0 +1,13 @@
+== test: exit 0
+  ✓ desktop and laptop layout (task E6) > at 1280 × 720: dock left, the map as tall as the window, no map tools, all six labels  1670ms
+  ✓ desktop and laptop layout (task E6) > at 1920 × 1080: dock left, the map as tall as the window, no map tools, all six labels  394ms
+  ✓ desktop and laptop layout (task E6) > at 2560 × 1440: dock left, the map as tall as the window, no map tools, all six labels  334ms
+  ✓ desktop and laptop layout (task E6) > at 3440 × 1440: dock left, the map as tall as the window, no map tools, all six labels  332ms
+  ✓ desktop and laptop layout (task E6) > at 390 × 844 keeps the phone layout: dock below, tools, hidden heading, no compass  339ms
+  Test Files  53 passed (53)
+  Tests  484 passed (484)
+== lint: exit 0
+== tsc: exit 0
+== protected: exit 0
+  allowed existing files changed so far: src/core/routing/routes.tsx, src/core/routing/RouteStubs.tsx, src/core/audio/soundCatalog.ts, src/scenes/Atlas/index.ts, src/styles/keyframes.css, scripts/generate-placeholder-audio.mjs, src/scenes/Opening/openingSequence.test.ts
+  protected check passed

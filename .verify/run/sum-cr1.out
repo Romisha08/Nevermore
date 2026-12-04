@@ -1,0 +1,33 @@
+== test: exit 1
+  ✓ EntryLantern > is a native 96×96 px button (at least 56 px)  321ms
+  × routes (Spec 03) > renders the Enchanted Atlas at /atlas, not the legacy stub 1317ms
+  × storm soundscape > finds the generated audio files 8ms
+  × useStageSize (task C1) > re-renders when the type scale steps at 1920 px, or the dock moves 12ms
+  Test Files  3 failed | 43 passed (46)
+  Tests  3 failed | 376 passed (379)
+  FAIL  src/core/routing/routes.test.tsx > routes (Spec 03) > renders the Enchanted Atlas at /atlas, not the legacy stub
+  TestingLibraryElementError: Unable to find role="heading" and name "The Enchanted Atlas"
+  ❯ src/core/routing/routes.test.tsx:80:25
+  FAIL  src/scenes/Opening/openingSequence.test.ts > storm soundscape > finds the generated audio files
+  AssertionError: expected 16 to be 11 // Object.is equality
+  ❯ src/scenes/Opening/openingSequence.test.ts:46:28
+  FAIL  src/scenes/Atlas/camera/useStageSize.test.tsx > useStageSize (task C1) > re-renders when the type scale steps at 1920 px, or the dock moves
+  AssertionError: expected 3 to be 2 // Object.is equality
+  ❯ src/scenes/Atlas/camera/useStageSize.test.tsx:52:21
+== lint: exit 1
+  C:\Users\romis\nevermore\src\scenes\Atlas\camera\useCamera.ts
+    70:15  error  Unsafe assignment of an error typed value                                     @typescript-eslint/no-unsafe-assignment
+    70:21  error  Unsafe call of a type that could not be resolved                              @typescript-eslint/no-unsafe-call
+    70:37  error  Unsafe member access .contentRect on a type that cannot be resolved           @typescript-eslint/no-unsafe-member-access
+    71:42  error  Unsafe argument of type error typed assigned to a parameter of type `number`  @typescript-eslint/no-unsafe-argument
+    71:46  error  Unsafe member access .width on a type that cannot be resolved                 @typescript-eslint/no-unsafe-member-access
+    71:53  error  Unsafe argument of type error typed assigned to a parameter of type `number`  @typescript-eslint/no-unsafe-argument
+    71:57  error  Unsafe member access .height on a type that cannot be resolved                @typescript-eslint/no-unsafe-member-access
+  
+  ✖ 7 problems (7 errors, 0 warnings)
+== tsc: exit 2
+  src/scenes/Atlas/camera/useCamera.test.tsx(14,32): error TS6138: Property 'cb' is declared but its value is never read.
+  src/scenes/Atlas/camera/useCamera.ts(70,29): error TS2550: Property 'at' does not exist on type 'ResizeObserverEntry[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2022' or later.
+== protected: exit 0
+  allowed existing files changed so far: src/core/routing/routes.tsx, src/core/routing/RouteStubs.tsx, src/core/audio/soundCatalog.ts, src/scenes/Atlas/index.ts, src/styles/keyframes.css, scripts/generate-placeholder-audio.mjs
+  protected check passed

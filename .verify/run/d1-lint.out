@@ -1,0 +1,11 @@
+
+C:\Users\romis\nevermore\src\scenes\Atlas\sea\createSeaRenderer.test.ts
+  28:12  error  A method that is not declared with `this: void` may cause unintentional scoping of `this` when separated from its object.
+Consider using an arrow function or explicitly `.bind()`ing the method to avoid calling the method with an unintended `this` value. 
+If a function does not access `this`, it can be annotated with `this: void`  @typescript-eslint/unbound-method
+
+C:\Users\romis\nevermore\src\scenes\Atlas\sea\createSeaRenderer.ts
+  121:7  error  Unnecessary conditional, value is always falsy  @typescript-eslint/no-unnecessary-condition
+
+✖ 2 problems (2 errors, 0 warnings)
+

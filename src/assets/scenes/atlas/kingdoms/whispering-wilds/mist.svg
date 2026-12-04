@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true">
+<!-- whispering-wilds: soft coastal mist (the landmark stays clear) -->
+<defs><radialGradient id="mist"><stop offset="0" stop-color="#A8C8E8" stop-opacity="0.55"/><stop offset="0.6" stop-color="#C4A8FF" stop-opacity="0.2"/><stop offset="1" stop-color="#C4A8FF" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="460.9" cy="152.1" rx="119.4" ry="40.6" fill="url(#mist)" transform="rotate(40 460.9 152.1)"/>
+<ellipse cx="523.6" cy="355.9" rx="106.9" ry="36.4" fill="url(#mist)" transform="rotate(100 523.6 355.9)"/>
+<ellipse cx="249.6" cy="513.5" rx="105.3" ry="35.8" fill="url(#mist)" transform="rotate(200 249.6 513.5)"/>
+<ellipse cx="125.2" cy="390.9" rx="119.2" ry="40.5" fill="url(#mist)" transform="rotate(250 125.2 390.9)"/>
+<ellipse cx="114.2" cy="245.1" rx="139.8" ry="47.5" fill="url(#mist)" transform="rotate(290 114.2 245.1)"/>
+</svg>

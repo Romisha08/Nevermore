@@ -1,0 +1,3 @@
+15596  node.exe  parent 23756  "node"   "C:\Users\romis\nevermore\node_modules\.bin\\..\vite\bin\vite.js" 
+14060  esbuild.exe  parent 15596  C:\Users\romis\nevermore\node_modules\@esbuild\win32-x64\esbuild.exe --service=0.25.12 --ping
+count: 2

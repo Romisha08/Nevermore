@@ -1,0 +1,44 @@
+c:\Users\romis\nevermore\src\scenes\Opening\components\EntryLantern.tsx:2:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\Fireflies.tsx:2:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\Fog.tsx:1:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\LanternGathering.tsx:3:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\Lightning.tsx:1:import { motion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\MagicWisps.tsx:2:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\Rain.tsx:1:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\StormBackdrop.tsx:2:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:1:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\OpeningScene.tsx:2:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\components\FloatingLanterns.tsx:3:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\components\SocietyHall.tsx:1:import { useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\SocietyIntroScene.tsx:2:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\ui\Morrow\Morrow.tsx:1:import { motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\ui\Transition\Transition.tsx:2:import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+c:\Users\romis\nevermore\src\scenes\Opening\components\EntryLantern.tsx:66:      <motion.button
+c:\Users\romis\nevermore\src\scenes\Opening\components\EntryLantern.tsx:89:      </motion.button>
+c:\Users\romis\nevermore\src\scenes\Opening\components\EntryLantern.tsx:90:      <motion.p
+c:\Users\romis\nevermore\src\scenes\Opening\components\EntryLantern.tsx:98:      </motion.p>
+c:\Users\romis\nevermore\src\scenes\Opening\components\Lightning.tsx:41:            <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\components\StormBackdrop.tsx:65:    <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\components\StormBackdrop.tsx:74:    </motion.div>
+c:\Users\romis\nevermore\src\scenes\Opening\components\StormBackdrop.tsx:150:            <motion.img
+c:\Users\romis\nevermore\src\scenes\Opening\components\StormBackdrop.tsx:167:          <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:55:      <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:65:      <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:79:      </motion.div>
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:81:      <motion.p
+c:\Users\romis\nevermore\src\scenes\Opening\components\TitleReveal.tsx:89:      </motion.p>
+c:\Users\romis\nevermore\src\scenes\Opening\OpeningScene.tsx:136:          <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\OpeningScene.tsx:143:          </motion.div>
+c:\Users\romis\nevermore\src\scenes\Opening\OpeningScene.tsx:151:          <motion.div
+c:\Users\romis\nevermore\src\scenes\Opening\OpeningScene.tsx:166:          </motion.div>
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\SocietyIntroScene.tsx:147:              <motion.div
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\SocietyIntroScene.tsx:156:              </motion.div>
+c:\Users\romis\nevermore\src\scenes\SocietyIntro\SocietyIntroScene.tsx:193:          <motion.div
+c:\Users\romis\nevermore\src\ui\Morrow\Morrow.tsx:55:        <motion.img
+c:\Users\romis\nevermore\src\ui\Transition\Transition.tsx:27:      <motion.div
+c:\Users\romis\nevermore\src\ui\Transition\Transition.tsx:39:      </motion.div>
+c:\Users\romis\nevermore\src\core\progress\progressStore.ts:32:export const useProgressStore = create<ProgressState>()(
+c:\Users\romis\nevermore\src\core\progress\index.ts:1:export * from './progressStore'
+c:\Users\romis\nevermore\src\core\routing\index.ts:1:export * from './realmRegistry'
+c:\Users\romis\nevermore\src\core\routing\RouteStubs.tsx:16:export function AtlasStub() {
+c:\Users\romis\nevermore\src\core\routing\RouteStubs.tsx:21:export function RealmStub() {

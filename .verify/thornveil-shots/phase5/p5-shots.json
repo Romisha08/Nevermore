@@ -1,0 +1,87 @@
+{
+  "shots": [
+    {
+      "name": "p5-01-kingdom",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-01-kingdom-1366x768.png",
+      "note": "level 0, first visit: the keeper greets the child"
+    },
+    {
+      "name": "p5-02-keeper",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-02-keeper-1366x768.png",
+      "note": "the keeper and Fennel, after pressing her button"
+    },
+    {
+      "name": "p5-03-seed-vault-open",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-03-seed-vault-open-1366x768.png",
+      "note": "Grow the Moonflower at the Ancient Seed Vault, round 1 (soil)"
+    },
+    {
+      "name": "p5-04-seed-vault-in-progress",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-04-seed-vault-in-progress-1366x768.png",
+      "note": "a ground that does not suit: wandering roots, a kind \"hmm\", the reason"
+    },
+    {
+      "name": "p5-05-seed-vault-sprout",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-05-seed-vault-sprout-1366x768.png",
+      "note": "rich soil: the seed sprouts"
+    },
+    {
+      "name": "p5-06-pond-open",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-06-pond-open-1366x768.png",
+      "note": "The Perfect Habitat at the Whispering Pond: rustling leaves and the domes"
+    },
+    {
+      "name": "p5-07-pond-in-progress",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-07-pond-in-progress-1366x768.png",
+      "note": "a creature on the stepping stone (bird) and a kind reason after a dome that does not suit"
+    },
+    {
+      "name": "p5-08-pond-settled",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-08-pond-settled-1366x768.png",
+      "note": "the bird settled in a habitat that suits it"
+    },
+    {
+      "name": "p5-09-lab-open",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-09-lab-open-1366x768.png",
+      "note": "The Shadow Experiment in the Curious Plant Laboratory: lamp, rail, linen wall, dotted outline"
+    },
+    {
+      "name": "p5-10-lab-in-progress",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-10-lab-in-progress-1366x768.png",
+      "note": "after \"Check the shadow\" and one slide: the live shadow and the kind \"Almost!\" line"
+    },
+    {
+      "name": "p5-11-restored-kingdom",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-11-restored-kingdom-1366x768.png",
+      "note": "level 3: the moonflower open, creatures at the pond, the lab lamp lit, fireflies"
+    },
+    {
+      "name": "p5-12-finale-bloom",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-12-finale-bloom-1366x768.png",
+      "note": "finale about 2.4 s: the moonflower opens petal by petal"
+    },
+    {
+      "name": "p5-13-finale-butterflies",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-13-finale-butterflies-1366x768.png",
+      "note": "finale about 5.4 s: butterflies rise in a spiral; \"Thank you, little scientist!\""
+    },
+    {
+      "name": "p5-14-after-finale",
+      "file": "C:\\Users\\romis\\nevermore\\.verify\\thornveil-shots\\phase5\\p5-14-after-finale-1366x768.png",
+      "note": "after the finale: the restored kingdom again"
+    }
+  ],
+  "frames": {
+    "frames": 504,
+    "medianFps": 142.9,
+    "p5Fps": 71.9
+  },
+  "finaleMs": 6896,
+  "audioLoaded": [],
+  "cryptAudioLoaded": [],
+  "audioState": {
+    "ctx": "function",
+    "canWav": "maybe"
+  },
+  "errors": []
+}

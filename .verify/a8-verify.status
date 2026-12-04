@@ -1,0 +1,6 @@
+test EXIT=0 
+lint EXIT=0 
+tsc EXIT=0 
+build EXIT=0 
+ls EXIT=0 
+done 

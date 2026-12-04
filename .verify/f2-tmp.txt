@@ -1,0 +1,15 @@
+src\scenes\Opening\components\EntryLantern.tsx:66:      <motion.button
+src\scenes\Opening\components\EntryLantern.tsx:90:      <motion.p
+src\scenes\Opening\components\Lightning.tsx:41:            <motion.div
+src\scenes\Opening\components\StormBackdrop.tsx:65:    <motion.div
+src\scenes\Opening\components\StormBackdrop.tsx:150:            <motion.img
+src\scenes\Opening\components\StormBackdrop.tsx:167:          <motion.div
+src\scenes\Opening\components\TitleReveal.tsx:55:      <motion.div
+src\scenes\Opening\components\TitleReveal.tsx:65:      <motion.div
+src\scenes\Opening\components\TitleReveal.tsx:81:      <motion.p
+src\scenes\Opening\OpeningScene.tsx:136:          <motion.div
+src\scenes\Opening\OpeningScene.tsx:151:          <motion.div
+src\scenes\SocietyIntro\SocietyIntroScene.tsx:147:              <motion.div
+src\scenes\SocietyIntro\SocietyIntroScene.tsx:193:          <motion.div
+src\ui\Morrow\Morrow.tsx:55:        <motion.img
+src\ui\Transition\Transition.tsx:27:      <motion.div

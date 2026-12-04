@@ -1,0 +1,75 @@
+== test: exit 1
+  × KingdomMarker (task E1) > names the kingdom with its status, and contains the visible name 316ms
+  × AtlasScene (task E5) > selecting opens the panel with Enter and Close, plays the select sound, announces it, and never marks a visit 1202ms
+  × AtlasScene (task E5) > replaces the selection when another kingdom is chosen, and every kingdom is enterable on a fresh save 1058ms
+  × AtlasScene (task E5) > Enter marks only that kingdom visited, plays the enter sound, fades, then opens the realm; a second press does nothing 861ms
+  × AtlasScene (task E5) > shows a visited kingdom as visited after a remount, and resetProgress clears it 970ms
+  × AtlasScene (task E5) > Escape and Close close the panel and return focus to its marker; keyboard selection focuses the heading 928ms
+  × AtlasScene (task E5) > tapping empty map closes the panel 981ms
+  × Morrow on the Atlas (task E3) > selecting a kingdom ends the welcome, and a second mount in the session does not replay it 929ms
+  × Map tools and the kingdom picker on a phone (task E4) > offers zoom, whole map and a picker of all six in order; choosing one opens its panel 891ms
+  × Map tools and the kingdom picker on a phone (task E4) > Escape closes the picker before the panel 868ms
+  × Map tools and the kingdom picker on a phone (task E4) > keeps every kingdom name in the DOM on a phone, showing only the selected label 1049ms
+  ✓ desktop and laptop layout (task E6) > at 1280 × 720: dock left, the map as tall as the window, no map tools, all six labels  2066ms
+  ✓ desktop and laptop layout (task E6) > at 1920 × 1080: dock left, the map as tall as the window, no map tools, all six labels  464ms
+  ✓ desktop and laptop layout (task E6) > at 2560 × 1440: dock left, the map as tall as the window, no map tools, all six labels  390ms
+  ✓ desktop and laptop layout (task E6) > at 3440 × 1440: dock left, the map as tall as the window, no map tools, all six labels  320ms
+  × desktop and laptop layout (task E6) > at 960 × 540 (200% zoom on 1080p): selected-only labels and the zoom tools 160ms
+  × desktop and laptop layout (task E6) > at 390 × 844 keeps the phone layout: dock below, tools, hidden heading, no compass 778ms
+  Test Files  3 failed | 50 passed (53)
+  Tests  13 failed | 441 passed (454)
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > selecting opens the panel with Enter and Close, plays the select sound, announces it, and never marks a visit
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Clockwork Crypt,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:60:18
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > replaces the selection when another kingdom is chosen, and every kingdom is enterable on a fresh save
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Whispering Wilds,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:77:20
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > Enter marks only that kingdom visited, plays the enter sound, fades, then opens the realm; a second press does nothing
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Hollow Hearth,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:87:18
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > shows a visited kingdom as visited after a remount, and resetProgress clears it
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Midnight Athenaeum,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:110:12
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > Escape and Close close the panel and return focus to its marker; keyboard selection focuses the heading
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Whispering Wilds,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:124:19
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > AtlasScene (task E5) > tapping empty map closes the panel
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Peculiar Atelier,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:140:18
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > Morrow on the Atlas (task E3) > selecting a kingdom ends the welcome, and a second mount in the session does not replay it
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Thornveil Conservatory,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:201:18
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > Map tools and the kingdom picker on a phone (task E4) > offers zoom, whole map and a picker of all six in order; choosing one opens its panel
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Zoom in"
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:249:86
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > Map tools and the kingdom picker on a phone (task E4) > Escape closes the picker before the panel
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Clockwork Crypt,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:263:18
+  FAIL  src/scenes/Atlas/AtlasScene.test.tsx > Map tools and the kingdom picker on a phone (task E4) > keeps every kingdom name in the DOM on a phone, showing only the selected label
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name `/^The Hollow Hearth,/`
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/AtlasScene.test.tsx:276:18
+  FAIL  src/scenes/Atlas/desktopLayout.test.tsx > desktop and laptop layout (task E6) > at 960 × 540 (200% zoom on 1080p): selected-only labels and the zoom tools
+  AssertionError: expected false to be true // Object.is equality
+  ❯ src/scenes/Atlas/desktopLayout.test.tsx:71:70
+  FAIL  src/scenes/Atlas/desktopLayout.test.tsx > desktop and laptop layout (task E6) > at 390 × 844 keeps the phone layout: dock below, tools, hidden heading, no compass
+  TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Kingdoms"
+  ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+  ❯ src/scenes/Atlas/desktopLayout.test.tsx:80:19
+  FAIL  src/scenes/Atlas/components/KingdomMarker.test.tsx > KingdomMarker (task E1) > names the kingdom with its status, and contains the visible name
+  Error: expect(element).toHaveAccessibleName()
+  ❯ src/scenes/Atlas/components/KingdomMarker.test.tsx:35:35
+== lint: exit 0
+== tsc: exit 0
+== protected: exit 0
+  allowed existing files changed so far: src/core/routing/routes.tsx, src/core/routing/RouteStubs.tsx, src/core/audio/soundCatalog.ts, src/scenes/Atlas/index.ts, src/styles/keyframes.css, scripts/generate-placeholder-audio.mjs, src/scenes/Opening/openingSequence.test.ts
+  protected check passed
