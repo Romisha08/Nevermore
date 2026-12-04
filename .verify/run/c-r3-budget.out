@@ -1,6 +1,0 @@
-art: 47 SVG files, 353508 bytes (limit 716800)
-atlas  index-0lmaYauA.js  9.6 kB gzip
-main   index-BUpYfsb_.js  156.7 kB gzip
-atlas  WorldView-DAkKNjUq.js  11.7 kB gzip
-CHECK FAILED
-  main bundle 156.7 kB gzip grew more than 2 kB over 143.3 kB

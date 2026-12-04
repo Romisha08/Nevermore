@@ -1,5 +1,0 @@
-2026/11/22-22:56:05.346 7d68 Creating DB C:\Users\romis\nevermore\.verify\edge-cdp-entrance\Default\EdgeCoupons/coupons_data.db since it was missing.
-2026/11/22-22:56:05.363 7d68 Reusing MANIFEST C:\Users\romis\nevermore\.verify\edge-cdp-entrance\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
-2026/11/22-23:03:40.775 7018 Level-0 table #5: started
-2026/11/22-23:03:40.782 7018 Level-0 table #5: 683284 bytes OK
-2026/11/22-23:03:40.784 7018 Delete type=0 #3

@@ -1,8 +1,0 @@
-.verify\out\chkA.stdout.txt:[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m38 passed[39m[22m[90m (39)[39m
-.verify\out\chkA.stdout.txt:[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m325 passed[39m[22m[90m (326)[39m
-.verify\out\chkA.stdout.txt:===== npm run lint
-.verify\out\chkA.stdout.txt:> nevermore@0.0.0 lint
-.verify\out\chkA.stdout.txt:> eslint src
-.verify\out\chkA.stderr.txt:[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
-.verify\out\chkA.stderr.txt:[41m[1m FAIL [22m[49m src/scenes/Opening/openingSequence.test.ts[2m > [22mstorm soundscape[2m > [22mfinds the generated audio files
-.verify\out\chkA.stderr.txt:[31m[1mAssertionError[22m: expected 16 to be 11 // Object.is equality[39m

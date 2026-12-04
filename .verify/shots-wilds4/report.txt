@@ -1,4 +1,0 @@
-hub-portrait 390x844  {"viewport":[390,844],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[251,12,374,56],"lanterns":[286,68,374,100],"tray":[16,680,306,828],"board":null,"bar":null}}
-hub-landscape 568x320  {"viewport":[568,320],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[429,12,552,56],"lanterns":[329,18,417,50],"tray":[16,208,484,304],"board":null,"bar":null}}
-paths-portrait 390x844 lost-forest-paths {"viewport":[390,844],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[251,12,374,56],"lanterns":[286,68,374,100],"tray":[16,680,306,828],"board":[16,352,374,696],"bar":[0,64,390,167]}}
-hub 1366x768  {"viewport":[1366,768],"clipped":[],"parts":{"back":[16,12,182,56],"toolbar":[1227,12,1350,56],"lanterns":[1127,18,1215,50],"tray":[16,708,1282,752],"board":null,"bar":null}}

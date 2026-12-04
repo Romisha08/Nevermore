@@ -1,7 +1,0 @@
-start 16:16:19.75
-warmup1x EXIT=0
-final-desktop-ambient EXIT=0
-final-desktop-tap-0800 EXIT=0
-final-mobile-ambient-raw EXIT=0
-final-mobile-tap-0800-raw EXIT=0
-STEP_DONE 16:16:40.92

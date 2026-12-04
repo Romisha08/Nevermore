@@ -1,6 +1,0 @@
-test EXIT=0 
-lint EXIT=0 
-tsc EXIT=0 
-build EXIT=0 
-shots EXIT=1 
-done 

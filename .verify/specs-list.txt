@@ -1,9 +1,0 @@
-c:\Users\romis\nevermore\.kiro\specs\01-foundation
-c:\Users\romis\nevermore\.kiro\specs\02-opening-experience
-c:\Users\romis\nevermore\.kiro\specs\01-foundation\design.md
-c:\Users\romis\nevermore\.kiro\specs\01-foundation\requirements.md
-c:\Users\romis\nevermore\.kiro\specs\01-foundation\tasks.md
-c:\Users\romis\nevermore\.kiro\specs\02-opening-experience\design.md
-c:\Users\romis\nevermore\.kiro\specs\02-opening-experience\requirements.md
-c:\Users\romis\nevermore\.kiro\specs\02-opening-experience\tasks.md
-c:\Users\romis\nevermore\.kiro\specs\02-opening-experience\tasks.md:565:## Group F — Polish and Verification (Day 5, afternoon)

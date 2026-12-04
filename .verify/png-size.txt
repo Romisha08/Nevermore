@@ -1,6 +1,0 @@
-desktop-1600x900.png: 1600 x 900, 1028 KB
-desktop-doors-closed-1600x900.png: 1600 x 900, 990 KB
-layers.png: 1640 x 1000, 243 KB
-portrait-390x844.png: 390 x 844, 289 KB
-portrait-after-approach-390x844.png: 390 x 844, 299 KB
-portrait-doors-closed-390x844.png: 390 x 844, 263 KB

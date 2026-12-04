@@ -1,3 +1,0 @@
-recheck 844x390: ready=true {"button":[265,12,97,52],"dockRight":253,"inView":true,"hits":[]}
-recheck 390x844: ready=true {"button":[12,12,97,52],"dockRight":390,"inView":true,"hits":[]}
-recheck 1366x768: ready=true {"button":[12,12,97,52],"dockRight":410,"inView":true,"hits":[]}

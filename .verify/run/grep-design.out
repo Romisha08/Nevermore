@@ -1,6 +1,0 @@
-.kiro\specs\03-enchanted-atlas\design.md:11: **Revision 0.3:** Platform priorities updated. Desktop and laptop (Windows and standard PC screen sizes) is primary. Phones are secondary: a responsive layout with usable basic navigation. Dedicated t
-.kiro\specs\03-enchanted-atlas\design.md:655: atlasAssets.ts                   explicit imports of every art file (typed map)
-.kiro\specs\03-enchanted-atlas\design.md:700: src/assets/scenes/atlas/           NEW placeholder art (section 7.3)
-.kiro\specs\03-enchanted-atlas\design.md:729: ### 7.3 Art assets
-.kiro\specs\03-enchanted-atlas\design.md:749: - **Animated parts are separate sprites.** Art shown through `<img>` cannot have its inner parts animated by page CSS, so each individually moving item (gears, steam, floating pages, petals, spores, w
-.kiro\specs\03-enchanted-atlas\design.md:772: | Format              | SVG for vector pieces. WebP (lossy, with alpha) for painted pieces. Same file stem and folder. Only the extension changes, plus the import line in `atlasAssets.ts`. |

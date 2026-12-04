@@ -1,5 +1,0 @@
-desktop-1920x1080 1920x1080  state=ready {"imgs":58,"animated":45,"nodes":147,"h1":1,"cam":"0.5142857142857142"}
-laptop-1280x720 1280x720  state=ready {"imgs":58,"animated":45,"nodes":147,"h1":1,"cam":"0.34285714285714286"}
-ultrawide-3440x1440 3440x1440  state=ready {"imgs":58,"animated":45,"nodes":147,"h1":1,"cam":"0.6857142857142857"}
-phone-390x844 390x844  state=ready {"imgs":58,"animated":45,"nodes":146,"h1":1,"cam":"0.18778401447789347"}
-desktop-lite-1920x1080 1920x1080 atlasDetail=lite state=ready {"imgs":47,"animated":0,"nodes":125,"h1":1,"cam":"0.5142857142857142"}

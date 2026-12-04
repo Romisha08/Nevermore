@@ -1,3 +1,0 @@
-landscape EXIT=0
-portrait EXIT=0
-tall EXIT=0

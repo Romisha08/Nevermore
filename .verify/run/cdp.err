@@ -1,9 +1,0 @@
-file:///C:/Users/romis/nevermore/.verify/cdp-shoot.mjs:59
-  const [size, query = ''] = rest.split('@')
-                                  ^
-
-TypeError: Cannot read properties of undefined (reading 'split')
-    at file:///C:/Users/romis/nevermore/.verify/cdp-shoot.mjs:59:35
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-
-Node.js v24.12.0

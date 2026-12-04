@@ -1,5 +1,0 @@
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:66: const quietFocus = useRef(false);
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:155: if (quietFocus.current) quietFocus.current = false;
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:193: const wasKeyboard = source.current === "focus";
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:195: if (id && wasKeyboard) {
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:196: quietFocus.current = true;

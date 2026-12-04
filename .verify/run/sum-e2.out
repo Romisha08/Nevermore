@@ -1,8 +1,0 @@
-== test: exit 0
-  Test Files  50 passed (50)
-  Tests  420 passed (420)
-== lint: exit 0
-== tsc: exit 0
-== protected: exit 0
-  allowed existing files changed so far: src/core/routing/routes.tsx, src/core/routing/RouteStubs.tsx, src/core/audio/soundCatalog.ts, src/scenes/Atlas/index.ts, src/styles/keyframes.css, scripts/generate-placeholder-audio.mjs, src/scenes/Opening/openingSequence.test.ts
-  protected check passed

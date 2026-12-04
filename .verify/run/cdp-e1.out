@@ -1,3 +1,0 @@
-desktop-1920x1080 1920x1080  state=ready {"inner":[1920,1080],"stage":[1500,1080],"dock":[420,999.609375],"canvas":[960,540,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":169,"h1":1,"cam":"0.5625"}
-laptop-1280x720 1280x720  state=ready {"inner":[1280,720],"stage":[896,720],"dock":[384,644.8125],"canvas":[640,360,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":169,"h1":1,"cam":"0.375"}
-phone-390x844 390x844  state=ready {"inner":[390,844],"stage":[390,489.53125],"dock":[390,354.46875],"canvas":[195,422,"1"],"seaMode":"webgl","imgs":58,"animated":45,"nodes":167,"h1":1,"cam":"0.18932038834951456"}

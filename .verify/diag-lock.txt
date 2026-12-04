@@ -1,9 +1,0 @@
-=== esbuild and node processes
-'wmic' is not recognized as an internal or external command,
-operable program or batch file.
-=== node_modules state
-vitest MISSING
-vite MISSING
-react MISSING
-46
-STEP_DONE

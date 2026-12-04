@@ -1,7 +1,0 @@
-91:npm audit --omit=dev
-107:| `npm audit --omit=dev` | 0 | 0 vulnerabilities in production dependencies |
-108:| `npm audit` | 1 | 11 dev-only findings (see below) |
-111:## Security audit
-113:**Production code: 0 vulnerabilities.**
-127:| tinypool, vitest, @vitest/ui | Critical | Test runner | Vitest 4 (major) | Prototype pollution through worker options. Our tests and config don't pass untrusted input to the worker pool. |
-129:| minimatch (via typescript-eslint) | Moderate | Linter | None yet; all typescript-eslint versions up to 8.72.2 are affected | Denial of service through crafted glob patterns. The only patterns are in our own ESLint config. |

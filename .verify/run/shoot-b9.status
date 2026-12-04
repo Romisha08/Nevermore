@@ -1,7 +1,0 @@
-start
-world-unvisited EXIT=0
-world-visited EXIT=0
-tiles-unvisited EXIT=0
-tiles-visited EXIT=0
-parts EXIT=0
-STEP_DONE

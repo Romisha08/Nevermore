@@ -1,6 +1,0 @@
-src/scenes/Atlas/components/KingdomMarker.test.tsx(14,5): error TS2353: Object literal may only specify known properties, and 'accent' does not exist in type 'KingdomMarkerProps'.
-src/scenes/Atlas/components/KingdomMarker.test.tsx(52,18): error TS2339: Property 'onSelect' does not exist on type 'KingdomMarkerProps'.
-src/scenes/Atlas/components/KingdomMarker.test.tsx(53,18): error TS2339: Property 'onSelect' does not exist on type 'KingdomMarkerProps'.
-src/scenes/Atlas/components/KingdomMarker.test.tsx(73,18): error TS2339: Property 'onHighlight' does not exist on type 'KingdomMarkerProps'.
-src/scenes/Atlas/components/KingdomMarker.test.tsx(76,18): error TS2339: Property 'onHighlight' does not exist on type 'KingdomMarkerProps'.
-src/scenes/Atlas/components/KingdomMarker.test.tsx(83,55): error TS2353: Object literal may only specify known properties, and 'selected' does not exist in type 'Partial<KingdomMarkerProps>'.

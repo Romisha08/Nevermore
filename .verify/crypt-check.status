@@ -1,6 +1,0 @@
-lint EXIT=0 
-tsc EXIT=0 
-test EXIT=1 
-build EXIT=0 
-protect EXIT=1 
-done 

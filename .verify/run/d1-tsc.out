@@ -1,2 +1,0 @@
-src/scenes/Atlas/sea/seaPalette.test.ts(8,70): error TS2677: A type predicate's type must be assignable to its parameter's type.
-  Type 'string' is not assignable to type '0 | 50 | "#9B6DFF" | "#C4A8FF" | 40 | "#EEF0F8" | 10 | 20 | 30 | "#2E2654" | "#7B3FA0" | "#FBF7EE" | "#0D0A1A" | "#FFCF7A" | "#F5EDD6" | "#1A1430" | "#241D42" | "#C8A96E" | "#E8D5A3" | ... 22 more ... | "14px"'.

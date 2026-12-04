@@ -1,4 +1,0 @@
-filter-on [{"over50":1,"max":201},{"over50":0,"max":49},{"over50":0,"max":49}]
-filter-off [{"over50":0,"max":28},{"over50":0,"max":14},{"over50":0,"max":21}]
-no-panel [{"over50":0,"max":35},{"over50":0,"max":14},{"over50":0,"max":21}]
-filter-on-again [{"over50":0,"max":28},{"over50":0,"max":21},{"over50":0,"max":21}]

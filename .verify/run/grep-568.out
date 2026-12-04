@@ -1,8 +1,0 @@
-src\scenes\Atlas\camera\cameraController.test.ts:72: expect(Number(stage.style.getPropertyValue('--cam-s'))).toBeCloseTo(1080 / 2100, 5)
-src\scenes\Atlas\camera\cameraController.test.ts:75: expect(x + 1100 * (1080 / 2100)).toBeCloseTo(DESKTOP.width / 2, 3)
-src\scenes\Atlas\camera\layoutMath.test.ts:193: name: "Phone landscape 568 × 320",
-src\scenes\Atlas\camera\layoutMath.test.ts:194: w: 568,
-src\scenes\Atlas\camera\layoutMath.test.ts:247: // Supported range: portrait windows at least 640 px tall, landscape windows at least 568 px wide.
-src\scenes\Atlas\camera\layoutMath.test.ts:248: if (w < h ? h < 640 : w < 568) continue;
-src\scenes\Atlas\camera\layoutMath.ts:79: // landscape phone (568 × 320) would otherwise lose more than 5.6% of the map.
-src\scenes\Atlas\camera\useCamera.test.tsx:68: expect(Number(stage.style.getPropertyValue('--cam-s'))).toBeCloseTo(1080 / 2100, 5)

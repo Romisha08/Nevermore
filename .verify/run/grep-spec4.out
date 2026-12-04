@@ -1,2 +1,0 @@
-src\core\routing\RouteStubs.tsx:28: // Spec 4: Realm Hub
-src\core\routing\RouteStubs.tsx:29: return <div style={stubStyle}>Realm Hub — Coming in Spec 4</div>

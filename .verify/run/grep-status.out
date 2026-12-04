@@ -1,3 +1,0 @@
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:12: STATUS_TEXT,
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:161: const status = (id: RealmId) =>
-src\scenes\Atlas\hooks\useAtlasInteractions.ts:164: : "unvisited") as keyof typeof STATUS_TEXT;

@@ -1,7 +1,0 @@
-start
-desktop EXIT=0
-desktop-closed EXIT=0
-portrait EXIT=0
-portrait-approach EXIT=0
-portrait-closed EXIT=0
-layers EXIT=0

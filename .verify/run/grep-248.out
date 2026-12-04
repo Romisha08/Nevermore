@@ -1,1 +1,0 @@
-src\scenes\Atlas\camera\useStageSize.test.tsx:59: expect(gridStyle(computeStageLayout(1920, 1080)).gridTemplateColumns).toBe('clamp(248px, 30vw, 420px) minmax(0, 1fr)')

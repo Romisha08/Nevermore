@@ -1,4 +1,0 @@
-lockfile v3: 484 packages match, 70 optional platform packages not installed
-sha256 package.json      c0f01db306cdf56b64743fec0c57b77d829b47299c071494453b1c2e442ea316
-sha256 package-lock.json 36b89024c0aeccebdc6c68d9814ad831f5114d385d7cbaedf851b693c1cd9ddb
-installed packages match the lockfile

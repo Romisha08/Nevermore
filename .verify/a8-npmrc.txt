@@ -1,2 +1,0 @@
-# Always record exact versions (no ^ or ~) when a dependency is added.
-save-exact=true
